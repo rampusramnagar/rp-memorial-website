@@ -1,59 +1,39 @@
-# R.P. Memorial Public School · Janardan Sewa Samiti — Website + Visual CMS
+# R.P. Memorial Public School · Janardan Sewa Samiti
 
-A static website you edit visually at `/admin/` with Sveltia CMS and GitHub. No build step.
+The school website is static and runs on Netlify without a build step. Editors update the site's content and media in Sveltia CMS at `/admin/`.
 
-## Folder structure
+## Editing the website
 
-```
-index.html              ← the website (reads the JSON files below, has built-in fallback content)
-admin/index.html        ← the CMS dashboard (open /admin/)
-admin/config.yml        ← CMS fields & page builder schema
-site-data.json          ← all homepage text, people, notices, results, custom sections
-blogs.json              ← blog posts
-gallery.json            ← gallery photos
-images/                 ← put your photos here (see list below)
-images/uploads/         ← photos uploaded through the CMS land here
-```
+Open `/admin/` on the live site and use the existing **Sign In with Token** option. Editors need write access to the GitHub repository. Saving in the CMS publishes to `main` and triggers the Netlify deployment. A deploy preview can show the redesigned site before the changes are merged, but its CMS still targets `main`.
 
-## Sign in to the CMS
-
-Open `/admin/` on the deployed site and choose **Sign In with Token**. Follow the prompt to create a GitHub personal access token for `rampusramnagar/rp-memorial-website`. Editors need write access to the repository to save changes to `main`.
-
-To manage the school's inquiry form and its notifications, open Manage and search for 'Forms'.
-
-## Things to fill in first (all from /admin)
-
-| Where in /admin | What to replace |
+| CMS section | What to edit |
 |---|---|
-| Contact, Social & Links | Phone, **WhatsApp number** (digits only, e.g. `919876543210`), WhatsApp channel URL, YouTube/Facebook/Instagram, Google Drive results folder |
-| Family Legacy Story + Leadership Cards | `[Father's Full Name]`, `[Secretary Uncle's Full Name]` |
-| Governing Committee & Faculty | All `[Name]` placeholders |
-| Exam Results & Marksheets | Google Drive folder link per class (Share → *Anyone with the link* → Viewer) |
-| Digital Academy | **YouTube Video ID** (11 characters after `v=`), or a **Channel ID** (`UC…`) to show your live stream automatically; quiz Google Form URL |
+| Site Settings & Content → School Logo & Identity | Upload a 197×53 px (or 394×106 px) transparent PNG. |
+| Site Settings & Content → Hero | Upload a wide campus photo, ideally 1600×700 px, with the main subject near the right. |
+| Site Settings & Content → Leadership Cards | Confirm the two missing names; upload 400×450 px portraits and update biographies. Confirm the family story and the management and faculty entries in their sections as well. |
+| Site Settings & Content → Contact, Social & Links | Add the verified school phone number, WhatsApp and social links. |
+| Site Settings & Content → Notice Board, Fee Structure Table, Scholarship Rules and Exam Results | Review notices, calendar dates and fees. Upload approved public PDFs, enter verified results counters and keep private student records off the public site. |
+| Site Settings & Content → Digital Academy | Paste a YouTube watch or live-stream link (or an 11-character video ID) into the single video field and revise the caption. The starter video is an educational sample, not a school broadcast. |
+| Site Settings & Content → Parent & Community Voices | Add real quotes and photos only with permission. No sample quotes are attributed to people. |
+| Site Settings & Content → Frequently Asked Questions | Add or edit a question and its answer. |
+| Photo Gallery & Media → Life at R.P. Memorial | Upload each 600×400 px gallery image in its own labeled card. |
+| Blog & School News → All Blog Posts | Click a post to change its text or its 800×600 px cover. Review the existing sample articles and hide any that aren’t ready to publish. Existing article links use `/#post-<slug>`. |
 
-The starter notices, calendar dates and blog posts are **sample content**: please review and edit them before launch.
+The CMS shows size guidance beside each image field. Leaving a field blank shows the labeled placeholder. The school phone, actual fees, unpublished results and real testimonials remain unset until approved information is available.
 
-## Photos to add to `images/`
+## Adding homepage sections
 
-`logo.png` (square), `hero-campus.jpg`, `uncle-ram-pratap.jpg`, `father-chairman.jpg`, `secretary-uncle.jpg`, `ai-lab.jpg`, `ngo-women-skill.jpg`, `ngo-scholarships.jpg`, `ngo-awareness.jpg`, `campus-life.jpg`, `sports-day.jpg`, `assembly.jpg`
+In **Site Settings & Content → Custom Page Sections**, add a Text + Image, YouTube Video Spotlight, Announcement Banner, or Photo Gallery block. Choose a position and optionally enter an anchor so you can link to the block from a menu. When replacing an existing navigation anchor, update its corresponding menu and footer links.
 
-Until a photo exists, a branded navy-and-gold placeholder appears automatically. Photos uploaded through the CMS go to `images/uploads/` instead, and either location works.
-Tip: keep photos under ~400 KB (1600px wide JPG) so the site stays fast on village mobile data.
+## Inquiries
 
-## Page Builder (custom sections)
+Admissions and CSR use the same `school-inquiry` Netlify form, with a category identifying each submission. Open Manage and search for 'Forms'. Verify the form on the deployed site before sharing the inquiry link.
 
-In **/admin → Homepage → Custom Page Sections** click *Add* and pick a type:
+## Project files
 
-- **Text + Image**: story block with markdown text, image left/right, optional button
-- **YouTube Video Spotlight**: a featured video
-- **Announcement Banner**: a coloured strip with a call-to-action
-- **Photo Gallery**: a separate album (e.g. *Annual Day 2027*)
+- `index.html` and `thank-you.html`: public page shell, statically registered form and confirmation page.
+- `assets/`: site styles, rendering and interactions, and vector placeholder artwork.
+- `content/site-data.json`, `gallery.json`, and `blogs.json`: content read by the public site and edited by the CMS.
+- `admin/config.yml`: CMS fields. Uploaded images and PDFs are stored under `images/uploads/`.
 
-Each section has a **Position** dropdown (After Hero, After Academics, Before Blog, etc.) so you decide where it appears.
-
-## Good to know
-
-- Every CMS save is a Git commit, so Netlify redeploys automatically and changes go live in about 30 to 60 seconds.
-- Blog posts are shareable: each opens at `yoursite/#post-<slug>`, and the article has a *Share on WhatsApp* button.
-- Opening `index.html` directly from your computer works too (it uses the built-in fallback content). The form only submits once the site is deployed on Netlify.
-- **The CMS only saves fields defined in `admin/config.yml`.** If you hand-edit a JSON file and add a new key, add the matching field to the config too.
+Use a local HTTP server to preview the site; opening `index.html` from disk cannot load the CMS content files.

@@ -1,0 +1,809 @@
+{
+  "meta": {
+    "site_title": "R.P. Memorial Public School, Ramnagar | Janardan Sewa Samiti",
+    "site_description": "R.P. Memorial Public School, Ramnagar (Lar, Deoria, U.P.) — Nursery to Class 10 schooling since 2001, with a free Delhi-NCR to Ramnagar digital bridge for AI literacy, live classes and skill empowerment. An initiative of Janardan Sewa Samiti."
+  },
+  "branding": {
+    "school_name": "R.P. Memorial Public School",
+    "school_subtitle": "RAMNAGAR · EST. 2001",
+    "logo": "",
+    "footer_intro": "A school rooted in Ramnagar, helping children grow with confidence, character and access to the wider world. An initiative of Janardan Sewa Samiti."
+  },
+  "navigation": {
+    "utility": [
+      {
+        "label": "Contact Us",
+        "url": "#contact"
+      },
+      {
+        "label": "Student / Parent Results",
+        "url": "#results"
+      },
+      {
+        "label": "Blog & News",
+        "url": "#blog"
+      },
+      {
+        "label": "CSR / Join Us",
+        "url": "#csr"
+      }
+    ],
+    "groups": [
+      {
+        "title": "About & Legacy",
+        "items": [
+          {
+            "label": "Our Story Since 2001",
+            "url": "#legacy"
+          },
+          {
+            "label": "Founding Tribute",
+            "url": "#founders"
+          },
+          {
+            "label": "Leadership & Management",
+            "url": "#management"
+          },
+          {
+            "label": "Faculty",
+            "url": "#faculty"
+          },
+          {
+            "label": "Mandatory Info",
+            "url": "#mandatory-info"
+          }
+        ]
+      },
+      {
+        "title": "Academics",
+        "items": [
+          {
+            "label": "Learning Philosophy",
+            "url": "#purpose"
+          },
+          {
+            "label": "Junior Wing · Nursery–Class 2",
+            "url": "#wing-1"
+          },
+          {
+            "label": "Middle Wing · Classes 3–8",
+            "url": "#wing-2"
+          },
+          {
+            "label": "Secondary · Classes 9–10",
+            "url": "#wing-3"
+          },
+          {
+            "label": "Academic Calendar",
+            "url": "#calendar"
+          }
+        ]
+      },
+      {
+        "title": "Beyond Classroom",
+        "items": [
+          {
+            "label": "Sports",
+            "url": "#sports"
+          },
+          {
+            "label": "Cultural & Arts",
+            "url": "#arts"
+          },
+          {
+            "label": "Digital & AI Literacy",
+            "url": "#ai-lab"
+          },
+          {
+            "label": "Expeditions & Community",
+            "url": "#outreach"
+          }
+        ]
+      },
+      {
+        "title": "Frugal AI & Digital Lab",
+        "items": [
+          {
+            "label": "Delhi-NCR Virtual Mentorship",
+            "url": "#mentorship"
+          },
+          {
+            "label": "YouTube Live Classes",
+            "url": "#live-classes"
+          },
+          {
+            "label": "Free AI & Computer Courses",
+            "url": "#courses"
+          }
+        ]
+      },
+      {
+        "title": "NGO Works",
+        "items": [
+          {
+            "label": "Janardan Sewa Samiti",
+            "url": "#ngo"
+          },
+          {
+            "label": "Women’s Skill Empowerment",
+            "url": "#ngo-1"
+          },
+          {
+            "label": "Scholarships",
+            "url": "#ngo-2"
+          },
+          {
+            "label": "Govt. Schemes",
+            "url": "#ngo-3"
+          }
+        ]
+      },
+      {
+        "title": "Admissions",
+        "items": [
+          {
+            "label": "Fee Structure",
+            "url": "#fees"
+          },
+          {
+            "label": "Apply Online",
+            "url": "#apply"
+          },
+          {
+            "label": "Board & Term Results",
+            "url": "#results"
+          },
+          {
+            "label": "FAQs",
+            "url": "#faq"
+          }
+        ]
+      }
+    ],
+    "footer": [
+      {
+        "title": "About",
+        "items": [
+          {
+            "label": "Our Story",
+            "url": "#legacy"
+          },
+          {
+            "label": "Leadership",
+            "url": "#founders"
+          },
+          {
+            "label": "Contact Us",
+            "url": "#contact"
+          }
+        ]
+      },
+      {
+        "title": "Core Beliefs",
+        "items": [
+          {
+            "label": "Our Purpose",
+            "url": "#purpose"
+          },
+          {
+            "label": "How Children Learn",
+            "url": "#pillars"
+          },
+          {
+            "label": "Community Voices",
+            "url": "#voices"
+          }
+        ]
+      },
+      {
+        "title": "Programmes",
+        "items": [
+          {
+            "label": "Academics",
+            "url": "#academics"
+          },
+          {
+            "label": "Frugal AI & Digital Lab",
+            "url": "#ai-lab"
+          },
+          {
+            "label": "Janardan Sewa Samiti",
+            "url": "#ngo"
+          }
+        ]
+      },
+      {
+        "title": "Admissions & Fee Structure",
+        "items": [
+          {
+            "label": "Apply Online",
+            "url": "#apply"
+          },
+          {
+            "label": "Fee Structure",
+            "url": "#fees"
+          },
+          {
+            "label": "Results & Notices",
+            "url": "#results"
+          },
+          {
+            "label": "FAQs",
+            "url": "#faq"
+          }
+        ]
+      }
+    ],
+    "inquire_label": "Inquire",
+    "announcement_label": "School Update",
+    "announcement_cta": "Admission inquiry"
+  },
+  "purpose": {
+    "eyebrow": "Our Purpose",
+    "title": "How children learn",
+    "intro": "We believe children learn best when they can try things for themselves, talk through their ideas and connect what they learn to life in Ramnagar.",
+    "pillars": [
+      {
+        "title": "Experience",
+        "icon": "compass",
+        "description": "Learn by doing: explore, make things and bring classroom ideas to life."
+      },
+      {
+        "title": "Reflect",
+        "icon": "book-open",
+        "description": "Pause to consider what worked, what didn’t and what to try next."
+      },
+      {
+        "title": "Values & Dialogue",
+        "icon": "messages",
+        "description": "Practise listening, speaking with care and making decisions together."
+      },
+      {
+        "title": "Future-Ready Skills",
+        "icon": "cpu",
+        "description": "Build the confidence to use technology thoughtfully and solve unfamiliar problems."
+      }
+    ]
+  },
+  "headings": {
+    "founders": "Leadership & founding tribute",
+    "management": "Management",
+    "faculty": "Faculty & digital educators",
+    "mandatory": "Mandatory information",
+    "mandatory_pending": "Contact the school office for official documents and disclosures.",
+    "calendar": "Academic calendar",
+    "results": "Academic results",
+    "results_intro": "Find published board and term results by class.",
+    "results_pending": "PDF pending",
+    "notices": "School notice board",
+    "latest": "Latest notices",
+    "fees": "Fees & scholarships",
+    "circulars": "Holiday & exam circulars",
+    "notices_empty": "No notices have been posted here yet.",
+    "video": "Watch a digital class",
+    "mentorship": "From Delhi-NCR to Ramnagar",
+    "courses": "Free AI & computer courses",
+    "blog": "Latest from Ramnagar",
+    "faq": "Frequently asked questions"
+  },
+  "mandatory_documents": [],
+  "result_metrics": [
+    {
+      "label": "Pass Rate",
+      "value": "—"
+    },
+    {
+      "label": "Top Scorers",
+      "value": "—"
+    },
+    {
+      "label": "Scholarships Awarded",
+      "value": "—"
+    }
+  ],
+  "fees": {
+    "note": "Contact the school office for the current session’s fees and scholarship eligibility.",
+    "rows": [
+      {
+        "item": "Nursery – Class 2",
+        "amount": "Ask the school office"
+      },
+      {
+        "item": "Classes 3–8",
+        "amount": "Ask the school office"
+      },
+      {
+        "item": "Classes 9–10",
+        "amount": "Ask the school office"
+      }
+    ]
+  },
+  "voices": {
+    "eyebrow": "Parent & Community Voices",
+    "title": "From our school community",
+    "intro": "A space for families and alumni to share their experiences of school life in Ramnagar.",
+    "cards": [
+      {
+        "name": "Village parent",
+        "role": "Parent voice",
+        "quote": "",
+        "photo": ""
+      },
+      {
+        "name": "Former student",
+        "role": "Alumni voice",
+        "quote": "",
+        "photo": ""
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "How do I apply for admission?",
+      "answer": "Send an admission inquiry here or visit the office on Chanuki-Phulwaria Road. The office can confirm seat availability, the documents you’ll need and the next steps for your child’s class."
+    },
+    {
+      "question": "Where can I find the current fee structure?",
+      "answer": "Check the Fees & scholarships tab on the school notice board. The school office can confirm current amounts and any payment deadlines."
+    },
+    {
+      "question": "How do I ask about financial support or scholarships?",
+      "answer": "Ask the school office about merit and need-based support through Janardan Sewa Samiti. The office can explain eligibility and how to apply."
+    },
+    {
+      "question": "Is school transport available?",
+      "answer": "Contact the school office with your village and nearest landmark to confirm whether a route is available and ask about timings and charges."
+    },
+    {
+      "question": "Are digital and AI classes free?",
+      "answer": "Yes. The R.P. Memorial Digital Academy offers free digital literacy and AI learning. Visit the Digital Lab section for class information and videos."
+    }
+  ],
+  "inquiry": {
+    "eyebrow": "Admissions & Partnerships",
+    "title": "Start a conversation with our school",
+    "intro": "Ask about a place for your child, or partner with Janardan Sewa Samiti to support learning in Ramnagar.",
+    "admission_label": "Admission inquiry",
+    "csr_label": "CSR / Partnership inquiry",
+    "form_title": "Send an inquiry",
+    "form_intro": "Tell the school office how we can help.",
+    "submit_label": "Send inquiry",
+    "success": "Thank you. Your inquiry has been sent to the school office."
+  },
+  "announcement": {
+    "enabled": true,
+    "items": [
+      "Admissions Open 2026–27 (Nursery – Class 10)",
+      "Free Rural AI & Digital Mentorship from Delhi-NCR",
+      "Merit & Need-Based Scholarships — enquire at the school office"
+    ]
+  },
+  "contact": {
+    "email": "rampusramnagar@gmail.com",
+    "phone": "",
+    "whatsapp_number": "",
+    "whatsapp_channel_url": "",
+    "address": "Chanuki-Phulwaria Road, Ramnagar, Lar, Deoria, Uttar Pradesh – 274502",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=R.P.+Memorial+Public+School+Ramnagar+Lar+Deoria+274502",
+    "office_hours": "Mon – Sat · 8:00 AM – 2:00 PM",
+    "youtube_url": "",
+    "facebook_url": "",
+    "instagram_url": "",
+    "results_drive_url": ""
+  },
+  "hero": {
+    "eyebrow": "RAMNAGAR, DEORIA · EST. 2001",
+    "headline": "Learning Beyond Textbooks —",
+    "headline_accent": "Rooted in Values, Powered by Future Tech",
+    "subheadline": "A Nursery–Class 10 school grounded in our village, with free digital learning and live mentorship connecting Ramnagar to a larger world.",
+    "image": "",
+    "image_caption": "R.P. Memorial Public School · Ramnagar Campus",
+    "cta_admission_label": "Apply for Admission",
+    "cta_live_label": "Watch Live Digital Classes"
+  },
+  "trust_strip": [
+    {
+      "icon": "users",
+      "value": "1:15",
+      "label": "Faculty–Student Attention"
+    },
+    {
+      "icon": "graduation-cap",
+      "value": "Nursery – Class 10",
+      "label": "Complete Curriculum"
+    },
+    {
+      "icon": "landmark",
+      "value": "25+ Years",
+      "label": "Legacy · Est. 2001"
+    },
+    {
+      "icon": "cpu",
+      "value": "100% Free",
+      "label": "Digital & AI Classes"
+    }
+  ],
+  "legacy": {
+    "eyebrow": "Our Family Legacy",
+    "title": "A promise made in March 2001, kept every school day since.",
+    "story": "R.P. Memorial Public School was founded in **March 2001** in loving memory of **Late Shri Ram Pratap Singh**, whose conviction was simple: a child in Ramnagar deserves the same quality of education, discipline and opportunity as any child in a city.\n\nThat conviction was given shape by our **Founding Chairman, Late Shri [Father's Full Name]**, who built the school's foundations — its classrooms, its first teachers and the values it still lives by. Today the campus is led by **Shri [Secretary Uncle's Full Name]**, Secretary & Managing Head, who oversees every day of school life in Ramnagar.\n\nA new generation of the family now supports the school virtually from **Delhi-NCR**, connecting our students with technology mentors, free global learning tools and live weekend classes — so that our roots stay in Ramnagar while our reach goes far beyond it.",
+    "quote": "Shiksha hi sabse bada sanskaar hai — education is the greatest value we can pass on.",
+    "quote_author": "The guiding belief of our founders",
+    "milestones": [
+      {
+        "year": "2001",
+        "text": "School founded in March in memory of Late Shri Ram Pratap Singh"
+      },
+      {
+        "year": "Growth",
+        "text": "Founding Chairman builds the campus, faculty and Nursery–Class 10 pathway"
+      },
+      {
+        "year": "Today",
+        "text": "Secretary & Managing Head leads the campus and Janardan Sewa Samiti's work"
+      },
+      {
+        "year": "Next",
+        "text": "Delhi-NCR digital bridge brings AI and live mentorship to every child"
+      }
+    ],
+    "next_gen_title": "Next-Generation Tech Leadership · Delhi-NCR",
+    "next_gen_text": "Family members and volunteer professionals in Delhi-NCR run the R.P. Memorial Digital Academy remotely — planning the curriculum, teaching live on weekends and bringing in mentors and partners."
+  },
+  "leaders": [
+    {
+      "name": "Late Shri Ram Pratap Singh",
+      "role": "In Loving Memory",
+      "tag": "Our Inspiration",
+      "photo": "",
+      "bio": "The school carries his name and his belief that every village child deserves a school they can be proud of. R.P. Memorial Public School was founded in March 2001 in his memory."
+    },
+    {
+      "name": "Late Shri [Father's Full Name]",
+      "role": "Founding Chairman",
+      "tag": "Founder & Builder",
+      "photo": "",
+      "bio": "He turned a family promise into a living institution, laying the foundations of the campus, the faculty and the values of discipline, service and sanskaar that guide the school today."
+    },
+    {
+      "name": "Shri [Secretary Uncle's Full Name]",
+      "role": "Secretary & Managing Head",
+      "tag": "On-Campus Leadership",
+      "photo": "",
+      "bio": "He leads day-to-day administration, academics and community relations in Ramnagar, and guides the grassroots work of Janardan Sewa Samiti across nearby villages."
+    }
+  ],
+  "team": [
+    {
+      "name": "[Principal's Name]",
+      "role": "Principal",
+      "badge": "Management",
+      "photo": ""
+    },
+    {
+      "name": "[Name]",
+      "role": "Academic Coordinator",
+      "badge": "Management",
+      "photo": ""
+    },
+    {
+      "name": "[Name]",
+      "role": "Treasurer, Janardan Sewa Samiti",
+      "badge": "Governing Committee",
+      "photo": ""
+    },
+    {
+      "name": "[Name]",
+      "role": "Member, Governing Committee",
+      "badge": "Governing Committee",
+      "photo": ""
+    },
+    {
+      "name": "[Name]",
+      "role": "Senior Teacher – Science & Mathematics",
+      "badge": "Faculty",
+      "photo": ""
+    },
+    {
+      "name": "[Name]",
+      "role": "Senior Teacher – English & Social Science",
+      "badge": "Faculty",
+      "photo": ""
+    },
+    {
+      "name": "[Name]",
+      "role": "Head Teacher – Pre-Primary Wing",
+      "badge": "Faculty",
+      "photo": ""
+    },
+    {
+      "name": "[Name]",
+      "role": "Computer & Digital Lab Instructor",
+      "badge": "Digital Academy",
+      "photo": ""
+    }
+  ],
+  "academics": {
+    "eyebrow": "Academics",
+    "title": "One campus, three wings, a complete journey from Nursery to Class 10.",
+    "intro": "Each wing is designed around what children need at that age: joyful foundations, strong concepts and confident board-year preparation, all rooted in Bharatiya values and everyday discipline.",
+    "wings": [
+      {
+        "title": "Junior Wing",
+        "classes": "Nursery – Class 2",
+        "icon": "blocks",
+        "description": "Play-based, activity-led learning that builds early literacy in Hindi and English, number sense and good habits.",
+        "highlights": [
+          "Phonics & storytelling",
+          "Activity-based numeracy",
+          "Art, rhymes & prayer assembly",
+          "Caring, small-group attention"
+        ]
+      },
+      {
+        "title": "Middle Wing",
+        "classes": "Class 3 – Class 8",
+        "icon": "book-open",
+        "description": "Concept-first teaching in languages, mathematics, science and social studies, with weekly computer and digital literacy periods.",
+        "highlights": [
+          "Concept clarity & regular tests",
+          "Computer & digital literacy",
+          "Spoken English practice",
+          "Sports, culture & values education"
+        ]
+      },
+      {
+        "title": "Secondary Wing",
+        "classes": "Class 9 – Class 10",
+        "icon": "graduation-cap",
+        "description": "Focused board-exam preparation with structured revision, practice papers and live STEM support from Delhi-NCR mentors.",
+        "highlights": [
+          "Board exam practice papers",
+          "Extra STEM doubt-clearing",
+          "Career & stream guidance",
+          "Merit scholarships for toppers"
+        ]
+      }
+    ]
+  },
+  "notices": [
+    {
+      "title": "Admissions open for Session 2026–27 (Nursery – Class 10)",
+      "date": "2026-12-01",
+      "category": "Admissions",
+      "link": "#csr",
+      "pdf": ""
+    },
+    {
+      "title": "Winter uniform and revised school timings from 1 December",
+      "date": "2026-11-25",
+      "category": "Circular",
+      "link": "",
+      "pdf": ""
+    },
+    {
+      "title": "Registration open: Weekend AI & Digital Literacy live batch",
+      "date": "2026-11-18",
+      "category": "Digital Academy",
+      "link": "#ai-lab",
+      "pdf": ""
+    }
+  ],
+  "results": [
+    {
+      "class_name": "Class 10",
+      "exam": "Half-Yearly Examination 2026–27",
+      "pdf": "",
+      "link": ""
+    },
+    {
+      "class_name": "Class 9",
+      "exam": "Half-Yearly Examination 2026–27",
+      "pdf": "",
+      "link": ""
+    },
+    {
+      "class_name": "Classes 6 – 8",
+      "exam": "Half-Yearly Examination 2026–27",
+      "pdf": "",
+      "link": ""
+    },
+    {
+      "class_name": "Classes 3 – 5",
+      "exam": "Half-Yearly Examination 2026–27",
+      "pdf": "",
+      "link": ""
+    },
+    {
+      "class_name": "Nursery – Class 2",
+      "exam": "Term-1 Progress Reports",
+      "pdf": "",
+      "link": ""
+    }
+  ],
+  "calendar": [
+    {
+      "date": "December 2026",
+      "event": "Parent–Teacher Meeting after Half-Yearly results"
+    },
+    {
+      "date": "26 January 2027",
+      "event": "Republic Day celebrations & cultural programme"
+    },
+    {
+      "date": "February 2027",
+      "event": "Pre-board practice examinations for Class 10"
+    },
+    {
+      "date": "March 2027",
+      "event": "Annual examinations (Nursery – Class 9)"
+    },
+    {
+      "date": "April 2027",
+      "event": "New academic session 2027–28 begins"
+    }
+  ],
+  "calendar_note": "Dates are indicative. Please confirm with the school office.",
+  "scholarships": [
+    {
+      "title": "Merit Scholarship",
+      "description": "Fee support for class toppers and students with outstanding results in board and annual examinations."
+    },
+    {
+      "title": "Need-Based Fee Support",
+      "description": "Supported by Janardan Sewa Samiti for families facing financial hardship, so no deserving child has to leave school."
+    },
+    {
+      "title": "Digital Champion Award",
+      "description": "Recognition for students who complete Digital Academy tracks and apply what they learn to real village problems."
+    }
+  ],
+  "academy": {
+    "eyebrow": "R.P. Memorial Digital Academy",
+    "title": "Frugal Future-Tech & Native Intelligence",
+    "intro": "A zero-cost virtual bridge from Delhi-NCR to Ramnagar. Volunteer mentors teach live every weekend, free global tools do the heavy lifting, and a smartphone cast to a classroom TV turns any room into a smart classroom.",
+    "bridge_steps": [
+      {
+        "icon": "radio-tower",
+        "title": "Delhi-NCR Mentors",
+        "text": "Tech professionals teach live on weekends through YouTube Live and video calls."
+      },
+      {
+        "icon": "globe",
+        "title": "Free Global Tools",
+        "text": "YouTube, free AI assistants, Google Classroom and open courseware cost the school nothing."
+      },
+      {
+        "icon": "tv",
+        "title": "Smartphone → TV Classroom",
+        "text": "One phone cast to a classroom TV turns an ordinary room into a smart classroom."
+      },
+      {
+        "icon": "sprout",
+        "title": "Ramnagar Students",
+        "text": "Children learn, practise and use technology to solve real problems in their own villages."
+      }
+    ],
+    "youtube_video_id": "https://www.youtube.com/watch?v=a0_lo_GDcFw",
+    "player_caption": "Educational sample: What Is Artificial Intelligence? (Crash Course AI). Replace this with a school lesson or live stream in /admin.",
+    "tracks": [
+      {
+        "icon": "brain-circuit",
+        "title": "AI & Native Intelligence for Rural Problem Solving",
+        "level": "Classes 6 – 10",
+        "description": "Students learn what AI is, how to ask it good questions and how to check its answers, then apply it to farming, health and village issues.",
+        "modules": [
+          "What AI is (and isn't)",
+          "Prompting in Hindi & English",
+          "Checking facts & staying safe online",
+          "Mini-projects on local problems"
+        ]
+      },
+      {
+        "icon": "monitor-smartphone",
+        "title": "Practical Computer & Digital Literacy",
+        "level": "Classes 3 – 10 · Parents welcome",
+        "description": "Hands-on basics that every family needs: using a computer and smartphone, typing, email, digital payments and government service portals.",
+        "modules": [
+          "Computer & smartphone basics",
+          "Typing, documents & email",
+          "Safe UPI & cyber hygiene",
+          "Using online government services"
+        ]
+      },
+      {
+        "icon": "flask-conical",
+        "title": "Class 9–10 STEM & Spoken English",
+        "level": "Secondary Wing",
+        "description": "Live doubt-clearing in mathematics and science, exam strategy sessions and confidence-building spoken English practice with mentors.",
+        "modules": [
+          "Maths & science doubt clinics",
+          "Board exam strategy",
+          "Spoken English circles",
+          "Career guidance talks"
+        ]
+      }
+    ],
+    "quiz_label": "Take Quiz & Earn Certificate",
+    "quiz_url": ""
+  },
+  "ngo": {
+    "eyebrow": "Janardan Sewa Samiti",
+    "title": "Grassroots work that reaches beyond the classroom.",
+    "intro": "Janardan Sewa Samiti is the non-profit parent body of R.P. Memorial Public School. Alongside the school, it works directly with families in Ramnagar and nearby villages on livelihoods, education support and awareness.",
+    "programs": [
+      {
+        "icon": "scissors",
+        "title": "Women's Tailoring & Digital Self-Reliance",
+        "description": "Tailoring and stitching training combined with basic smartphone, UPI and online-selling skills, so women can earn from home with confidence.",
+        "image": "",
+        "points": [
+          "Hands-on tailoring batches",
+          "Digital payments & selling online",
+          "Linking to self-help groups"
+        ]
+      },
+      {
+        "icon": "hand-heart",
+        "title": "Merit & Underprivileged Student Scholarships",
+        "description": "Fee support, books and uniforms for meritorious students and children from families facing hardship, so that no child drops out for want of money.",
+        "image": "",
+        "points": [
+          "Merit-based fee waivers",
+          "Books, uniforms & stationery",
+          "Sponsor-a-child programme"
+        ]
+      },
+      {
+        "icon": "megaphone",
+        "title": "Rural Awareness & Govt. Welfare Scheme Facilitation",
+        "description": "Awareness camps and one-to-one help so that families understand, apply for and benefit from central and state welfare schemes they are eligible for.",
+        "image": "",
+        "points": [
+          "Scheme awareness camps",
+          "Help with forms & documents",
+          "Health, hygiene & cyber-safety drives"
+        ]
+      }
+    ]
+  },
+  "csr": {
+    "eyebrow": "Partner With Us",
+    "title": "CSR, Government Schemes & Global Grants",
+    "intro": "For CSR teams, NGO Darpan-linked government schemes, foundations and NRI education sponsors: Janardan Sewa Samiti offers small, measurable rural education projects with direct, visible results in Ramnagar.",
+    "interventions": [
+      {
+        "icon": "presentation",
+        "title": "Smart Classroom Hardware",
+        "description": "A TV, casting device and speaker per classroom turns live and recorded lessons into a daily habit."
+      },
+      {
+        "icon": "graduation-cap",
+        "title": "Student Scholarship Sponsorships",
+        "description": "Sponsor a meritorious or underprivileged child's full year of schooling, with progress reports shared with you."
+      },
+      {
+        "icon": "cpu",
+        "title": "Rural AI Lab Equipment",
+        "description": "Refurbished laptops, a reliable internet connection and power backup to run the Digital Academy every day."
+      }
+    ],
+    "compliance_note": "Registration, NGO Darpan and tax-exemption details are shared in our NGO dossier on request.",
+    "dossier_label": "Request NGO Dossier & Registration Details"
+  },
+  "custom_sections": [
+    {
+      "type": "text_image",
+      "position": "before_blog",
+      "anchor_id": "why-rpmps",
+      "eyebrow": "Why Parents Choose Us",
+      "heading": "Values of a family school. Exposure of a modern one.",
+      "body": "- **Discipline and sanskaar** from morning prayer assembly to the last bell\n- **Teachers who know every child** and every family by name\n- **Free weekend digital classes** with mentors from Delhi-NCR\n- **Scholarships** so that merit, not money, decides a child's future",
+      "image": "",
+      "image_position": "right",
+      "background": "ivory",
+      "button_label": "Visit the Campus",
+      "button_link": "#csr"
+    }
+  ]
+}
