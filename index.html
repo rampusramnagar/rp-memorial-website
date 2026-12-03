@@ -43,9 +43,6 @@
   <!-- Markdown rendering for CMS rich text (sanitised) -->
   <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
-  <!-- Netlify Identity Widget (needed so CMS invite / password links work from the homepage) -->
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-
   <!-- Image fallback: any missing photo becomes a branded SVG placeholder automatically -->
   <script>
     window.rpPlaceholder = function (label, kind) {
@@ -1477,9 +1474,9 @@
     initUI();
     initForm();
     Promise.all([
-      loadJSON('content/site-data.json', D.site),
-      loadJSON('content/blogs.json', D.blogs),
-      loadJSON('content/gallery.json', D.gallery)
+      loadJSON('site-data.json', D.site),
+      loadJSON('blogs.json', D.blogs),
+      loadJSON('gallery.json', D.gallery)
     ]).then(function (r) {
       SITE = r[0]; BLOGS = r[1]; GALLERY = r[2]; C = SITE.contact || {};
       if (SITE.meta && SITE.meta.site_title) document.title = SITE.meta.site_title;
@@ -1494,15 +1491,5 @@
   })();
   </script>
 
-  <!-- Netlify Identity: when an invited editor accepts the email invite on the homepage, send them to the CMS -->
-  <script>
-    if (window.netlifyIdentity) {
-      window.netlifyIdentity.on('init', function (user) {
-        if (!user) {
-          window.netlifyIdentity.on('login', function () { document.location.href = '/admin/'; });
-        }
-      });
-    }
-  </script>
 </body>
 </html>
