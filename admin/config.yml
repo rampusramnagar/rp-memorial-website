@@ -17,25 +17,25 @@ backend:
 
 site_url: https://rp-memorial-website.netlify.app
 display_url: https://rp-memorial-website.netlify.app
-logo_url: /images/logo.png
+logo_url: /assets/crest.svg
 
 media_folder: "images/uploads"
 public_folder: "/images/uploads"
 
 collections:
   # ---------------------------------------------------------------
-  # 1. SITE SETTINGS & CONTENT  →  site-data.json
+  # 1. SITE SETTINGS & CONTENT  →  content/site-data.json
   # ---------------------------------------------------------------
   - name: site
     label: "Site Settings & Content"
-    description: "Edit every homepage section: hero, announcements, leadership, notices, results, Digital Academy, NGO, CSR and the custom page builder."
+    description: "Edit branding, navigation, the homepage, family resources and contact details. Open each section to see its fields."
     format: json
     editor:
       preview: false
     files:
       - name: site_data
         label: "Homepage — All Sections"
-        file: "site-data.json"
+        file: "content/site-data.json"
         fields:
           # ---------- SEO ----------
           - label: "SEO & Browser Tab"
@@ -45,6 +45,40 @@ collections:
             fields:
               - { label: "Site Title", name: site_title, widget: string }
               - { label: "Site Description (Google snippet)", name: site_description, widget: text }
+
+          - label: "School Logo & Identity"
+            name: branding
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "School Name", name: school_name, widget: string }
+              - { label: "School Subtitle", name: school_subtitle, widget: string }
+              - { label: "School Logo", name: logo, widget: image, required: false, hint: "Recommended: transparent PNG, 197×53 px or 394×106 px for sharper display. Leave empty for the labeled frame." }
+              - { label: "Footer Introduction", name: footer_intro, widget: text }
+
+          - label: "Utility Bar, Navigation & Footer Links"
+            name: navigation
+            widget: object
+            collapsed: true
+            fields:
+              - label: "Top Bar Quick Links"
+                name: utility
+                widget: list
+                summary: "{{fields.label}}"
+                fields: &nav_links
+                  - { label: "Link Text", name: label, widget: string }
+                  - { label: "Destination", name: url, widget: string, hint: "Keep the #section anchor for a homepage section, or paste the full URL of another page." }
+              - label: "Main Menu Dropdowns"
+                name: groups
+                widget: list
+                summary: "{{fields.title}}"
+                fields: &nav_groups
+                  - { label: "Menu Title", name: title, widget: string }
+                  - { label: "Links in This Group", name: items, widget: list, summary: "{{fields.label}}", fields: *nav_links }
+              - { label: "Footer Link Columns", name: footer, widget: list, summary: "{{fields.title}}", fields: *nav_groups }
+              - { label: "Header Inquiry Button", name: inquire_label, widget: string }
+              - { label: "Announcement Badge", name: announcement_label, widget: string }
+              - { label: "Announcement Inquiry Link", name: announcement_cta, widget: string, required: false }
 
           # ---------- ANNOUNCEMENT ----------
           - label: "📢 Announcement Ticker (top bar)"
@@ -65,8 +99,8 @@ collections:
             collapsed: true
             fields:
               - { label: "Email", name: email, widget: string }
-              - { label: "Phone (as displayed)", name: phone, widget: string }
-              - { label: "WhatsApp Number (digits with country code, e.g. 919876543210)", name: whatsapp_number, widget: string }
+              - { label: "School Phone (as displayed)", name: phone, widget: string, required: false, hint: "Enter the verified school telephone number, preferably with +91." }
+              - { label: "WhatsApp Number (digits with country code)", name: whatsapp_number, widget: string, required: false }
               - { label: "WhatsApp Channel / Group URL", name: whatsapp_channel_url, widget: string, required: false }
               - { label: "Full Address", name: address, widget: text }
               - { label: "Google Maps Link", name: maps_url, widget: string }
@@ -84,12 +118,12 @@ collections:
             fields:
               - { label: "Eyebrow Badge", name: eyebrow, widget: string }
               - { label: "Headline", name: headline, widget: string }
+              - { label: "Headline Accent (gold italic line)", name: headline_accent, widget: string, required: false }
               - { label: "Subheadline", name: subheadline, widget: text }
-              - { label: "Hero Image", name: image, widget: image, required: false }
-              - { label: "Image Caption", name: image_caption, widget: string, required: false }
+              - { label: "Campus Hero Photo", name: image, widget: image, required: false, hint: "Recommended: JPG/PNG, 1600×700 px (a 16:9 original also works). Keep the building centered or on the right to leave room for the headline." }
+              - { label: "Campus Photo Caption / Alt Text", name: image_caption, widget: string, required: false }
               - { label: "Button 1 — Admission", name: cta_admission_label, widget: string }
               - { label: "Button 2 — Live Classes", name: cta_live_label, widget: string }
-              - { label: "Button 3 — CSR", name: cta_csr_label, widget: string }
 
           - label: "Trust Strip (4 highlights under hero)"
             name: trust_strip
@@ -100,6 +134,59 @@ collections:
               - { label: "Icon (Lucide name, e.g. award)", name: icon, widget: string, hint: "Browse icons at lucide.dev/icons" }
               - { label: "Value", name: value, widget: string }
               - { label: "Label", name: label, widget: string }
+
+          - label: "Our Purpose & Four Learning Pillars"
+            name: purpose
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+              - { label: "Introduction", name: intro, widget: text }
+              - label: "Learning Pillar Cards"
+                name: pillars
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Pillar Name", name: title, widget: string }
+                  - { label: "Icon", name: icon, widget: string, hint: "Suggested icons: compass, book-open, messages, cpu." }
+                  - { label: "Description", name: description, widget: text }
+
+          - label: "Section Headings & Empty States"
+            name: headings
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Founding Tribute Heading", name: founders, widget: string }
+              - { label: "Management Heading", name: management, widget: string }
+              - { label: "Faculty Heading", name: faculty, widget: string }
+              - { label: "Mandatory Information Heading", name: mandatory, widget: string }
+              - { label: "Text When No Mandatory Documents Are Posted", name: mandatory_pending, widget: string }
+              - { label: "Academic Calendar Heading", name: calendar, widget: string }
+              - { label: "Results Heading", name: results, widget: string }
+              - { label: "Results Introduction", name: results_intro, widget: string }
+              - { label: "Text When a Result PDF Is Not Available", name: results_pending, widget: string }
+              - { label: "Notice Board Heading", name: notices, widget: string }
+              - { label: "Latest Notices Tab", name: latest, widget: string }
+              - { label: "Fees & Scholarships Tab", name: fees, widget: string }
+              - { label: "Holiday & Exam Circulars Tab", name: circulars, widget: string }
+              - { label: "Text When No Notices Are Posted", name: notices_empty, widget: string }
+              - { label: "Class Video Heading", name: video, widget: string }
+              - { label: "Mentorship Fallback Heading", name: mentorship, widget: string }
+              - { label: "Free Courses Heading", name: courses, widget: string }
+              - { label: "Blog Heading", name: blog, widget: string }
+              - { label: "FAQ Heading", name: faq, widget: string }
+
+          - label: "Mandatory Information & Disclosures"
+            name: mandatory_documents
+            widget: list
+            required: false
+            collapsed: true
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Document Title", name: title, widget: string }
+              - &pdf { label: "Upload PDF", name: pdf, widget: file, required: false, accept: [".pdf"], hint: "Upload a publicly shareable PDF, or paste a public link below." }
+              - { label: "Public Document URL", name: link, widget: string, required: false }
 
           # ---------- LEGACY ----------
           - label: "Family Legacy Story"
@@ -131,7 +218,7 @@ collections:
               - { label: "Full Name", name: name, widget: string }
               - { label: "Role", name: role, widget: string }
               - { label: "Tag", name: tag, widget: string, required: false }
-              - { label: "Portrait Photo", name: photo, widget: image, required: false }
+              - { label: "Leadership Portrait", name: photo, widget: image, required: false, hint: "Recommended: JPG/PNG, 400×450 px. Use a centered head-and-shoulders portrait." }
               - { label: "Short Bio", name: bio, widget: text }
 
           - label: "Governing Committee & Faculty"
@@ -146,7 +233,7 @@ collections:
                 name: badge
                 widget: select
                 options: ["Management", "Governing Committee", "Faculty", "Digital Academy", "Support Staff"]
-              - { label: "Photo (optional)", name: photo, widget: image, required: false }
+              - { label: "Management / Faculty Photo", name: photo, widget: image, required: false, hint: "Recommended: JPG/PNG, 400×450 px. The small avatar crops to a centered square." }
 
           # ---------- ACADEMICS ----------
           - label: "Academics — Wings"
@@ -183,7 +270,8 @@ collections:
                 name: category
                 widget: select
                 options: ["Admissions", "Circular", "Exams", "Holiday", "Digital Academy", "Event", "Scholarship"]
-              - { label: "Link / PDF (optional — paste a Drive link or upload below)", name: link, widget: string, required: false, hint: "Paste a Google Drive link, a website link like #csr, or leave empty." }
+              - { label: "Notice Link", name: link, widget: string, required: false, hint: "Paste a public URL, use a section anchor such as #apply, or leave empty." }
+              - *pdf
 
           - label: "🏅 Exam Results & Marksheets"
             name: results
@@ -194,7 +282,31 @@ collections:
               - { label: "Class", name: class_name, widget: string }
               - { label: "Exam", name: exam, widget: string }
               - { label: "Summary", name: summary, widget: string, required: false }
-              - { label: "Google Drive Folder Link", name: link, widget: string, hint: "In Google Drive: right-click folder → Share → Anyone with the link → Viewer → Copy link" }
+              - *pdf
+              - { label: "Public Results Link (alternative to upload)", name: link, widget: string, required: false, hint: "Use a public document link only for results approved for public release. Do not upload private student records." }
+
+          - label: "Results Counters"
+            name: result_metrics
+            widget: list
+            collapsed: true
+            summary: "{{fields.label}} — {{fields.value}}"
+            fields:
+              - { label: "Counter Label", name: label, widget: string }
+              - { label: "Published Value", name: value, widget: string, hint: "Enter the verified number, percentage or a dash if not yet published." }
+
+          - label: "Fee Structure Table"
+            name: fees
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Fee Table Note", name: note, widget: text }
+              - label: "Fee Rows"
+                name: rows
+                widget: list
+                summary: "{{fields.item}} — {{fields.amount}}"
+                fields:
+                  - { label: "Class or Fee Item", name: item, widget: string }
+                  - { label: "Amount and Frequency", name: amount, widget: string, hint: "Example: enter an approved amount and whether it is monthly, termly or annual." }
 
           - label: "Academic Calendar"
             name: calendar
@@ -206,7 +318,7 @@ collections:
               - { label: "Event", name: event, widget: string }
           - { label: "Calendar Note", name: calendar_note, widget: string, required: false }
 
-          - label: "Scholarships"
+          - label: "Scholarship Rules"
             name: scholarships
             widget: list
             collapsed: true
@@ -232,16 +344,11 @@ collections:
                   - { label: "Icon (Lucide name)", name: icon, widget: string }
                   - { label: "Title", name: title, widget: string }
                   - { label: "Text", name: text, widget: text }
-              - label: "YouTube Video ID"
+              - label: "YouTube Video or Live Stream Link / ID"
                 name: youtube_video_id
                 widget: string
                 required: false
-                hint: "The 11 characters after v= in a YouTube link. For youtube.com/watch?v=dQw4w9WgXcQ the ID is dQw4w9WgXcQ"
-              - label: "YouTube Channel ID (for automatic LIVE stream — optional)"
-                name: youtube_live_channel_id
-                widget: string
-                required: false
-                hint: "Starts with UC… (YouTube Studio → Settings → Channel → Advanced). If filled, the player shows your current live stream instead of the video above."
+                hint: "Paste one YouTube watch, youtu.be, or scheduled live-stream link, or its 11-character video ID. Use a video that allows embedding, not a channel link."
               - { label: "Player Caption", name: player_caption, widget: string, required: false }
               - label: "Curriculum Tracks"
                 name: tracks
@@ -276,7 +383,7 @@ collections:
                   - { label: "Icon (Lucide name)", name: icon, widget: string }
                   - { label: "Title", name: title, widget: string }
                   - { label: "Description", name: description, widget: text }
-                  - { label: "Image", name: image, widget: image, required: false }
+                  - { label: "Programme Photo", name: image, widget: image, required: false, hint: "Recommended: JPG/PNG, 800×600 px." }
                   - label: "Key Points"
                     name: points
                     widget: list
@@ -301,6 +408,48 @@ collections:
                   - { label: "Description", name: description, widget: text }
               - { label: "Compliance Note", name: compliance_note, widget: text, required: false }
               - { label: "Dossier Button Label", name: dossier_label, widget: string }
+
+          - label: "Parent & Community Voices"
+            name: voices
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+              - { label: "Introduction", name: intro, widget: text }
+              - label: "Testimonials"
+                name: cards
+                widget: list
+                summary: "{{fields.name}} — {{fields.role}}"
+                fields:
+                  - { label: "Display Name", name: name, widget: string }
+                  - { label: "Role (Parent, Alumni, Community Member)", name: role, widget: string }
+                  - { label: "Approved Quote", name: quote, widget: text, required: false, hint: "Publish a real quote only with permission. An empty quote is not displayed as a testimonial." }
+                  - { label: "Testimonial Photo", name: photo, widget: image, required: false, hint: "Recommended: JPG/PNG, 400×400 px. Upload only with permission." }
+
+          - label: "Frequently Asked Questions"
+            name: faqs
+            widget: list
+            collapsed: true
+            summary: "{{fields.question}}"
+            fields:
+              - { label: "Question", name: question, widget: string }
+              - { label: "Answer", name: answer, widget: text }
+
+          - label: "Admissions & CSR Inquiry Copy"
+            name: inquiry
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: eyebrow, widget: string }
+              - { label: "Heading", name: title, widget: string }
+              - { label: "Introduction", name: intro, widget: text }
+              - { label: "Admissions Button", name: admission_label, widget: string }
+              - { label: "CSR Button", name: csr_label, widget: string }
+              - { label: "Form Title", name: form_title, widget: string }
+              - { label: "Form Introduction", name: form_intro, widget: string }
+              - { label: "Submit Button", name: submit_label, widget: string }
+              - { label: "Success Message", name: success, widget: text }
 
           # ---------- PAGE BUILDER ----------
           - label: "🧩 Custom Page Sections (Page Builder)"
@@ -332,7 +481,7 @@ collections:
                   - { label: "Eyebrow (small label)", name: eyebrow, widget: string, required: false }
                   - { label: "Heading", name: heading, widget: string }
                   - { label: "Body", name: body, widget: markdown }
-                  - { label: "Image", name: image, widget: image, required: false }
+                  - { label: "Section Photo", name: image, widget: image, required: false, hint: "Recommended: JPG/PNG, 800×600 px." }
                   - { label: "Image Side", name: image_position, widget: select, options: ["left", "right"], default: "right" }
                   - { label: "Background", name: background, widget: select, options: ["ivory", "white", "navy"], default: "ivory" }
                   - { label: "Button Label (optional)", name: button_label, widget: string, required: false }
@@ -346,7 +495,7 @@ collections:
                   - *anchor
                   - { label: "Heading", name: heading, widget: string }
                   - { label: "Description", name: description, widget: text, required: false }
-                  - { label: "YouTube Video ID", name: youtube_id, widget: string, hint: "11 characters after v= in the YouTube link" }
+                  - { label: "YouTube Link / ID", name: youtube_id, widget: string, hint: "Paste an embeddable YouTube video or live-stream link, or its 11-character ID." }
               - label: "Announcement Banner"
                 name: announcement_banner
                 widget: object
@@ -371,7 +520,7 @@ collections:
                     widget: list
                     summary: "{{fields.caption}}"
                     fields:
-                      - { label: "Image", name: image, widget: image }
+                      - { label: "Gallery Photo", name: image, widget: image, required: false, hint: "Recommended: JPG/PNG, 600×400 px." }
                       - { label: "Caption", name: caption, widget: string, required: false }
 
   # ---------------------------------------------------------------
@@ -402,7 +551,8 @@ collections:
                 name: category
                 widget: select
                 options: ["AI & Tech", "School Events", "NGO Impact", "Notices"]
-              - { label: "Cover Image", name: cover, widget: image, required: false }
+              - { label: "Blog Cover Photo", name: cover, widget: image, required: false, hint: "Recommended: JPG/PNG, 800×600 px. Leave empty to use the labeled placeholder." }
+              - { label: "Hide From Website", name: draft, widget: boolean, default: false, required: false }
               - { label: "Summary (shown on card)", name: summary, widget: text }
               - { label: "Body", name: body, widget: markdown }
 
@@ -411,26 +561,36 @@ collections:
   # ---------------------------------------------------------------
   - name: gallery
     label: "Photo Gallery & Media"
-    description: "Upload campus, student, event and workshop photos with captions."
+    description: "Replace each of the six Life at R.P. Memorial photo placeholders, or add a new gallery card."
     format: json
     editor:
       preview: false
     files:
       - name: gallery
-        label: "Campus Gallery"
+        label: "Life at R.P. Memorial — Gallery Cards"
         file: "gallery.json"
         fields:
+          - { label: "Small Label", name: eyebrow, widget: string, required: false }
           - { label: "Section Title", name: title, widget: string }
           - { label: "Intro", name: intro, widget: text, required: false }
           - label: "Photos"
             name: photos
             widget: list
-            summary: "{{fields.category}} · {{fields.caption}}"
+            summary: "{{fields.title}}"
             add_to_top: true
             fields:
-              - { label: "Photo", name: image, widget: image }
+              - { label: "Card Title", name: title, widget: string }
+              - { label: "Replace Gallery Photo", name: image, widget: image, required: false, hint: "Recommended: JPG/PNG, 600×400 px. Keep important subjects near the center." }
               - { label: "Caption", name: caption, widget: string }
-              - label: "Category"
+              - { label: "Link Anchor (optional)", name: id, widget: string, required: false, pattern: ['^[a-z0-9-]*$', "Use only lowercase letters, numbers and dashes."], hint: "Existing anchors such as sports and arts are used by the menu. Keep those values unless you also update the corresponding menu link." }
+              - label: "Placeholder Illustration"
                 name: category
                 widget: select
-                options: ["Campus", "Students", "Events", "Digital Academy", "NGO"]
+                options:
+                  - { label: "Sports", value: sports }
+                  - { label: "Cultural & Arts", value: arts }
+                  - { label: "Digital Lab", value: digital }
+                  - { label: "Science & Library", value: science }
+                  - { label: "Skills Center", value: skills }
+                  - { label: "Community", value: community }
+                  - { label: "General Photo", value: general }
