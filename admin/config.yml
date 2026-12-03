@@ -1,12 +1,13 @@
 # =====================================================================
-#  R.P. Memorial Public School · Janardan Sewa Samiti — Decap CMS config
-#  Dashboard: https://YOUR-SITE.netlify.app/admin/
-#  IMPORTANT: Decap only saves fields defined here. If you add a key to
+#  R.P. Memorial Public School · Janardan Sewa Samiti — Sveltia CMS config
+#  Dashboard: https://rp-memorial-website.netlify.app/admin/
+#  IMPORTANT: The CMS only saves fields defined here. If you add a key to
 #  a JSON file by hand, add the matching field below too.
 # =====================================================================
 
 backend:
-  name: git-gateway
+  name: github
+  repo: rampusramnagar/rp-memorial-website
   branch: main
   commit_messages:
     create: "Create {{collection}} “{{slug}}”"
@@ -14,22 +15,16 @@ backend:
     uploadMedia: "Upload “{{path}}”"
     deleteMedia: "Delete “{{path}}”"
 
-# To edit on your own computer without Netlify: uncomment the next line,
-# run `npx decap-server` in this folder, and serve the site locally.
-# local_backend: true
-
-site_url: https://YOUR-SITE.netlify.app      # <-- replace after first deploy
-display_url: https://YOUR-SITE.netlify.app   # <-- replace after first deploy
+site_url: https://rp-memorial-website.netlify.app
+display_url: https://rp-memorial-website.netlify.app
 logo_url: /images/logo.png
 
 media_folder: "images/uploads"
 public_folder: "/images/uploads"
 
-locale: en
-
 collections:
   # ---------------------------------------------------------------
-  # 1. SITE SETTINGS & CONTENT  →  content/site-data.json
+  # 1. SITE SETTINGS & CONTENT  →  site-data.json
   # ---------------------------------------------------------------
   - name: site
     label: "Site Settings & Content"
@@ -40,7 +35,7 @@ collections:
     files:
       - name: site_data
         label: "Homepage — All Sections"
-        file: "content/site-data.json"
+        file: "site-data.json"
         fields:
           # ---------- SEO ----------
           - label: "SEO & Browser Tab"
@@ -380,7 +375,7 @@ collections:
                       - { label: "Caption", name: caption, widget: string, required: false }
 
   # ---------------------------------------------------------------
-  # 2. BLOG & SCHOOL NEWS  →  content/blogs.json
+  # 2. BLOG & SCHOOL NEWS  →  blogs.json
   # ---------------------------------------------------------------
   - name: blog
     label: "Blog & School News"
@@ -391,7 +386,7 @@ collections:
     files:
       - name: blogs
         label: "All Blog Posts"
-        file: "content/blogs.json"
+        file: "blogs.json"
         fields:
           - label: "Posts"
             name: posts
@@ -412,7 +407,7 @@ collections:
               - { label: "Body", name: body, widget: markdown }
 
   # ---------------------------------------------------------------
-  # 3. PHOTO GALLERY & MEDIA  →  content/gallery.json
+  # 3. PHOTO GALLERY & MEDIA  →  gallery.json
   # ---------------------------------------------------------------
   - name: gallery
     label: "Photo Gallery & Media"
@@ -423,7 +418,7 @@ collections:
     files:
       - name: gallery
         label: "Campus Gallery"
-        file: "content/gallery.json"
+        file: "gallery.json"
         fields:
           - { label: "Section Title", name: title, widget: string }
           - { label: "Intro", name: intro, widget: text, required: false }

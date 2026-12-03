@@ -1,31 +1,25 @@
 # R.P. Memorial Public School · Janardan Sewa Samiti — Website + Visual CMS
 
-A static website you edit visually at `/admin` (Decap CMS + Netlify Identity + Git Gateway). No build step.
+A static website you edit visually at `/admin/` with Sveltia CMS and GitHub. No build step.
 
 ## Folder structure
 
 ```
-index.html              ← the website (reads content/*.json, has built-in fallback content)
-netlify.toml            ← Netlify settings (no build needed)
+index.html              ← the website (reads the JSON files below, has built-in fallback content)
 admin/index.html        ← the CMS dashboard (open /admin/)
 admin/config.yml        ← CMS fields & page builder schema
-content/site-data.json  ← all homepage text, people, notices, results, custom sections
-content/blogs.json      ← blog posts
-content/gallery.json    ← gallery photos
+site-data.json          ← all homepage text, people, notices, results, custom sections
+blogs.json              ← blog posts
+gallery.json            ← gallery photos
 images/                 ← put your photos here (see list below)
 images/uploads/         ← photos uploaded through the CMS land here
 ```
 
-## Go live in 15 minutes
+## Sign in to the CMS
 
-1. **Create a GitHub repository** (e.g. `rpmps-website`) and upload this whole folder to the `main` branch.
-2. **Netlify → Add new site → Import from Git** → pick the repo. Leave the build command empty and set the publish directory to `.`. Deploy.
-3. **Enable login:** Site configuration → **Identity** → *Enable Identity*.
-   - Registration → set to **Invite only**.
-   - Services → **Git Gateway** → *Enable Git Gateway*.
-4. **Invite editors:** Identity → *Invite users* → enter your email (and your uncle's or the school office's). Open the invite email, set a password, and you'll be taken to `/admin/`.
-5. **Forms:** Site configuration → **Forms** → enable form detection, then redeploy once. Submissions appear under *Forms → school-inquiry*. Add an email notification under *Forms → Form notifications*.
-6. In `admin/config.yml`, replace `YOUR-SITE.netlify.app` with your real address (or custom domain).
+Open `/admin/` on the deployed site and choose **Sign In with Token**. Follow the prompt to create a GitHub personal access token for `rampusramnagar/rp-memorial-website`. Editors need write access to the repository to save changes to `main`.
+
+To manage the school's inquiry form and its notifications, open Manage and search for 'Forms'.
 
 ## Things to fill in first (all from /admin)
 
@@ -62,5 +56,4 @@ Each section has a **Position** dropdown (After Hero, After Academics, Before Bl
 - Every CMS save is a Git commit, so Netlify redeploys automatically and changes go live in about 30 to 60 seconds.
 - Blog posts are shareable: each opens at `yoursite/#post-<slug>`, and the article has a *Share on WhatsApp* button.
 - Opening `index.html` directly from your computer works too (it uses the built-in fallback content). The form only submits once the site is deployed on Netlify.
-- **Decap only saves fields defined in `admin/config.yml`.** If you hand-edit a JSON file and add a new key, add the matching field in `config.yml` too, or the CMS will drop it on the next save.
-- Local editing without Netlify: uncomment `local_backend: true` in `config.yml`, run `npx decap-server`, and serve the folder (e.g. `npx serve`).
+- **The CMS only saves fields defined in `admin/config.yml`.** If you hand-edit a JSON file and add a new key, add the matching field to the config too.
