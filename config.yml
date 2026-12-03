@@ -1,0 +1,441 @@
+# =====================================================================
+#  R.P. Memorial Public School · Janardan Sewa Samiti — Decap CMS config
+#  Dashboard: https://YOUR-SITE.netlify.app/admin/
+#  IMPORTANT: Decap only saves fields defined here. If you add a key to
+#  a JSON file by hand, add the matching field below too.
+# =====================================================================
+
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    create: "Create {{collection}} “{{slug}}”"
+    update: "Update {{collection}} “{{slug}}”"
+    uploadMedia: "Upload “{{path}}”"
+    deleteMedia: "Delete “{{path}}”"
+
+# To edit on your own computer without Netlify: uncomment the next line,
+# run `npx decap-server` in this folder, and serve the site locally.
+# local_backend: true
+
+site_url: https://YOUR-SITE.netlify.app      # <-- replace after first deploy
+display_url: https://YOUR-SITE.netlify.app   # <-- replace after first deploy
+logo_url: /images/logo.png
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+locale: en
+
+collections:
+  # ---------------------------------------------------------------
+  # 1. SITE SETTINGS & CONTENT  →  content/site-data.json
+  # ---------------------------------------------------------------
+  - name: site
+    label: "Site Settings & Content"
+    description: "Edit every homepage section: hero, announcements, leadership, notices, results, Digital Academy, NGO, CSR and the custom page builder."
+    format: json
+    editor:
+      preview: false
+    files:
+      - name: site_data
+        label: "Homepage — All Sections"
+        file: "content/site-data.json"
+        fields:
+          # ---------- SEO ----------
+          - label: "SEO & Browser Tab"
+            name: meta
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Site Title", name: site_title, widget: string }
+              - { label: "Site Description (Google snippet)", name: site_description, widget: text }
+
+          # ---------- ANNOUNCEMENT ----------
+          - label: "📢 Announcement Ticker (top bar)"
+            name: announcement
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Show ticker", name: enabled, widget: boolean, default: true }
+              - label: "Announcements"
+                name: items
+                widget: list
+                field: { label: "Announcement", name: item, widget: string }
+
+          # ---------- CONTACT ----------
+          - label: "Contact, Social & Links"
+            name: contact
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Email", name: email, widget: string }
+              - { label: "Phone (as displayed)", name: phone, widget: string }
+              - { label: "WhatsApp Number (digits with country code, e.g. 919876543210)", name: whatsapp_number, widget: string }
+              - { label: "WhatsApp Channel / Group URL", name: whatsapp_channel_url, widget: string, required: false }
+              - { label: "Full Address", name: address, widget: text }
+              - { label: "Google Maps Link", name: maps_url, widget: string }
+              - { label: "Office Hours", name: office_hours, widget: string, required: false }
+              - { label: "YouTube Channel URL", name: youtube_url, widget: string, required: false }
+              - { label: "Facebook URL", name: facebook_url, widget: string, required: false }
+              - { label: "Instagram URL", name: instagram_url, widget: string, required: false }
+              - { label: "Google Drive — Main Results Folder", name: results_drive_url, widget: string, required: false }
+
+          # ---------- HERO ----------
+          - label: "Hero (top banner)"
+            name: hero
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Eyebrow Badge", name: eyebrow, widget: string }
+              - { label: "Headline", name: headline, widget: string }
+              - { label: "Subheadline", name: subheadline, widget: text }
+              - { label: "Hero Image", name: image, widget: image, required: false }
+              - { label: "Image Caption", name: image_caption, widget: string, required: false }
+              - { label: "Button 1 — Admission", name: cta_admission_label, widget: string }
+              - { label: "Button 2 — Live Classes", name: cta_live_label, widget: string }
+              - { label: "Button 3 — CSR", name: cta_csr_label, widget: string }
+
+          - label: "Trust Strip (4 highlights under hero)"
+            name: trust_strip
+            widget: list
+            collapsed: true
+            summary: "{{fields.value}} — {{fields.label}}"
+            fields:
+              - { label: "Icon (Lucide name, e.g. award)", name: icon, widget: string, hint: "Browse icons at lucide.dev/icons" }
+              - { label: "Value", name: value, widget: string }
+              - { label: "Label", name: label, widget: string }
+
+          # ---------- LEGACY ----------
+          - label: "Family Legacy Story"
+            name: legacy
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: eyebrow, widget: string }
+              - { label: "Title", name: title, widget: string }
+              - { label: "Story", name: story, widget: markdown }
+              - { label: "Quote", name: quote, widget: text, required: false }
+              - { label: "Quote Attribution", name: quote_author, widget: string, required: false }
+              - label: "Milestones"
+                name: milestones
+                widget: list
+                summary: "{{fields.year}} — {{fields.text}}"
+                fields:
+                  - { label: "Year / Label", name: year, widget: string }
+                  - { label: "Text", name: text, widget: string }
+              - { label: "Next-Gen Leadership — Title", name: next_gen_title, widget: string, required: false }
+              - { label: "Next-Gen Leadership — Text", name: next_gen_text, widget: text, required: false }
+
+          - label: "Leadership Cards (gold portrait frames)"
+            name: leaders
+            widget: list
+            collapsed: true
+            summary: "{{fields.name}} — {{fields.role}}"
+            fields:
+              - { label: "Full Name", name: name, widget: string }
+              - { label: "Role", name: role, widget: string }
+              - { label: "Tag", name: tag, widget: string, required: false }
+              - { label: "Portrait Photo", name: photo, widget: image, required: false }
+              - { label: "Short Bio", name: bio, widget: text }
+
+          - label: "Governing Committee & Faculty"
+            name: team
+            widget: list
+            collapsed: true
+            summary: "{{fields.name}} — {{fields.role}}"
+            fields:
+              - { label: "Name", name: name, widget: string }
+              - { label: "Role", name: role, widget: string }
+              - label: "Badge"
+                name: badge
+                widget: select
+                options: ["Management", "Governing Committee", "Faculty", "Digital Academy", "Support Staff"]
+              - { label: "Photo (optional)", name: photo, widget: image, required: false }
+
+          # ---------- ACADEMICS ----------
+          - label: "Academics — Wings"
+            name: academics
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: eyebrow, widget: string }
+              - { label: "Title", name: title, widget: string }
+              - { label: "Intro", name: intro, widget: text }
+              - label: "Wings"
+                name: wings
+                widget: list
+                summary: "{{fields.title}} ({{fields.classes}})"
+                fields:
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Classes", name: classes, widget: string }
+                  - { label: "Icon (Lucide name)", name: icon, widget: string }
+                  - { label: "Description", name: description, widget: text }
+                  - label: "Highlights"
+                    name: highlights
+                    widget: list
+                    field: { label: "Highlight", name: highlight, widget: string }
+
+          - label: "📌 Notice Board & Circulars"
+            name: notices
+            widget: list
+            collapsed: true
+            summary: "{{fields.date}} — {{fields.title}}"
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Date", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD MMM YYYY", time_format: false }
+              - label: "Category"
+                name: category
+                widget: select
+                options: ["Admissions", "Circular", "Exams", "Holiday", "Digital Academy", "Event", "Scholarship"]
+              - { label: "Link / PDF (optional — paste a Drive link or upload below)", name: link, widget: string, required: false, hint: "Paste a Google Drive link, a website link like #csr, or leave empty." }
+
+          - label: "🏅 Exam Results & Marksheets"
+            name: results
+            widget: list
+            collapsed: true
+            summary: "{{fields.class_name}} — {{fields.exam}}"
+            fields:
+              - { label: "Class", name: class_name, widget: string }
+              - { label: "Exam", name: exam, widget: string }
+              - { label: "Summary", name: summary, widget: string, required: false }
+              - { label: "Google Drive Folder Link", name: link, widget: string, hint: "In Google Drive: right-click folder → Share → Anyone with the link → Viewer → Copy link" }
+
+          - label: "Academic Calendar"
+            name: calendar
+            widget: list
+            collapsed: true
+            summary: "{{fields.date}} — {{fields.event}}"
+            fields:
+              - { label: "Date / Month", name: date, widget: string }
+              - { label: "Event", name: event, widget: string }
+          - { label: "Calendar Note", name: calendar_note, widget: string, required: false }
+
+          - label: "Scholarships"
+            name: scholarships
+            widget: list
+            collapsed: true
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Description", name: description, widget: text }
+
+          # ---------- DIGITAL ACADEMY ----------
+          - label: "🤖 Digital Academy (Frugal AI Lab) & YouTube"
+            name: academy
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: eyebrow, widget: string }
+              - { label: "Title", name: title, widget: string }
+              - { label: "Intro", name: intro, widget: text }
+              - label: "Virtual Bridge Steps"
+                name: bridge_steps
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Icon (Lucide name)", name: icon, widget: string }
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Text", name: text, widget: text }
+              - label: "YouTube Video ID"
+                name: youtube_video_id
+                widget: string
+                required: false
+                hint: "The 11 characters after v= in a YouTube link. For youtube.com/watch?v=dQw4w9WgXcQ the ID is dQw4w9WgXcQ"
+              - label: "YouTube Channel ID (for automatic LIVE stream — optional)"
+                name: youtube_live_channel_id
+                widget: string
+                required: false
+                hint: "Starts with UC… (YouTube Studio → Settings → Channel → Advanced). If filled, the player shows your current live stream instead of the video above."
+              - { label: "Player Caption", name: player_caption, widget: string, required: false }
+              - label: "Curriculum Tracks"
+                name: tracks
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Icon (Lucide name)", name: icon, widget: string }
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Level", name: level, widget: string }
+                  - { label: "Description", name: description, widget: text }
+                  - label: "Modules"
+                    name: modules
+                    widget: list
+                    field: { label: "Module", name: module, widget: string }
+              - { label: "Quiz Button Label", name: quiz_label, widget: string }
+              - { label: "Quiz / Certificate Form URL (e.g. Google Form)", name: quiz_url, widget: string, required: false }
+
+          # ---------- NGO ----------
+          - label: "🤝 Janardan Sewa Samiti (NGO Impact)"
+            name: ngo
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: eyebrow, widget: string }
+              - { label: "Title", name: title, widget: string }
+              - { label: "Intro", name: intro, widget: text }
+              - label: "Programmes"
+                name: programs
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Icon (Lucide name)", name: icon, widget: string }
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Description", name: description, widget: text }
+                  - { label: "Image", name: image, widget: image, required: false }
+                  - label: "Key Points"
+                    name: points
+                    widget: list
+                    field: { label: "Point", name: point, widget: string }
+
+          # ---------- CSR ----------
+          - label: "💼 CSR & Partnerships"
+            name: csr
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: eyebrow, widget: string }
+              - { label: "Title", name: title, widget: string }
+              - { label: "Intro", name: intro, widget: text }
+              - label: "Fundable Interventions"
+                name: interventions
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Icon (Lucide name)", name: icon, widget: string }
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Description", name: description, widget: text }
+              - { label: "Compliance Note", name: compliance_note, widget: text, required: false }
+              - { label: "Dossier Button Label", name: dossier_label, widget: string }
+
+          # ---------- PAGE BUILDER ----------
+          - label: "🧩 Custom Page Sections (Page Builder)"
+            name: custom_sections
+            widget: list
+            required: false
+            collapsed: true
+            hint: "Add unlimited new sections. Choose a type, then choose WHERE on the homepage it should appear."
+            types:
+              - label: "Text + Image"
+                name: text_image
+                widget: object
+                summary: "📝 {{fields.heading}} ({{fields.position}})"
+                fields:
+                  - &position
+                    label: "Position on Homepage"
+                    name: position
+                    widget: select
+                    default: before_blog
+                    options:
+                      - { label: "After Hero", value: after_hero }
+                      - { label: "After Legacy & Leadership", value: after_legacy }
+                      - { label: "After Academics & Results", value: after_academics }
+                      - { label: "After Frugal AI Lab", value: after_ai_lab }
+                      - { label: "After NGO Impact", value: after_ngo }
+                      - { label: "Before Blog & News", value: before_blog }
+                      - { label: "Before CSR & Admissions", value: before_contact }
+                  - &anchor { label: "Anchor ID (optional, e.g. annual-day)", name: anchor_id, widget: string, required: false }
+                  - { label: "Eyebrow (small label)", name: eyebrow, widget: string, required: false }
+                  - { label: "Heading", name: heading, widget: string }
+                  - { label: "Body", name: body, widget: markdown }
+                  - { label: "Image", name: image, widget: image, required: false }
+                  - { label: "Image Side", name: image_position, widget: select, options: ["left", "right"], default: "right" }
+                  - { label: "Background", name: background, widget: select, options: ["ivory", "white", "navy"], default: "ivory" }
+                  - { label: "Button Label (optional)", name: button_label, widget: string, required: false }
+                  - { label: "Button Link (optional)", name: button_link, widget: string, required: false }
+              - label: "YouTube Video Spotlight"
+                name: video_spotlight
+                widget: object
+                summary: "🎬 {{fields.heading}} ({{fields.position}})"
+                fields:
+                  - *position
+                  - *anchor
+                  - { label: "Heading", name: heading, widget: string }
+                  - { label: "Description", name: description, widget: text, required: false }
+                  - { label: "YouTube Video ID", name: youtube_id, widget: string, hint: "11 characters after v= in the YouTube link" }
+              - label: "Announcement Banner"
+                name: announcement_banner
+                widget: object
+                summary: "📢 {{fields.message}}"
+                fields:
+                  - *position
+                  - { label: "Message", name: message, widget: string }
+                  - { label: "Link Label (optional)", name: link_label, widget: string, required: false }
+                  - { label: "Link URL (optional)", name: link_url, widget: string, required: false }
+                  - { label: "Colour", name: tone, widget: select, options: ["gold", "emerald", "navy"], default: "gold" }
+              - label: "Photo Gallery"
+                name: photo_gallery
+                widget: object
+                summary: "🖼️ {{fields.heading}} ({{fields.position}})"
+                fields:
+                  - *position
+                  - *anchor
+                  - { label: "Heading", name: heading, widget: string }
+                  - { label: "Description", name: description, widget: text, required: false }
+                  - label: "Photos"
+                    name: photos
+                    widget: list
+                    summary: "{{fields.caption}}"
+                    fields:
+                      - { label: "Image", name: image, widget: image }
+                      - { label: "Caption", name: caption, widget: string, required: false }
+
+  # ---------------------------------------------------------------
+  # 2. BLOG & SCHOOL NEWS  →  content/blogs.json
+  # ---------------------------------------------------------------
+  - name: blog
+    label: "Blog & School News"
+    description: "Write and publish articles, event reports and notices. Newest posts appear first on the website."
+    format: json
+    editor:
+      preview: false
+    files:
+      - name: blogs
+        label: "All Blog Posts"
+        file: "content/blogs.json"
+        fields:
+          - label: "Posts"
+            name: posts
+            widget: list
+            summary: "{{fields.date}} · {{fields.category}} · {{fields.title}}"
+            add_to_top: true
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "URL Slug (lowercase-with-dashes)", name: slug, widget: string, pattern: ['^[a-z0-9-]+$', "Use only lowercase letters, numbers and dashes"] }
+              - { label: "Date", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD MMM YYYY", time_format: false }
+              - { label: "Author", name: author, widget: string, default: "School Office" }
+              - label: "Category"
+                name: category
+                widget: select
+                options: ["AI & Tech", "School Events", "NGO Impact", "Notices"]
+              - { label: "Cover Image", name: cover, widget: image, required: false }
+              - { label: "Summary (shown on card)", name: summary, widget: text }
+              - { label: "Body", name: body, widget: markdown }
+
+  # ---------------------------------------------------------------
+  # 3. PHOTO GALLERY & MEDIA  →  content/gallery.json
+  # ---------------------------------------------------------------
+  - name: gallery
+    label: "Photo Gallery & Media"
+    description: "Upload campus, student, event and workshop photos with captions."
+    format: json
+    editor:
+      preview: false
+    files:
+      - name: gallery
+        label: "Campus Gallery"
+        file: "content/gallery.json"
+        fields:
+          - { label: "Section Title", name: title, widget: string }
+          - { label: "Intro", name: intro, widget: text, required: false }
+          - label: "Photos"
+            name: photos
+            widget: list
+            summary: "{{fields.category}} · {{fields.caption}}"
+            add_to_top: true
+            fields:
+              - { label: "Photo", name: image, widget: image }
+              - { label: "Caption", name: caption, widget: string }
+              - label: "Category"
+                name: category
+                widget: select
+                options: ["Campus", "Students", "Events", "Digital Academy", "NGO"]

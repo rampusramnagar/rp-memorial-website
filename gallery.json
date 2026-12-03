@@ -1,0 +1,12 @@
+{
+  "title": "Campus Gallery",
+  "intro": "Moments from classrooms, celebrations, digital classes and Janardan Sewa Samiti's work in the villages.",
+  "photos": [
+    { "image": "images/hero-campus.jpg", "caption": "Our Ramnagar campus", "category": "Campus" },
+    { "image": "images/ai-lab.jpg", "caption": "Weekend live class in the smartphone-to-TV classroom", "category": "Digital Academy" },
+    { "image": "images/ngo-women-skill.jpg", "caption": "Women's tailoring & digital self-reliance batch", "category": "NGO" },
+    { "image": "images/sports-day.jpg", "caption": "Annual Sports Day", "category": "Events" },
+    { "image": "images/assembly.jpg", "caption": "Morning prayer assembly", "category": "Campus" },
+    { "image": "images/campus-life.jpg", "caption": "Learning together in the Foundational Wing", "category": "Students" }
+  ]
+}
