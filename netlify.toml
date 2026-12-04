@@ -1,0 +1,25 @@
+# Netlify: pre-render every page from content/*.json on each deploy (no npm install needed)
+[build]
+  publish = "."
+  command = "node scripts/build.js"
+
+# A custom page created in /admin is served from /p/<slug>.html after the next deploy.
+# Until that file exists, this fallback renders it in the browser.
+[[redirects]]
+  from = "/p/*"
+  to = "/page.html?slug=:splat"
+  status = 200
+
+[[headers]]
+  for = "/content/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

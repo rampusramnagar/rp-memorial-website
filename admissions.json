@@ -1,0 +1,111 @@
+{
+  "en": {
+    "hero": {
+      "eyebrow": "Admissions 2026–27",
+      "title": "Admissions, news & inquiries",
+      "intro": "Admission at R.P. Memorial is simple and personal. Come and see the school, meet the Principal, and ask us anything. You will always speak to a person, not a form.",
+      "image": "https://images.unsplash.com/photo-1636772523547-5577d04e8dc1?auto=format&fit=crop&w=1600&q=80"
+    },
+    "steps": [
+      {
+        "title": "Send an inquiry or visit",
+        "text": "Fill in the inquiry form below, message us on WhatsApp or simply come to the office between 8 AM and 2 PM, Monday to Saturday."
+      },
+      {
+        "title": "Meet us and see the campus",
+        "text": "Walk through the classrooms with your child and meet the Principal. Ask about teachers, timings, transport and fees."
+      },
+      {
+        "title": "Short interaction with your child",
+        "text": "For Class 1 and above, a friendly conversation and a short reading and number check help us place your child in the right class. It is not a test to pass or fail."
+      },
+      {
+        "title": "Submit documents and fee",
+        "text": "Bring the documents listed below. The office confirms the fee in writing and tells you about any scholarship your child may be eligible for."
+      },
+      {
+        "title": "First day of school",
+        "text": "Your child receives a timetable, book list and uniform details. The class teacher calls you within the first two weeks to tell you how they are settling in."
+      }
+    ],
+    "documents": [
+      "Birth certificate of the child",
+      "Aadhaar card of the child and a parent",
+      "Transfer certificate and last report card (Class 2 onwards)",
+      "Four passport-size photographs",
+      "Caste or income certificate, only if applying for a concession"
+    ],
+    "documents_note": "Please confirm the final list with the school office before your visit.",
+    "blog": {
+      "eyebrow": "Blog & School Chronicles",
+      "title": "Stories from Ramnagar"
+    },
+    "inquiry": {
+      "eyebrow": "Send an Inquiry",
+      "title": "Ask us anything",
+      "intro": "For admissions, partnerships, volunteering or anything else. The school office replies within two working days; WhatsApp is usually faster.",
+      "categories": [
+        "Student Admission (Nursery – Class 10)",
+        "CSR / Govt. Scheme / Grant Partnership",
+        "Volunteer Educator / Tech Mentor",
+        "General Inquiry"
+      ],
+      "success": "Thank you. Your inquiry has reached the school office, and we will call you within two working days."
+    },
+    "hidden_sections": [],
+    "blocks": []
+  },
+  "hi": {
+    "hero": {
+      "eyebrow": "प्रवेश 2026–27",
+      "title": "प्रवेश, समाचार और पूछताछ",
+      "intro": "आर.पी. मेमोरियल में प्रवेश सरल और आत्मीय है। विद्यालय देखने आइए, प्रधानाचार्या से मिलिए, और जो चाहें पूछिए। आप हमेशा किसी व्यक्ति से बात करेंगे, किसी फ़ॉर्म से नहीं।"
+    },
+    "steps": [
+      {
+        "title": "पूछताछ भेजें या आइए",
+        "text": "नीचे दिया पूछताछ फ़ॉर्म भरें, हमें व्हाट्सऐप करें, या सोमवार से शनिवार सुबह 8 से दोपहर 2 बजे के बीच सीधे कार्यालय आ जाएँ।"
+      },
+      {
+        "title": "हमसे मिलें, परिसर देखें",
+        "text": "अपने बच्चे के साथ कक्षाएँ देखें और प्रधानाचार्या से मिलें। शिक्षकों, समय, वाहन और शुल्क के बारे में पूछें।"
+      },
+      {
+        "title": "बच्चे से छोटी-सी बातचीत",
+        "text": "कक्षा 1 और उससे ऊपर के लिए एक मैत्रीपूर्ण बातचीत और थोड़ी पढ़ने-गिनने की जाँच, ताकि बच्चे को सही कक्षा मिले। यह पास-फ़ेल वाली परीक्षा नहीं है।"
+      },
+      {
+        "title": "दस्तावेज़ और शुल्क जमा करें",
+        "text": "नीचे लिखे दस्तावेज़ लाएँ। कार्यालय शुल्क लिखित में बताता है और यह भी कि आपका बच्चा किस छात्रवृत्ति के योग्य हो सकता है।"
+      },
+      {
+        "title": "विद्यालय का पहला दिन",
+        "text": "बच्चे को समय-सारणी, किताबों की सूची और वर्दी की जानकारी मिलती है। पहले दो हफ़्तों में कक्षाध्यापक आपको फ़ोन करके बताते हैं कि बच्चा कैसे घुल-मिल रहा है।"
+      }
+    ],
+    "documents": [
+      "बच्चे का जन्म प्रमाण-पत्र",
+      "बच्चे और एक अभिभावक का आधार कार्ड",
+      "स्थानांतरण प्रमाण-पत्र और पिछला रिपोर्ट कार्ड (कक्षा 2 से आगे)",
+      "चार पासपोर्ट साइज़ फ़ोटो",
+      "जाति या आय प्रमाण-पत्र, केवल शुल्क छूट के आवेदन पर"
+    ],
+    "documents_note": "आने से पहले कृपया विद्यालय कार्यालय से दस्तावेज़ों की अंतिम सूची की पुष्टि कर लें।",
+    "blog": {
+      "eyebrow": "समाचार और विद्यालय की कहानियाँ",
+      "title": "रामनगर से कहानियाँ"
+    },
+    "inquiry": {
+      "eyebrow": "पूछताछ भेजें",
+      "title": "जो चाहें, पूछिए",
+      "intro": "प्रवेश, साझेदारी, स्वयंसेवा या कुछ भी और। विद्यालय कार्यालय दो कार्य-दिवसों में उत्तर देता है; व्हाट्सऐप पर अक्सर जल्दी जवाब मिल जाता है।",
+      "categories": [
+        "विद्यार्थी प्रवेश (नर्सरी – कक्षा 10)",
+        "CSR / सरकारी योजना / अनुदान साझेदारी",
+        "स्वयंसेवी शिक्षक / तकनीकी मार्गदर्शक",
+        "सामान्य पूछताछ"
+      ],
+      "success": "धन्यवाद। आपकी पूछताछ विद्यालय कार्यालय तक पहुँच गई है, हम दो कार्य-दिवसों में आपको फ़ोन करेंगे।"
+    }
+  }
+}

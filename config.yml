@@ -1,0 +1,4162 @@
+# =====================================================================
+#  R.P. Memorial Public School · Janardan Sewa Samiti — Sveltia CMS
+#  Dashboard: https://rp-memorial-website.netlify.app/admin/
+#  Every save commits to GitHub → Netlify rebuilds → live in ~1 minute.
+#  NOTE: the CMS only keeps fields defined here. If you add a key to a
+#  JSON file by hand, add the matching field below as well.
+# =====================================================================
+#  BILINGUAL (v2.0): every text field has an English and a हिंदी version.
+#  In the editor, switch language at the top of the entry, or use Sveltia's
+#  side-by-side view. Empty Hindi fields fall back to English on the website.
+#  Photos, links, dates and dropdowns are shared by both languages.
+# =====================================================================
+
+backend:
+  name: github
+  repo: rampusramnagar/rp-memorial-website
+  branch: main
+  commit_messages:
+    create: Create {{collection}} “{{slug}}”
+    update: Update {{collection}} “{{slug}}”
+    uploadMedia: Upload “{{path}}”
+    deleteMedia: Delete “{{path}}”
+i18n:
+  structure: single_file
+  locales:
+  - en
+  - hi
+  default_locale: en
+site_url: https://rp-memorial-website.netlify.app
+display_url: https://rp-memorial-website.netlify.app
+logo_url: /images/logo.png
+media_folder: images/uploads
+public_folder: /images/uploads
+collections:
+- name: theme
+  label: 🎨 Theme & Color Studio
+  description: Brand colours, fonts and corner style, applied across every page.
+  format: json
+  editor:
+    preview: false
+  files:
+  - name: theme
+    label: Theme & Colours
+    file: content/theme.json
+    fields:
+    - label: Primary brand colour (headers, footer, dark sections)
+      name: primary
+      widget: color
+      default: '#0B1F3A'
+    - label: Secondary accent colour (labels, highlights)
+      name: accent
+      widget: color
+      default: '#D97706'
+    - label: Action / button colour
+      name: action
+      widget: color
+      default: '#059669'
+    - label: Page background tint
+      name: background
+      widget: color
+      default: '#F8FAFC'
+    - label: Font style
+      name: font_preset
+      widget: select
+      default: classic
+      options:
+      - label: 'Classic: Playfair Display + Plus Jakarta Sans'
+        value: classic
+      - label: 'Heritage: Noto Serif + Mukta (best for Hindi text)'
+        value: heritage
+      - label: 'Modern: DM Serif Display + DM Sans'
+        value: modern
+      - label: 'Clean: Plus Jakarta Sans only'
+        value: clean
+    - label: Corner style
+      name: corner_style
+      widget: select
+      default: soft
+      options:
+      - label: Sharp
+        value: sharp
+      - label: Soft
+        value: soft
+      - label: Rounded
+        value: rounded
+- name: site
+  label: 🏫 School, Home, Leadership & Faculty
+  description: Logo, contact details, menu, homepage sections, founders, Principal, trustees, the 15-teacher faculty directory, notices and results.
+  format: json
+  editor:
+    preview: false
+  files:
+  - name: site_data
+    label: School Settings & Homepage
+    file: content/site-data.json
+    fields:
+    - label: Branding & Logo
+      name: brand
+      widget: object
+      collapsed: true
+      fields:
+      - label: School name
+        name: school_name
+        widget: string
+        i18n: true
+      - label: Crest letters (shown when no logo is uploaded)
+        name: monogram
+        widget: string
+        i18n: duplicate
+      - label: Place
+        name: place
+        widget: string
+        i18n: true
+      - label: Established
+        name: established
+        widget: string
+        i18n: true
+      - label: Society / NGO name
+        name: society_name
+        widget: string
+        i18n: true
+      - label: Tagline
+        name: tagline
+        widget: string
+        required: false
+        i18n: true
+      - label: Logo (square PNG with transparent background)
+        name: logo
+        widget: image
+        required: false
+        i18n: duplicate
+      - label: Footer 'about' text
+        name: footer_about
+        widget: text
+        i18n: true
+      i18n: true
+    - label: Contact & Social Links
+      name: contact
+      widget: object
+      collapsed: true
+      fields:
+      - label: Email
+        name: email
+        widget: string
+        i18n: duplicate
+      - label: Phone (as displayed)
+        name: phone
+        widget: string
+        required: false
+        i18n: duplicate
+      - label: Full address
+        name: address
+        widget: text
+        i18n: true
+      - label: Google Maps link
+        name: maps_url
+        widget: string
+        i18n: duplicate
+      - label: Office hours
+        name: office_hours
+        widget: string
+        required: false
+        i18n: true
+      - label: YouTube channel URL
+        name: youtube_url
+        widget: string
+        required: false
+        i18n: duplicate
+      - label: Facebook URL
+        name: facebook_url
+        widget: string
+        required: false
+        i18n: duplicate
+      - label: Instagram URL
+        name: instagram_url
+        widget: string
+        required: false
+        i18n: duplicate
+      i18n: true
+    - label: 📢 Announcement Bar
+      name: announcement
+      widget: object
+      collapsed: true
+      fields:
+      - label: Show announcement bar
+        name: enabled
+        widget: boolean
+        default: true
+        i18n: duplicate
+      - label: Announcements
+        name: items
+        widget: list
+        field:
+          label: Announcement
+          name: item
+          widget: string
+          i18n: true
+        i18n: true
+      - label: Link label
+        name: link_label
+        widget: string
+        required: false
+        i18n: true
+      - label: Link
+        name: link_url
+        widget: string
+        required: false
+        i18n: duplicate
+      i18n: true
+    - label: 🧭 Main Menu (mega dropdowns)
+      name: navigation
+      widget: list
+      collapsed: true
+      summary: '{{fields.label}}'
+      hint: Custom pages with 'Show in top menu' switched on are added automatically.
+      fields:
+      - label: Menu label
+        name: label
+        widget: string
+        i18n: true
+      - label: Link
+        name: url
+        widget: string
+        i18n: duplicate
+      - label: Dropdown links
+        name: children
+        widget: list
+        required: false
+        summary: '{{fields.label}}'
+        fields:
+        - label: Label
+          name: label
+          widget: string
+          i18n: true
+        - label: Link
+          name: url
+          widget: string
+          i18n: duplicate
+        - label: Short description
+          name: description
+          widget: string
+          required: false
+          i18n: true
+        i18n: true
+      i18n: true
+    - label: 🏠 Homepage
+      name: home
+      widget: object
+      collapsed: true
+      fields:
+      - label: Hero banner
+        name: hero
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: string
+          i18n: true
+        - label: Headline
+          name: headline
+          widget: string
+          i18n: true
+        - label: Headline accent (second line, gold italic)
+          name: headline_accent
+          widget: string
+          required: false
+          i18n: true
+        - label: Subheadline
+          name: subheadline
+          widget: text
+          i18n: true
+        - label: Hero photo (wide JPEG, about 2000×1000)
+          name: image
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Main button label
+          name: primary_label
+          widget: string
+          i18n: true
+        - label: Main button link
+          name: primary_url
+          widget: string
+          i18n: duplicate
+        - label: Second button label
+          name: secondary_label
+          widget: string
+          required: false
+          i18n: true
+        - label: Second button link
+          name: secondary_url
+          widget: string
+          required: false
+          i18n: duplicate
+        i18n: true
+      - label: 4 Institutional metrics
+        name: metrics
+        widget: list
+        collapsed: true
+        summary: '{{fields.value}} · {{fields.label}}'
+        fields:
+        - label: Icon name
+          name: icon
+          widget: select
+          options:
+          - landmark
+          - graduation-cap
+          - users
+          - cpu
+          - sunrise
+          - hand
+          - message-circle
+          - lightbulb
+          - blocks
+          - book-open
+          - radio-tower
+          - globe
+          - tv
+          - sprout
+          - brain-circuit
+          - monitor-smartphone
+          - flask-conical
+          - scissors
+          - hand-heart
+          - megaphone
+          - presentation
+          - award
+          - heart
+          - star
+          - school
+          - shield-check
+          - calendar
+          - bell
+          - bot
+          - newspaper
+          - heart-handshake
+          - sparkles
+          i18n: duplicate
+        - label: Value
+          name: value
+          widget: string
+          i18n: true
+        - label: Label
+          name: label
+          widget: string
+          i18n: true
+        i18n: true
+      - label: Our Purpose & How Children Learn
+        name: purpose
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: string
+          i18n: true
+        - label: Title
+          name: title
+          widget: string
+          i18n: true
+        - label: Intro
+          name: intro
+          widget: text
+          i18n: true
+        - label: Cards
+          name: cards
+          widget: list
+          summary: '{{fields.title}}'
+          fields:
+          - label: Icon name
+            name: icon
+            widget: select
+            options:
+            - landmark
+            - graduation-cap
+            - users
+            - cpu
+            - sunrise
+            - hand
+            - message-circle
+            - lightbulb
+            - blocks
+            - book-open
+            - radio-tower
+            - globe
+            - tv
+            - sprout
+            - brain-circuit
+            - monitor-smartphone
+            - flask-conical
+            - scissors
+            - hand-heart
+            - megaphone
+            - presentation
+            - award
+            - heart
+            - star
+            - school
+            - shield-check
+            - calendar
+            - bell
+            - bot
+            - newspaper
+            - heart-handshake
+            - sparkles
+            i18n: duplicate
+          - label: Title
+            name: title
+            widget: string
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            i18n: true
+          i18n: true
+        i18n: true
+      - label: Leadership Spotlight (people come from 'Leadership' below)
+        name: spotlight
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: string
+          i18n: true
+        - label: Title
+          name: title
+          widget: string
+          i18n: true
+        - label: Intro
+          name: intro
+          widget: text
+          i18n: true
+        i18n: true
+      - label: Life at R.P. Memorial (6 photo cards)
+        name: life
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: string
+          i18n: true
+        - label: Title
+          name: title
+          widget: string
+          i18n: true
+        - label: Intro
+          name: intro
+          widget: text
+          i18n: true
+        - label: Cards
+          name: cards
+          widget: list
+          summary: '{{fields.title}}'
+          fields:
+          - label: Title
+            name: title
+            widget: string
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            i18n: true
+          - label: Photo (4:3)
+            name: image
+            widget: image
+            required: false
+            i18n: duplicate
+          - label: Link (optional)
+            name: link
+            widget: string
+            required: false
+            i18n: duplicate
+          i18n: true
+        i18n: true
+      - label: Video Showcase
+        name: video
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: string
+          i18n: true
+        - label: Title
+          name: title
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          i18n: true
+        - label: YouTube link or ID
+          name: youtube
+          widget: string
+          i18n: duplicate
+        - label: Caption
+          name: caption
+          widget: string
+          required: false
+          i18n: true
+        i18n: true
+      - label: Parent & Alumni Voices
+        name: voices
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: string
+          i18n: true
+        - label: Title
+          name: title
+          widget: string
+          i18n: true
+        - label: Intro
+          name: intro
+          widget: text
+          i18n: true
+        - label: Real quotes from parents / alumni (only add with their permission)
+          name: items
+          widget: list
+          required: false
+          summary: '{{fields.name}}'
+          fields:
+          - label: Quote
+            name: quote
+            widget: text
+            i18n: true
+          - label: Name
+            name: name
+            widget: string
+            i18n: true
+          - label: Relation (e.g. Parent of a Class 6 student)
+            name: relation
+            widget: string
+            i18n: true
+          - label: Photo (optional)
+            name: photo
+            widget: image
+            required: false
+            i18n: duplicate
+          i18n: true
+        - label: Text shown until quotes are added
+          name: invite_text
+          widget: text
+          i18n: true
+        i18n: true
+      - label: FAQ
+        name: faq
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: string
+          i18n: true
+        - label: Title
+          name: title
+          widget: string
+          i18n: true
+        - label: Questions
+          name: items
+          widget: list
+          summary: '{{fields.q}}'
+          fields:
+          - label: Question
+            name: q
+            widget: string
+            i18n: true
+          - label: Answer
+            name: a
+            widget: text
+            i18n: true
+          i18n: true
+        i18n: true
+      - label: Hide built-in sections
+        name: hidden_sections
+        widget: select
+        multiple: true
+        required: false
+        options:
+        - label: Our Purpose
+          value: purpose
+        - label: Leadership Spotlight
+          value: spotlight
+        - label: Notice Board & Results
+          value: notices
+        - label: Life at R.P. Memorial
+          value: life
+        - label: Video Showcase
+          value: video
+        - label: Parent Voices
+          value: voices
+        - label: FAQ
+          value: faq
+        i18n: duplicate
+      - label: 🧩 Page Builder Blocks (add, delete, drag to reorder)
+        name: blocks
+        widget: list
+        required: false
+        collapsed: true
+        hint: Extra sections for this page. Choose 'Top' to show a block right after the banner, or 'Bottom' to show it after the built-in sections.
+        types:
+        - label: Hero / Banner
+          name: hero
+          widget: object
+          summary: 🖼️ {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Subtext
+            name: subtext
+            widget: text
+            required: false
+            i18n: true
+          - label: Background photo
+            name: image
+            widget: image
+            required: false
+            i18n: duplicate
+          - label: Button 1 label
+            name: button1_label
+            widget: string
+            required: false
+            i18n: true
+          - label: Button 1 link
+            name: button1_url
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Button 2 label
+            name: button2_label
+            widget: string
+            required: false
+            i18n: true
+          - label: Button 2 link
+            name: button2_url
+            widget: string
+            required: false
+            i18n: duplicate
+        - label: Rich Text + Image
+          name: text_image
+          widget: object
+          summary: 📝 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Small label
+            name: eyebrow
+            widget: string
+            required: false
+            i18n: true
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Text
+            name: body
+            widget: markdown
+            i18n: true
+          - label: Photo (4:3)
+            name: image
+            widget: image
+            required: false
+            i18n: duplicate
+          - label: Photo side
+            name: layout
+            widget: select
+            options:
+            - label: Photo right
+              value: right
+            - label: Photo left
+              value: left
+            default: right
+            i18n: duplicate
+          - label: Background
+            name: background
+            widget: select
+            options:
+            - label: Light
+              value: light
+            - label: Tinted
+              value: tint
+            - label: Dark (brand colour)
+              value: dark
+            default: light
+            i18n: duplicate
+          - label: Button label
+            name: button_label
+            widget: string
+            required: false
+            i18n: true
+          - label: Button link
+            name: button_url
+            widget: string
+            required: false
+            i18n: duplicate
+        - label: YouTube Video / Live Stream
+          name: video
+          widget: object
+          summary: 🎬 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            required: false
+            i18n: true
+          - label: YouTube link or video ID (or a channel ID starting UC… for a live stream)
+            name: youtube
+            widget: string
+            i18n: duplicate
+          - label: Caption
+            name: caption
+            widget: string
+            required: false
+            i18n: true
+        - label: Photo Gallery Grid
+          name: gallery
+          widget: object
+          summary: 📷 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            required: false
+            i18n: true
+          - label: Photos
+            name: photos
+            widget: list
+            summary: '{{fields.caption}}'
+            fields:
+            - label: Photo
+              name: image
+              widget: image
+              i18n: duplicate
+            - label: Caption
+              name: caption
+              widget: string
+              required: false
+              i18n: true
+            i18n: true
+        - label: Notice / Fee / Data Table
+          name: table
+          widget: object
+          summary: 📊 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            required: false
+            i18n: true
+          - label: Column headings
+            name: columns
+            widget: list
+            field:
+              label: Column
+              name: column
+              widget: string
+              i18n: true
+            i18n: true
+          - label: Rows
+            name: rows
+            widget: list
+            fields:
+            - label: Cells (one per column, in order)
+              name: cells
+              widget: list
+              field:
+                label: Cell
+                name: cell
+                widget: string
+                i18n: true
+              i18n: true
+            i18n: true
+        - label: Custom Integration / Embed (Razorpay, UPI, Google Form, chatbot…)
+          name: embed
+          widget: object
+          summary: 🔌 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            required: false
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            required: false
+            i18n: true
+          - label: Embed code (paste the HTML / iframe / script you were given)
+            name: html
+            widget: text
+            required: false
+            hint: Only paste code from services you trust. Leave empty to hide this block.
+            i18n: duplicate
+          - label: Minimum height in pixels (optional)
+            name: height
+            widget: string
+            required: false
+            i18n: duplicate
+        i18n: true
+      i18n: true
+    - label: 👥 Leadership
+      name: leadership
+      widget: object
+      collapsed: true
+      fields:
+      - label: Our Inspiration (In Loving Memory)
+        name: inspiration
+        widget: object
+        collapsed: true
+        fields:
+        - label: Full name
+          name: name
+          widget: string
+          i18n: true
+        - label: Title (e.g. Founding Chairman)
+          name: title
+          widget: string
+          required: false
+          i18n: true
+        - label: Role / organisation
+          name: role
+          widget: string
+          required: false
+          i18n: true
+        - label: Qualification (e.g. M.A., B.Ed.)
+          name: qualification
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Portrait (upright JPEG, 4:5, about 800×1000)
+          name: photo
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Short bio
+          name: bio
+          widget: text
+          required: false
+          i18n: true
+        i18n: true
+      - label: Founding Chairman
+        name: founder
+        widget: object
+        collapsed: true
+        fields:
+        - label: Full name
+          name: name
+          widget: string
+          i18n: true
+        - label: Title (e.g. Founding Chairman)
+          name: title
+          widget: string
+          required: false
+          i18n: true
+        - label: Role / organisation
+          name: role
+          widget: string
+          required: false
+          i18n: true
+        - label: Qualification (e.g. M.A., B.Ed.)
+          name: qualification
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Portrait (upright JPEG, 4:5, about 800×1000)
+          name: photo
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Short bio
+          name: bio
+          widget: text
+          required: false
+          i18n: true
+        i18n: true
+      - label: Secretary & Managing Head
+        name: secretary
+        widget: object
+        collapsed: true
+        fields:
+        - label: Full name
+          name: name
+          widget: string
+          i18n: true
+        - label: Title (e.g. Founding Chairman)
+          name: title
+          widget: string
+          required: false
+          i18n: true
+        - label: Role / organisation
+          name: role
+          widget: string
+          required: false
+          i18n: true
+        - label: Qualification (e.g. M.A., B.Ed.)
+          name: qualification
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Portrait (upright JPEG, 4:5, about 800×1000)
+          name: photo
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Short bio
+          name: bio
+          widget: text
+          required: false
+          i18n: true
+        i18n: true
+      - label: Principal
+        name: principal
+        widget: object
+        collapsed: true
+        fields:
+        - label: Full name
+          name: name
+          widget: string
+          i18n: true
+        - label: Title
+          name: title
+          widget: string
+          required: false
+          i18n: true
+        - label: Role
+          name: role
+          widget: string
+          required: false
+          i18n: true
+        - label: Qualification (e.g. M.A., B.Ed.)
+          name: qualification
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Portrait (4:5)
+          name: photo
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Short bio
+          name: bio
+          widget: text
+          required: false
+          i18n: true
+        - label: Principal's message
+          name: message
+          widget: text
+          required: false
+          i18n: true
+        i18n: true
+      - label: Governing body, trustees & family members
+        name: governing_body
+        widget: list
+        summary: '{{fields.name}} · {{fields.title}}'
+        fields:
+        - label: Full name
+          name: name
+          widget: string
+          i18n: true
+        - label: Title (e.g. Founding Chairman)
+          name: title
+          widget: string
+          required: false
+          i18n: true
+        - label: Role / organisation
+          name: role
+          widget: string
+          required: false
+          i18n: true
+        - label: Qualification (e.g. M.A., B.Ed.)
+          name: qualification
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Portrait (upright JPEG, 4:5, about 800×1000)
+          name: photo
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Short bio
+          name: bio
+          widget: text
+          required: false
+          i18n: true
+        i18n: true
+      i18n: true
+    - label: 📜 Legacy page (story, letter, mentorship)
+      name: legacy
+      widget: object
+      collapsed: true
+      fields:
+      - label: Small label
+        name: eyebrow
+        widget: string
+        i18n: true
+      - label: Story title
+        name: title
+        widget: string
+        i18n: true
+      - label: Founding story
+        name: story
+        widget: markdown
+        i18n: true
+      - label: Quote
+        name: quote
+        widget: text
+        required: false
+        i18n: true
+      - label: Quote attribution
+        name: quote_author
+        widget: string
+        required: false
+        i18n: true
+      - label: Timeline
+        name: timeline
+        widget: list
+        summary: '{{fields.year}}: {{fields.text}}'
+        fields:
+        - label: Year / label
+          name: year
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: string
+          i18n: true
+        i18n: true
+      - label: Letter from Delhi-NCR
+        name: letter
+        widget: object
+        collapsed: true
+        fields:
+        - label: Title
+          name: title
+          widget: string
+          i18n: true
+        - label: Letter
+          name: body
+          widget: markdown
+          i18n: true
+        - label: Signature (your name)
+          name: signature
+          widget: string
+          i18n: true
+        - label: Signature line
+          name: signature_role
+          widget: string
+          i18n: true
+        i18n: true
+      - label: Delhi-NCR virtual mentorship
+        name: mentorship
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: string
+          i18n: true
+        - label: Title
+          name: title
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          i18n: true
+        - label: Points
+          name: points
+          widget: list
+          field:
+            label: Point
+            name: point
+            widget: string
+            i18n: true
+          i18n: true
+        - label: Photo (4:3)
+          name: image
+          widget: image
+          required: false
+          i18n: duplicate
+        i18n: true
+      - label: Faculty directory intro
+        name: faculty_intro
+        widget: text
+        i18n: true
+      - label: Hide built-in sections
+        name: hidden_sections
+        widget: select
+        multiple: true
+        required: false
+        options:
+        - label: Founding Story
+          value: story
+        - label: Leadership
+          value: leadership
+        - label: Letter from Delhi-NCR
+          value: letter
+        - label: Mentorship
+          value: mentorship
+        - label: Faculty Directory
+          value: faculty
+        i18n: duplicate
+      - label: 🧩 Page Builder Blocks (add, delete, drag to reorder)
+        name: blocks
+        widget: list
+        required: false
+        collapsed: true
+        hint: Extra sections for this page. Choose 'Top' to show a block right after the banner, or 'Bottom' to show it after the built-in sections.
+        types:
+        - label: Hero / Banner
+          name: hero
+          widget: object
+          summary: 🖼️ {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Subtext
+            name: subtext
+            widget: text
+            required: false
+            i18n: true
+          - label: Background photo
+            name: image
+            widget: image
+            required: false
+            i18n: duplicate
+          - label: Button 1 label
+            name: button1_label
+            widget: string
+            required: false
+            i18n: true
+          - label: Button 1 link
+            name: button1_url
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Button 2 label
+            name: button2_label
+            widget: string
+            required: false
+            i18n: true
+          - label: Button 2 link
+            name: button2_url
+            widget: string
+            required: false
+            i18n: duplicate
+        - label: Rich Text + Image
+          name: text_image
+          widget: object
+          summary: 📝 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Small label
+            name: eyebrow
+            widget: string
+            required: false
+            i18n: true
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Text
+            name: body
+            widget: markdown
+            i18n: true
+          - label: Photo (4:3)
+            name: image
+            widget: image
+            required: false
+            i18n: duplicate
+          - label: Photo side
+            name: layout
+            widget: select
+            options:
+            - label: Photo right
+              value: right
+            - label: Photo left
+              value: left
+            default: right
+            i18n: duplicate
+          - label: Background
+            name: background
+            widget: select
+            options:
+            - label: Light
+              value: light
+            - label: Tinted
+              value: tint
+            - label: Dark (brand colour)
+              value: dark
+            default: light
+            i18n: duplicate
+          - label: Button label
+            name: button_label
+            widget: string
+            required: false
+            i18n: true
+          - label: Button link
+            name: button_url
+            widget: string
+            required: false
+            i18n: duplicate
+        - label: YouTube Video / Live Stream
+          name: video
+          widget: object
+          summary: 🎬 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            required: false
+            i18n: true
+          - label: YouTube link or video ID (or a channel ID starting UC… for a live stream)
+            name: youtube
+            widget: string
+            i18n: duplicate
+          - label: Caption
+            name: caption
+            widget: string
+            required: false
+            i18n: true
+        - label: Photo Gallery Grid
+          name: gallery
+          widget: object
+          summary: 📷 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            required: false
+            i18n: true
+          - label: Photos
+            name: photos
+            widget: list
+            summary: '{{fields.caption}}'
+            fields:
+            - label: Photo
+              name: image
+              widget: image
+              i18n: duplicate
+            - label: Caption
+              name: caption
+              widget: string
+              required: false
+              i18n: true
+            i18n: true
+        - label: Notice / Fee / Data Table
+          name: table
+          widget: object
+          summary: 📊 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            required: false
+            i18n: true
+          - label: Column headings
+            name: columns
+            widget: list
+            field:
+              label: Column
+              name: column
+              widget: string
+              i18n: true
+            i18n: true
+          - label: Rows
+            name: rows
+            widget: list
+            fields:
+            - label: Cells (one per column, in order)
+              name: cells
+              widget: list
+              field:
+                label: Cell
+                name: cell
+                widget: string
+                i18n: true
+              i18n: true
+            i18n: true
+        - label: Custom Integration / Embed (Razorpay, UPI, Google Form, chatbot…)
+          name: embed
+          widget: object
+          summary: 🔌 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            required: false
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            required: false
+            i18n: true
+          - label: Embed code (paste the HTML / iframe / script you were given)
+            name: html
+            widget: text
+            required: false
+            hint: Only paste code from services you trust. Leave empty to hide this block.
+            i18n: duplicate
+          - label: Minimum height in pixels (optional)
+            name: height
+            widget: string
+            required: false
+            i18n: duplicate
+        i18n: true
+      i18n: true
+    - label: 🎓 Faculty Directory (TGT / PGT / PRT)
+      name: faculty
+      widget: list
+      collapsed: true
+      summary: '{{fields.designation}} · {{fields.subject}} · {{fields.name}}'
+      hint: Click a teacher to add their real name and photo. Leave the name empty to show only the subject. Drag to reorder.
+      fields:
+      - label: Full name
+        name: name
+        widget: string
+        required: false
+        i18n: true
+      - label: Designation
+        name: designation
+        widget: select
+        options:
+        - PGT
+        - TGT
+        - PRT
+        - Skill Trainer
+        - Coordinator
+        i18n: duplicate
+      - label: Wing (filter tab)
+        name: wing
+        widget: select
+        options:
+        - PGT Wing
+        - TGT Wing
+        - Primary & Skill Trainers
+        i18n: duplicate
+      - label: Subject / department
+        name: subject
+        widget: string
+        i18n: true
+      - label: Qualification (e.g. M.Sc., B.Ed.)
+        name: qualification
+        widget: string
+        required: false
+        i18n: duplicate
+      - label: Portrait (upright JPEG, 4:5)
+        name: photo
+        widget: image
+        required: false
+        i18n: duplicate
+      - label: Short bio
+        name: bio
+        widget: text
+        required: false
+        i18n: true
+      i18n: true
+    - label: 📌 Notice Board & Circulars
+      name: notices
+      widget: list
+      collapsed: true
+      summary: '{{fields.date}} · {{fields.title}}'
+      fields:
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Date
+        name: date
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: DD MMM YYYY
+        time_format: false
+        i18n: duplicate
+      - label: Category
+        name: category
+        widget: select
+        options:
+        - Admissions
+        - Circular
+        - Exams
+        - Holiday
+        - Digital Academy
+        - Event
+        - Scholarship
+        i18n: duplicate
+      - label: Link (page or Google Drive)
+        name: link
+        widget: string
+        required: false
+        i18n: duplicate
+      - label: Or upload a PDF
+        name: file
+        widget: file
+        required: false
+        i18n: duplicate
+      i18n: true
+    - label: 🏅 Exam Results & Marksheets
+      name: results
+      widget: list
+      collapsed: true
+      summary: '{{fields.class_name}} · {{fields.exam}}'
+      fields:
+      - label: Class
+        name: class_name
+        widget: string
+        i18n: true
+      - label: Exam
+        name: exam
+        widget: string
+        i18n: true
+      - label: Google Drive link (Share → Anyone with the link → Viewer)
+        name: link
+        widget: string
+        required: false
+        i18n: duplicate
+      - label: Or upload a PDF
+        name: file
+        widget: file
+        required: false
+        i18n: duplicate
+      i18n: true
+    i18n: true
+  i18n: true
+- name: pages_content
+  label: 📄 Page Content
+  description: Academics, Digital Lab, Sewa Samiti and Admissions pages.
+  format: json
+  editor:
+    preview: false
+  files:
+  - name: academics
+    label: Academics, Fees & Results page
+    file: content/academics.json
+    fields:
+    - label: Page Banner
+      name: hero
+      widget: object
+      collapsed: true
+      fields:
+      - label: Small label above title
+        name: eyebrow
+        widget: string
+        required: false
+        i18n: true
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Intro
+        name: intro
+        widget: text
+        required: false
+        i18n: true
+      - label: Background photo (wide JPEG, about 1920×800)
+        name: image
+        widget: image
+        required: false
+        i18n: duplicate
+      i18n: true
+    - label: Programmes (wings)
+      name: programmes
+      widget: list
+      summary: '{{fields.title}} · {{fields.classes}}'
+      fields:
+      - label: Icon name
+        name: icon
+        widget: select
+        options:
+        - landmark
+        - graduation-cap
+        - users
+        - cpu
+        - sunrise
+        - hand
+        - message-circle
+        - lightbulb
+        - blocks
+        - book-open
+        - radio-tower
+        - globe
+        - tv
+        - sprout
+        - brain-circuit
+        - monitor-smartphone
+        - flask-conical
+        - scissors
+        - hand-heart
+        - megaphone
+        - presentation
+        - award
+        - heart
+        - star
+        - school
+        - shield-check
+        - calendar
+        - bell
+        - bot
+        - newspaper
+        - heart-handshake
+        - sparkles
+        i18n: duplicate
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Classes
+        name: classes
+        widget: string
+        i18n: true
+      - label: Photo (4:3)
+        name: image
+        widget: image
+        required: false
+        i18n: duplicate
+      - label: Description
+        name: text
+        widget: text
+        i18n: true
+      - label: Highlights
+        name: points
+        widget: list
+        field:
+          label: Highlight
+          name: point
+          widget: string
+          i18n: true
+        i18n: true
+      i18n: true
+    - label: Fee structure & scholarships
+      name: fees
+      widget: object
+      collapsed: true
+      fields:
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Intro
+        name: intro
+        widget: text
+        i18n: true
+      - label: Table column headings
+        name: columns
+        widget: list
+        field:
+          label: Column
+          name: column
+          widget: string
+          i18n: true
+        i18n: true
+      - label: Fee rows
+        name: rows
+        widget: list
+        fields:
+        - label: Cells (one per column, in order)
+          name: cells
+          widget: list
+          field:
+            label: Cell
+            name: cell
+            widget: string
+            i18n: true
+          i18n: true
+        i18n: true
+      - label: Note below table
+        name: note
+        widget: text
+        required: false
+        i18n: true
+      - label: Scholarships
+        name: scholarships
+        widget: list
+        summary: '{{fields.title}}'
+        fields:
+        - label: Title
+          name: title
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          i18n: true
+        i18n: true
+      i18n: true
+    - label: Academic calendar
+      name: calendar
+      widget: list
+      summary: '{{fields.date}} · {{fields.event}}'
+      fields:
+      - label: Date / month
+        name: date
+        widget: string
+        i18n: true
+      - label: Event
+        name: event
+        widget: string
+        i18n: true
+      i18n: true
+    - label: Calendar note
+      name: calendar_note
+      widget: string
+      required: false
+      i18n: true
+    - label: Results section intro
+      name: results_intro
+      widget: text
+      required: false
+      i18n: true
+    - label: Hide built-in sections
+      name: hidden_sections
+      widget: select
+      multiple: true
+      required: false
+      options:
+      - label: Programmes
+        value: programmes
+      - label: Fees
+        value: fees
+      - label: Calendar
+        value: calendar
+      - label: Results & Circulars
+        value: results
+      i18n: duplicate
+    - label: 🧩 Page Builder Blocks (add, delete, drag to reorder)
+      name: blocks
+      widget: list
+      required: false
+      collapsed: true
+      hint: Extra sections for this page. Choose 'Top' to show a block right after the banner, or 'Bottom' to show it after the built-in sections.
+      types:
+      - label: Hero / Banner
+        name: hero
+        widget: object
+        summary: 🖼️ {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Subtext
+          name: subtext
+          widget: text
+          required: false
+          i18n: true
+        - label: Background photo
+          name: image
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Button 1 label
+          name: button1_label
+          widget: string
+          required: false
+          i18n: true
+        - label: Button 1 link
+          name: button1_url
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Button 2 label
+          name: button2_label
+          widget: string
+          required: false
+          i18n: true
+        - label: Button 2 link
+          name: button2_url
+          widget: string
+          required: false
+          i18n: duplicate
+      - label: Rich Text + Image
+        name: text_image
+        widget: object
+        summary: 📝 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Small label
+          name: eyebrow
+          widget: string
+          required: false
+          i18n: true
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: body
+          widget: markdown
+          i18n: true
+        - label: Photo (4:3)
+          name: image
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Photo side
+          name: layout
+          widget: select
+          options:
+          - label: Photo right
+            value: right
+          - label: Photo left
+            value: left
+          default: right
+          i18n: duplicate
+        - label: Background
+          name: background
+          widget: select
+          options:
+          - label: Light
+            value: light
+          - label: Tinted
+            value: tint
+          - label: Dark (brand colour)
+            value: dark
+          default: light
+          i18n: duplicate
+        - label: Button label
+          name: button_label
+          widget: string
+          required: false
+          i18n: true
+        - label: Button link
+          name: button_url
+          widget: string
+          required: false
+          i18n: duplicate
+      - label: YouTube Video / Live Stream
+        name: video
+        widget: object
+        summary: 🎬 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: YouTube link or video ID (or a channel ID starting UC… for a live stream)
+          name: youtube
+          widget: string
+          i18n: duplicate
+        - label: Caption
+          name: caption
+          widget: string
+          required: false
+          i18n: true
+      - label: Photo Gallery Grid
+        name: gallery
+        widget: object
+        summary: 📷 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: Photos
+          name: photos
+          widget: list
+          summary: '{{fields.caption}}'
+          fields:
+          - label: Photo
+            name: image
+            widget: image
+            i18n: duplicate
+          - label: Caption
+            name: caption
+            widget: string
+            required: false
+            i18n: true
+          i18n: true
+      - label: Notice / Fee / Data Table
+        name: table
+        widget: object
+        summary: 📊 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: Column headings
+          name: columns
+          widget: list
+          field:
+            label: Column
+            name: column
+            widget: string
+            i18n: true
+          i18n: true
+        - label: Rows
+          name: rows
+          widget: list
+          fields:
+          - label: Cells (one per column, in order)
+            name: cells
+            widget: list
+            field:
+              label: Cell
+              name: cell
+              widget: string
+              i18n: true
+            i18n: true
+          i18n: true
+      - label: Custom Integration / Embed (Razorpay, UPI, Google Form, chatbot…)
+        name: embed
+        widget: object
+        summary: 🔌 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          required: false
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: Embed code (paste the HTML / iframe / script you were given)
+          name: html
+          widget: text
+          required: false
+          hint: Only paste code from services you trust. Leave empty to hide this block.
+          i18n: duplicate
+        - label: Minimum height in pixels (optional)
+          name: height
+          widget: string
+          required: false
+          i18n: duplicate
+      i18n: true
+    i18n: true
+  - name: digital_lab
+    label: Digital Lab & AI Academy page
+    file: content/digital-lab.json
+    fields:
+    - label: Page Banner
+      name: hero
+      widget: object
+      collapsed: true
+      fields:
+      - label: Small label above title
+        name: eyebrow
+        widget: string
+        required: false
+        i18n: true
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Intro
+        name: intro
+        widget: text
+        required: false
+        i18n: true
+      - label: Background photo (wide JPEG, about 1920×800)
+        name: image
+        widget: image
+        required: false
+        i18n: duplicate
+      i18n: true
+    - label: Virtual bridge steps
+      name: bridge
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Icon name
+        name: icon
+        widget: select
+        options:
+        - landmark
+        - graduation-cap
+        - users
+        - cpu
+        - sunrise
+        - hand
+        - message-circle
+        - lightbulb
+        - blocks
+        - book-open
+        - radio-tower
+        - globe
+        - tv
+        - sprout
+        - brain-circuit
+        - monitor-smartphone
+        - flask-conical
+        - scissors
+        - hand-heart
+        - megaphone
+        - presentation
+        - award
+        - heart
+        - star
+        - school
+        - shield-check
+        - calendar
+        - bell
+        - bot
+        - newspaper
+        - heart-handshake
+        - sparkles
+        i18n: duplicate
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Text
+        name: text
+        widget: text
+        i18n: true
+      i18n: true
+    - label: Smartphone-to-TV classroom
+      name: classroom
+      widget: object
+      collapsed: true
+      fields:
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Text
+        name: text
+        widget: text
+        i18n: true
+      - label: Photo (4:3)
+        name: image
+        widget: image
+        required: false
+        i18n: duplicate
+      - label: Points
+        name: points
+        widget: list
+        field:
+          label: Point
+          name: point
+          widget: string
+          i18n: true
+        i18n: true
+      i18n: true
+    - label: ▶️ YouTube Live / recorded class
+      name: live
+      widget: object
+      collapsed: true
+      fields:
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Text
+        name: text
+        widget: text
+        i18n: true
+      - label: YouTube link, video ID, or channel ID (UC…) for live stream
+        name: youtube
+        widget: string
+        i18n: duplicate
+      - label: Caption
+        name: caption
+        widget: string
+        required: false
+        i18n: true
+      i18n: true
+    - label: Weekend live schedule
+      name: schedule
+      widget: list
+      summary: '{{fields.day}} · {{fields.session}}'
+      fields:
+      - label: Day
+        name: day
+        widget: string
+        i18n: true
+      - label: Time
+        name: time
+        widget: string
+        i18n: true
+      - label: Session
+        name: session
+        widget: string
+        i18n: true
+      - label: For
+        name: audience
+        widget: string
+        i18n: true
+      i18n: true
+    - label: Schedule note
+      name: schedule_note
+      widget: string
+      required: false
+      i18n: true
+    - label: AI & curriculum modules
+      name: modules
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Icon name
+        name: icon
+        widget: select
+        options:
+        - landmark
+        - graduation-cap
+        - users
+        - cpu
+        - sunrise
+        - hand
+        - message-circle
+        - lightbulb
+        - blocks
+        - book-open
+        - radio-tower
+        - globe
+        - tv
+        - sprout
+        - brain-circuit
+        - monitor-smartphone
+        - flask-conical
+        - scissors
+        - hand-heart
+        - megaphone
+        - presentation
+        - award
+        - heart
+        - star
+        - school
+        - shield-check
+        - calendar
+        - bell
+        - bot
+        - newspaper
+        - heart-handshake
+        - sparkles
+        i18n: duplicate
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Level
+        name: level
+        widget: string
+        i18n: true
+      - label: Description
+        name: text
+        widget: text
+        i18n: true
+      - label: Topics
+        name: topics
+        widget: list
+        field:
+          label: Topic
+          name: topic
+          widget: string
+          i18n: true
+        i18n: true
+      i18n: true
+    - label: Quizzes & certificates
+      name: quizzes
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Text
+        name: text
+        widget: text
+        i18n: true
+      - label: Link (Google Form, quiz site…). Empty shows 'Opening this term'
+        name: url
+        widget: string
+        required: false
+        i18n: duplicate
+      - label: Button label
+        name: label
+        widget: string
+        required: false
+        i18n: true
+      i18n: true
+    - label: Hide built-in sections
+      name: hidden_sections
+      widget: select
+      multiple: true
+      required: false
+      options:
+      - label: Virtual Bridge
+        value: bridge
+      - label: Smart Classroom
+        value: classroom
+      - label: YouTube Live
+        value: live
+      - label: Schedule
+        value: schedule
+      - label: Modules
+        value: modules
+      - label: Quizzes
+        value: quizzes
+      i18n: duplicate
+    - label: 🧩 Page Builder Blocks (add, delete, drag to reorder)
+      name: blocks
+      widget: list
+      required: false
+      collapsed: true
+      hint: Extra sections for this page. Choose 'Top' to show a block right after the banner, or 'Bottom' to show it after the built-in sections.
+      types:
+      - label: Hero / Banner
+        name: hero
+        widget: object
+        summary: 🖼️ {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Subtext
+          name: subtext
+          widget: text
+          required: false
+          i18n: true
+        - label: Background photo
+          name: image
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Button 1 label
+          name: button1_label
+          widget: string
+          required: false
+          i18n: true
+        - label: Button 1 link
+          name: button1_url
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Button 2 label
+          name: button2_label
+          widget: string
+          required: false
+          i18n: true
+        - label: Button 2 link
+          name: button2_url
+          widget: string
+          required: false
+          i18n: duplicate
+      - label: Rich Text + Image
+        name: text_image
+        widget: object
+        summary: 📝 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Small label
+          name: eyebrow
+          widget: string
+          required: false
+          i18n: true
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: body
+          widget: markdown
+          i18n: true
+        - label: Photo (4:3)
+          name: image
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Photo side
+          name: layout
+          widget: select
+          options:
+          - label: Photo right
+            value: right
+          - label: Photo left
+            value: left
+          default: right
+          i18n: duplicate
+        - label: Background
+          name: background
+          widget: select
+          options:
+          - label: Light
+            value: light
+          - label: Tinted
+            value: tint
+          - label: Dark (brand colour)
+            value: dark
+          default: light
+          i18n: duplicate
+        - label: Button label
+          name: button_label
+          widget: string
+          required: false
+          i18n: true
+        - label: Button link
+          name: button_url
+          widget: string
+          required: false
+          i18n: duplicate
+      - label: YouTube Video / Live Stream
+        name: video
+        widget: object
+        summary: 🎬 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: YouTube link or video ID (or a channel ID starting UC… for a live stream)
+          name: youtube
+          widget: string
+          i18n: duplicate
+        - label: Caption
+          name: caption
+          widget: string
+          required: false
+          i18n: true
+      - label: Photo Gallery Grid
+        name: gallery
+        widget: object
+        summary: 📷 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: Photos
+          name: photos
+          widget: list
+          summary: '{{fields.caption}}'
+          fields:
+          - label: Photo
+            name: image
+            widget: image
+            i18n: duplicate
+          - label: Caption
+            name: caption
+            widget: string
+            required: false
+            i18n: true
+          i18n: true
+      - label: Notice / Fee / Data Table
+        name: table
+        widget: object
+        summary: 📊 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: Column headings
+          name: columns
+          widget: list
+          field:
+            label: Column
+            name: column
+            widget: string
+            i18n: true
+          i18n: true
+        - label: Rows
+          name: rows
+          widget: list
+          fields:
+          - label: Cells (one per column, in order)
+            name: cells
+            widget: list
+            field:
+              label: Cell
+              name: cell
+              widget: string
+              i18n: true
+            i18n: true
+          i18n: true
+      - label: Custom Integration / Embed (Razorpay, UPI, Google Form, chatbot…)
+        name: embed
+        widget: object
+        summary: 🔌 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          required: false
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: Embed code (paste the HTML / iframe / script you were given)
+          name: html
+          widget: text
+          required: false
+          hint: Only paste code from services you trust. Leave empty to hide this block.
+          i18n: duplicate
+        - label: Minimum height in pixels (optional)
+          name: height
+          widget: string
+          required: false
+          i18n: duplicate
+      i18n: true
+    i18n: true
+  - name: ngo
+    label: Janardan Sewa Samiti & CSR page
+    file: content/ngo.json
+    fields:
+    - label: Page Banner
+      name: hero
+      widget: object
+      collapsed: true
+      fields:
+      - label: Small label above title
+        name: eyebrow
+        widget: string
+        required: false
+        i18n: true
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Intro
+        name: intro
+        widget: text
+        required: false
+        i18n: true
+      - label: Background photo (wide JPEG, about 1920×800)
+        name: image
+        widget: image
+        required: false
+        i18n: duplicate
+      i18n: true
+    - label: About the Samiti
+      name: about
+      widget: text
+      i18n: true
+    - label: Programmes
+      name: programmes
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Icon name
+        name: icon
+        widget: select
+        options:
+        - landmark
+        - graduation-cap
+        - users
+        - cpu
+        - sunrise
+        - hand
+        - message-circle
+        - lightbulb
+        - blocks
+        - book-open
+        - radio-tower
+        - globe
+        - tv
+        - sprout
+        - brain-circuit
+        - monitor-smartphone
+        - flask-conical
+        - scissors
+        - hand-heart
+        - megaphone
+        - presentation
+        - award
+        - heart
+        - star
+        - school
+        - shield-check
+        - calendar
+        - bell
+        - bot
+        - newspaper
+        - heart-handshake
+        - sparkles
+        i18n: duplicate
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Photo (4:3)
+        name: image
+        widget: image
+        required: false
+        i18n: duplicate
+      - label: Description
+        name: text
+        widget: text
+        i18n: true
+      - label: Key points
+        name: points
+        widget: list
+        field:
+          label: Point
+          name: point
+          widget: string
+          i18n: true
+        i18n: true
+      i18n: true
+    - label: CSR, Govt. Schemes & Grants
+      name: csr
+      widget: object
+      collapsed: true
+      fields:
+      - label: Small label
+        name: eyebrow
+        widget: string
+        i18n: true
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Intro
+        name: intro
+        widget: text
+        i18n: true
+      - label: Fundable projects
+        name: interventions
+        widget: list
+        summary: '{{fields.title}}'
+        fields:
+        - label: Icon name
+          name: icon
+          widget: select
+          options:
+          - landmark
+          - graduation-cap
+          - users
+          - cpu
+          - sunrise
+          - hand
+          - message-circle
+          - lightbulb
+          - blocks
+          - book-open
+          - radio-tower
+          - globe
+          - tv
+          - sprout
+          - brain-circuit
+          - monitor-smartphone
+          - flask-conical
+          - scissors
+          - hand-heart
+          - megaphone
+          - presentation
+          - award
+          - heart
+          - star
+          - school
+          - shield-check
+          - calendar
+          - bell
+          - bot
+          - newspaper
+          - heart-handshake
+          - sparkles
+          i18n: duplicate
+        - label: Title
+          name: title
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          i18n: true
+        i18n: true
+      - label: Compliance note
+        name: compliance_note
+        widget: text
+        required: false
+        i18n: true
+      - label: Button label
+        name: cta_label
+        widget: string
+        i18n: true
+      - label: Button link
+        name: cta_url
+        widget: string
+        i18n: duplicate
+      i18n: true
+    - label: Hide built-in sections
+      name: hidden_sections
+      widget: select
+      multiple: true
+      required: false
+      options:
+      - label: About
+        value: about
+      - label: Programmes
+        value: programmes
+      - label: CSR
+        value: csr
+      i18n: duplicate
+    - label: 🧩 Page Builder Blocks (add, delete, drag to reorder)
+      name: blocks
+      widget: list
+      required: false
+      collapsed: true
+      hint: Extra sections for this page. Choose 'Top' to show a block right after the banner, or 'Bottom' to show it after the built-in sections.
+      types:
+      - label: Hero / Banner
+        name: hero
+        widget: object
+        summary: 🖼️ {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Subtext
+          name: subtext
+          widget: text
+          required: false
+          i18n: true
+        - label: Background photo
+          name: image
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Button 1 label
+          name: button1_label
+          widget: string
+          required: false
+          i18n: true
+        - label: Button 1 link
+          name: button1_url
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Button 2 label
+          name: button2_label
+          widget: string
+          required: false
+          i18n: true
+        - label: Button 2 link
+          name: button2_url
+          widget: string
+          required: false
+          i18n: duplicate
+      - label: Rich Text + Image
+        name: text_image
+        widget: object
+        summary: 📝 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Small label
+          name: eyebrow
+          widget: string
+          required: false
+          i18n: true
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: body
+          widget: markdown
+          i18n: true
+        - label: Photo (4:3)
+          name: image
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Photo side
+          name: layout
+          widget: select
+          options:
+          - label: Photo right
+            value: right
+          - label: Photo left
+            value: left
+          default: right
+          i18n: duplicate
+        - label: Background
+          name: background
+          widget: select
+          options:
+          - label: Light
+            value: light
+          - label: Tinted
+            value: tint
+          - label: Dark (brand colour)
+            value: dark
+          default: light
+          i18n: duplicate
+        - label: Button label
+          name: button_label
+          widget: string
+          required: false
+          i18n: true
+        - label: Button link
+          name: button_url
+          widget: string
+          required: false
+          i18n: duplicate
+      - label: YouTube Video / Live Stream
+        name: video
+        widget: object
+        summary: 🎬 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: YouTube link or video ID (or a channel ID starting UC… for a live stream)
+          name: youtube
+          widget: string
+          i18n: duplicate
+        - label: Caption
+          name: caption
+          widget: string
+          required: false
+          i18n: true
+      - label: Photo Gallery Grid
+        name: gallery
+        widget: object
+        summary: 📷 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: Photos
+          name: photos
+          widget: list
+          summary: '{{fields.caption}}'
+          fields:
+          - label: Photo
+            name: image
+            widget: image
+            i18n: duplicate
+          - label: Caption
+            name: caption
+            widget: string
+            required: false
+            i18n: true
+          i18n: true
+      - label: Notice / Fee / Data Table
+        name: table
+        widget: object
+        summary: 📊 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: Column headings
+          name: columns
+          widget: list
+          field:
+            label: Column
+            name: column
+            widget: string
+            i18n: true
+          i18n: true
+        - label: Rows
+          name: rows
+          widget: list
+          fields:
+          - label: Cells (one per column, in order)
+            name: cells
+            widget: list
+            field:
+              label: Cell
+              name: cell
+              widget: string
+              i18n: true
+            i18n: true
+          i18n: true
+      - label: Custom Integration / Embed (Razorpay, UPI, Google Form, chatbot…)
+        name: embed
+        widget: object
+        summary: 🔌 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          required: false
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: Embed code (paste the HTML / iframe / script you were given)
+          name: html
+          widget: text
+          required: false
+          hint: Only paste code from services you trust. Leave empty to hide this block.
+          i18n: duplicate
+        - label: Minimum height in pixels (optional)
+          name: height
+          widget: string
+          required: false
+          i18n: duplicate
+      i18n: true
+    i18n: true
+  - name: admissions
+    label: Admissions, Blog & Inquiry page
+    file: content/admissions.json
+    fields:
+    - label: Page Banner
+      name: hero
+      widget: object
+      collapsed: true
+      fields:
+      - label: Small label above title
+        name: eyebrow
+        widget: string
+        required: false
+        i18n: true
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Intro
+        name: intro
+        widget: text
+        required: false
+        i18n: true
+      - label: Background photo (wide JPEG, about 1920×800)
+        name: image
+        widget: image
+        required: false
+        i18n: duplicate
+      i18n: true
+    - label: Admission steps
+      name: steps
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Text
+        name: text
+        widget: text
+        i18n: true
+      i18n: true
+    - label: Documents to bring
+      name: documents
+      widget: list
+      field:
+        label: Document
+        name: document
+        widget: string
+        i18n: true
+      i18n: true
+    - label: Documents note
+      name: documents_note
+      widget: string
+      required: false
+      i18n: true
+    - label: Blog section heading
+      name: blog
+      widget: object
+      collapsed: true
+      fields:
+      - label: Small label
+        name: eyebrow
+        widget: string
+        i18n: true
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      i18n: true
+    - label: Inquiry form
+      name: inquiry
+      widget: object
+      collapsed: true
+      hint: 'Keep the order of inquiry types: links like ?type=csr pick the 2nd option, ?type=mentor the 3rd.'
+      fields:
+      - label: Small label
+        name: eyebrow
+        widget: string
+        i18n: true
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: Intro
+        name: intro
+        widget: text
+        i18n: true
+      - label: Inquiry types
+        name: categories
+        widget: list
+        field:
+          label: Type
+          name: category
+          widget: string
+          i18n: true
+        i18n: true
+      - label: Success message
+        name: success
+        widget: text
+        i18n: true
+      i18n: true
+    - label: Hide built-in sections
+      name: hidden_sections
+      widget: select
+      multiple: true
+      required: false
+      options:
+      - label: Admission Steps
+        value: steps
+      - label: Blog
+        value: blog
+      i18n: duplicate
+    - label: 🧩 Page Builder Blocks (add, delete, drag to reorder)
+      name: blocks
+      widget: list
+      required: false
+      collapsed: true
+      hint: Extra sections for this page. Choose 'Top' to show a block right after the banner, or 'Bottom' to show it after the built-in sections.
+      types:
+      - label: Hero / Banner
+        name: hero
+        widget: object
+        summary: 🖼️ {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Subtext
+          name: subtext
+          widget: text
+          required: false
+          i18n: true
+        - label: Background photo
+          name: image
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Button 1 label
+          name: button1_label
+          widget: string
+          required: false
+          i18n: true
+        - label: Button 1 link
+          name: button1_url
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Button 2 label
+          name: button2_label
+          widget: string
+          required: false
+          i18n: true
+        - label: Button 2 link
+          name: button2_url
+          widget: string
+          required: false
+          i18n: duplicate
+      - label: Rich Text + Image
+        name: text_image
+        widget: object
+        summary: 📝 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Small label
+          name: eyebrow
+          widget: string
+          required: false
+          i18n: true
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: body
+          widget: markdown
+          i18n: true
+        - label: Photo (4:3)
+          name: image
+          widget: image
+          required: false
+          i18n: duplicate
+        - label: Photo side
+          name: layout
+          widget: select
+          options:
+          - label: Photo right
+            value: right
+          - label: Photo left
+            value: left
+          default: right
+          i18n: duplicate
+        - label: Background
+          name: background
+          widget: select
+          options:
+          - label: Light
+            value: light
+          - label: Tinted
+            value: tint
+          - label: Dark (brand colour)
+            value: dark
+          default: light
+          i18n: duplicate
+        - label: Button label
+          name: button_label
+          widget: string
+          required: false
+          i18n: true
+        - label: Button link
+          name: button_url
+          widget: string
+          required: false
+          i18n: duplicate
+      - label: YouTube Video / Live Stream
+        name: video
+        widget: object
+        summary: 🎬 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: YouTube link or video ID (or a channel ID starting UC… for a live stream)
+          name: youtube
+          widget: string
+          i18n: duplicate
+        - label: Caption
+          name: caption
+          widget: string
+          required: false
+          i18n: true
+      - label: Photo Gallery Grid
+        name: gallery
+        widget: object
+        summary: 📷 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: Photos
+          name: photos
+          widget: list
+          summary: '{{fields.caption}}'
+          fields:
+          - label: Photo
+            name: image
+            widget: image
+            i18n: duplicate
+          - label: Caption
+            name: caption
+            widget: string
+            required: false
+            i18n: true
+          i18n: true
+      - label: Notice / Fee / Data Table
+        name: table
+        widget: object
+        summary: 📊 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: Column headings
+          name: columns
+          widget: list
+          field:
+            label: Column
+            name: column
+            widget: string
+            i18n: true
+          i18n: true
+        - label: Rows
+          name: rows
+          widget: list
+          fields:
+          - label: Cells (one per column, in order)
+            name: cells
+            widget: list
+            field:
+              label: Cell
+              name: cell
+              widget: string
+              i18n: true
+            i18n: true
+          i18n: true
+      - label: Custom Integration / Embed (Razorpay, UPI, Google Form, chatbot…)
+        name: embed
+        widget: object
+        summary: 🔌 {{fields.heading}}
+        fields:
+        - label: Where on the page
+          name: placement
+          widget: select
+          options:
+          - label: Top (after banner)
+            value: top
+          - label: Bottom (after built-in sections)
+            value: bottom
+          default: bottom
+          required: false
+          i18n: duplicate
+        - label: 'Anchor ID (optional, for links like #summer-camp)'
+          name: anchor
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: Heading
+          name: heading
+          widget: string
+          required: false
+          i18n: true
+        - label: Text
+          name: text
+          widget: text
+          required: false
+          i18n: true
+        - label: Embed code (paste the HTML / iframe / script you were given)
+          name: html
+          widget: text
+          required: false
+          hint: Only paste code from services you trust. Leave empty to hide this block.
+          i18n: duplicate
+        - label: Minimum height in pixels (optional)
+          name: height
+          widget: string
+          required: false
+          i18n: duplicate
+      i18n: true
+    i18n: true
+  i18n: true
+- name: custom_pages
+  label: ➕ Custom Pages
+  description: Create new pages (Alumni Network, Summer AI Camp, Mandatory Disclosure…). Each one appears at /p/your-slug/ with the full header and footer.
+  format: json
+  editor:
+    preview: false
+  files:
+  - name: pages
+    label: All Custom Pages
+    file: content/pages.json
+    fields:
+    - label: Pages
+      name: pages
+      widget: list
+      summary: '{{fields.title}}  →  /p/{{fields.slug}}/'
+      fields:
+      - label: Page title
+        name: title
+        widget: string
+        i18n: true
+      - label: URL slug (lowercase-with-dashes)
+        name: slug
+        widget: string
+        pattern:
+        - ^[a-z0-9-]+$
+        - Use lowercase letters, numbers and dashes only
+        i18n: duplicate
+      - label: Show in top menu
+        name: show_in_nav
+        widget: boolean
+        default: false
+        i18n: duplicate
+      - label: Show in footer
+        name: show_in_footer
+        widget: boolean
+        default: true
+        i18n: duplicate
+      - label: Short description (Google & banner)
+        name: description
+        widget: text
+        required: false
+        i18n: true
+      - label: Banner photo
+        name: hero_image
+        widget: image
+        required: false
+        i18n: duplicate
+      - label: 🧩 Page Builder Blocks (add, delete, drag to reorder)
+        name: blocks
+        widget: list
+        required: false
+        collapsed: true
+        hint: Extra sections for this page. Choose 'Top' to show a block right after the banner, or 'Bottom' to show it after the built-in sections.
+        types:
+        - label: Hero / Banner
+          name: hero
+          widget: object
+          summary: 🖼️ {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Subtext
+            name: subtext
+            widget: text
+            required: false
+            i18n: true
+          - label: Background photo
+            name: image
+            widget: image
+            required: false
+            i18n: duplicate
+          - label: Button 1 label
+            name: button1_label
+            widget: string
+            required: false
+            i18n: true
+          - label: Button 1 link
+            name: button1_url
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Button 2 label
+            name: button2_label
+            widget: string
+            required: false
+            i18n: true
+          - label: Button 2 link
+            name: button2_url
+            widget: string
+            required: false
+            i18n: duplicate
+        - label: Rich Text + Image
+          name: text_image
+          widget: object
+          summary: 📝 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Small label
+            name: eyebrow
+            widget: string
+            required: false
+            i18n: true
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Text
+            name: body
+            widget: markdown
+            i18n: true
+          - label: Photo (4:3)
+            name: image
+            widget: image
+            required: false
+            i18n: duplicate
+          - label: Photo side
+            name: layout
+            widget: select
+            options:
+            - label: Photo right
+              value: right
+            - label: Photo left
+              value: left
+            default: right
+            i18n: duplicate
+          - label: Background
+            name: background
+            widget: select
+            options:
+            - label: Light
+              value: light
+            - label: Tinted
+              value: tint
+            - label: Dark (brand colour)
+              value: dark
+            default: light
+            i18n: duplicate
+          - label: Button label
+            name: button_label
+            widget: string
+            required: false
+            i18n: true
+          - label: Button link
+            name: button_url
+            widget: string
+            required: false
+            i18n: duplicate
+        - label: YouTube Video / Live Stream
+          name: video
+          widget: object
+          summary: 🎬 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            required: false
+            i18n: true
+          - label: YouTube link or video ID (or a channel ID starting UC… for a live stream)
+            name: youtube
+            widget: string
+            i18n: duplicate
+          - label: Caption
+            name: caption
+            widget: string
+            required: false
+            i18n: true
+        - label: Photo Gallery Grid
+          name: gallery
+          widget: object
+          summary: 📷 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            required: false
+            i18n: true
+          - label: Photos
+            name: photos
+            widget: list
+            summary: '{{fields.caption}}'
+            fields:
+            - label: Photo
+              name: image
+              widget: image
+              i18n: duplicate
+            - label: Caption
+              name: caption
+              widget: string
+              required: false
+              i18n: true
+            i18n: true
+        - label: Notice / Fee / Data Table
+          name: table
+          widget: object
+          summary: 📊 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            required: false
+            i18n: true
+          - label: Column headings
+            name: columns
+            widget: list
+            field:
+              label: Column
+              name: column
+              widget: string
+              i18n: true
+            i18n: true
+          - label: Rows
+            name: rows
+            widget: list
+            fields:
+            - label: Cells (one per column, in order)
+              name: cells
+              widget: list
+              field:
+                label: Cell
+                name: cell
+                widget: string
+                i18n: true
+              i18n: true
+            i18n: true
+        - label: Custom Integration / Embed (Razorpay, UPI, Google Form, chatbot…)
+          name: embed
+          widget: object
+          summary: 🔌 {{fields.heading}}
+          fields:
+          - label: Where on the page
+            name: placement
+            widget: select
+            options:
+            - label: Top (after banner)
+              value: top
+            - label: Bottom (after built-in sections)
+              value: bottom
+            default: bottom
+            required: false
+            i18n: duplicate
+          - label: 'Anchor ID (optional, for links like #summer-camp)'
+            name: anchor
+            widget: string
+            required: false
+            i18n: duplicate
+          - label: Heading
+            name: heading
+            widget: string
+            required: false
+            i18n: true
+          - label: Text
+            name: text
+            widget: text
+            required: false
+            i18n: true
+          - label: Embed code (paste the HTML / iframe / script you were given)
+            name: html
+            widget: text
+            required: false
+            hint: Only paste code from services you trust. Leave empty to hide this block.
+            i18n: duplicate
+          - label: Minimum height in pixels (optional)
+            name: height
+            widget: string
+            required: false
+            i18n: duplicate
+        i18n: true
+      i18n: true
+    i18n: true
+  i18n: true
+- name: blog
+  label: 📰 Blog & School News
+  format: json
+  editor:
+    preview: false
+  files:
+  - name: blogs
+    label: All Posts
+    file: content/blogs.json
+    fields:
+    - label: Posts
+      name: posts
+      widget: list
+      add_to_top: true
+      summary: '{{fields.date}} · {{fields.category}} · {{fields.title}}'
+      fields:
+      - label: Title
+        name: title
+        widget: string
+        i18n: true
+      - label: URL slug (lowercase-with-dashes)
+        name: slug
+        widget: string
+        pattern:
+        - ^[a-z0-9-]+$
+        - Use lowercase letters, numbers and dashes only
+        i18n: duplicate
+      - label: Date
+        name: date
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: DD MMM YYYY
+        time_format: false
+        i18n: duplicate
+      - label: Author
+        name: author
+        widget: string
+        default: School Office
+        i18n: true
+      - label: Category
+        name: category
+        widget: select
+        options:
+        - School Life
+        - AI & Tech
+        - NGO Impact
+        - Notices
+        - Events
+        - Achievements
+        i18n: duplicate
+      - label: Cover photo (16:10)
+        name: cover
+        widget: image
+        required: false
+        i18n: duplicate
+      - label: Summary (shown on the card)
+        name: summary
+        widget: text
+        i18n: true
+      - label: Article
+        name: body
+        widget: markdown
+        i18n: true
+      i18n: true
+    i18n: true
+  i18n: true
+- name: integrations
+  label: 🔌 AI, Payments & Integrations
+  description: Fill a field and its button or widget switches on across the whole site. Leave empty to hide.
+  format: json
+  editor:
+    preview: false
+  files:
+  - name: integrations
+    label: Integration Settings
+    file: content/integrations.json
+    fields:
+    - label: Website address (for Google sitemap)
+      name: site_url
+      widget: string
+    - label: WhatsApp number (digits with country code, e.g. 919876543210)
+      name: whatsapp_number
+      widget: string
+      required: false
+      hint: Turns on the floating WhatsApp button and the 'Send on WhatsApp' option in the inquiry form.
+    - label: WhatsApp channel / group link
+      name: whatsapp_channel_url
+      widget: string
+      required: false
+    - label: Default WhatsApp message
+      name: whatsapp_message
+      widget: string
+      required: false
+    - label: Donation / payment link (Razorpay page, UPI link…)
+      name: donation_url
+      widget: string
+      required: false
+      hint: Turns on a floating Donate button and a button on the Sewa Samiti page.
+    - label: Donation button label
+      name: donation_label
+      widget: string
+      required: false
+    - label: AI Study Assistant link (opens in a new tab)
+      name: ai_assistant_url
+      widget: string
+      required: false
+    - label: AI Study Assistant button label
+      name: ai_assistant_label
+      widget: string
+      required: false
+    - label: AI chatbot embed script (paste the <script> code from your chatbot provider)
+      name: ai_assistant_embed
+      widget: text
+      required: false
+      hint: Added to every page. Only paste code from a provider you trust.
+    - label: Google Analytics ID (G-XXXXXXX)
+      name: google_analytics_id
+      widget: string
+      required: false
+    - label: Google Search Console verification code
+      name: search_console_verification
+      widget: string
+      required: false
+      hint: Only the code from the content="…" part of the meta tag.

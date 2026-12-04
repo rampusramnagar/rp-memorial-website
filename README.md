@@ -1,39 +1,89 @@
-# R.P. Memorial Public School · Janardan Sewa Samiti
+# R.P. Memorial Public School · Janardan Sewa Samiti — website (v2.0 · Bilingual Multi-Page Edition)
 
-The school website is static and runs on Netlify without a build step. Editors update the site's content and media in Sveltia CMS at `/admin/`.
+Multi-page, bilingual (**English | हिंदी**) school website managed entirely from **Sveltia CMS** at `/admin`.
 
-## Editing the website
+**Language switch:** the English | हिंदी buttons sit in the top bar of every page. A visitor's choice is saved in their browser (localStorage) and applied before the page paints, so there is no flicker. First-time visitors whose phone is set to Hindi see Hindi automatically.
+On every save, Netlify runs `node scripts/build.js`, which writes finished HTML into every page. Pages open instantly with no loading flash, and Google can read everything.
 
-Open `/admin/` on the live site and use the existing **Sign In with Token** option. Editors need write access to the GitHub repository. Saving in the CMS publishes to `main` and triggers the Netlify deployment. A deploy preview can show the redesigned site before the changes are merged, but its CMS still targets `main`.
+## What's in the folder
 
-| CMS section | What to edit |
+```
+index.html          Home
+legacy.html         Legacy, leadership & 15-teacher faculty directory
+academics.html      Programmes, fees, calendar, results & circulars
+digital-lab.html    Frugal AI & Digital Academy
+ngo.html            Janardan Sewa Samiti & CSR partnerships
+admissions.html     Admission steps, blog reader, inquiry form (Netlify Forms)
+page.html           Renderer for custom pages created in /admin
+p/<slug>.html       Custom pages, generated automatically on each deploy
+js/app.js           Shared engine (header, mega menu, footer, floating bar, all sections)
+js/icons.js         Built-in icon set (no icon CDN needed)
+css/site.css        Styles; colours and fonts come from the Theme studio
+scripts/build.js    Pre-renders all pages from content/*.json (Netlify runs it)
+admin/              Sveltia CMS (index.html + config.yml)
+content/            All text, images, settings: theme, site-data, pages, blogs, integrations…
+images/uploads/     Photos you upload through /admin
+netlify.toml        Build command, custom-page fallback, headers
+```
+
+## Saving and going live
+
+1. **Replace the files in your GitHub repository** `rampusramnagar/rp-memorial-website` with this folder (keep the same repository so `/admin` keeps working). Easiest way: on GitHub, delete the old files, then **Add file → Upload files** and drag in everything from this folder. Commit to `main`.
+2. **Netlify settings:** open Site configuration → Build & deploy. `netlify.toml` sets the build command (`node scripts/build.js`) and publish folder (`.`), so you only need to confirm Netlify isn't overriding them in the UI. Then **Deploys → Trigger deploy**.
+3. **Forms:** Site configuration → Forms → make sure form detection is on. After the deploy you'll see **school-inquiry**. Add an email notification under *Form notifications*.
+4. **CMS login:** go to `/admin/` and sign in with GitHub. Sveltia offers **Sign In with Token**: create a GitHub *fine-grained personal access token* with *Contents: Read and write* on this one repository. Every editor needs their own GitHub account with write access to the repository.
+5. **Confirm the new build is live:** the footer of every page shows **v2.0 • Bilingual Multi-Page Edition**.
+6. **Test:** send one inquiry from `/admissions.html#inquiry` and check it appears in Netlify → Forms.
+
+## Fill these in first (all in /admin)
+
+| Where | What |
 |---|---|
-| Site Settings & Content → School Logo & Identity | Upload a 197×53 px (or 394×106 px) transparent PNG. |
-| Site Settings & Content → Hero | Upload a wide campus photo, ideally 1600×700 px, with the main subject near the right. |
-| Site Settings & Content → Leadership Cards | Confirm the two missing names; upload 400×450 px portraits and update biographies. Confirm the family story and the management and faculty entries in their sections as well. |
-| Site Settings & Content → Contact, Social & Links | Add the verified school phone number, WhatsApp and social links. |
-| Site Settings & Content → Notice Board, Fee Structure Table, Scholarship Rules and Exam Results | Review notices, calendar dates and fees. Upload approved public PDFs, enter verified results counters and keep private student records off the public site. |
-| Site Settings & Content → Digital Academy | Paste a YouTube watch or live-stream link (or an 11-character video ID) into the single video field and revise the caption. The starter video is an educational sample, not a school broadcast. |
-| Site Settings & Content → Parent & Community Voices | Add real quotes and photos only with permission. No sample quotes are attributed to people. |
-| Site Settings & Content → Frequently Asked Questions | Add or edit a question and its answer. |
-| Photo Gallery & Media → Life at R.P. Memorial | Upload each 600×400 px gallery image in its own labeled card. |
-| Blog & School News → All Blog Posts | Click a post to change its text or its 800×600 px cover. Review the existing sample articles and hide any that aren’t ready to publish. Existing article links use `/#post-<slug>`. |
+| 🔌 AI, Payments & Integrations | **WhatsApp number** (turns on the floating WhatsApp button and WhatsApp form option), channel link, donation link, AI assistant, Google Analytics |
+| 🏫 → Contact & Social Links | Phone, YouTube, Facebook, Instagram |
+| 🏫 → Branding & Logo | Upload your logo (square PNG) |
+| 🏫 → Leadership | Secretary's and Principal's names and portraits, trustees, `[Your Name]` |
+| 🏫 → 📜 Legacy page → Letter | **The letter is a draft written in your voice (English and Hindi). Rewrite it in your own words before launch.** |
+| 🏫 → 🎓 Faculty Directory | Each teacher's real name, photo and qualification. A card with no name shows only the subject. |
+| 🏫 → Exam Results | Google Drive link or PDF per class (until then, cards say "At school office") |
+| 📄 → Academics → Fees | Replace "On request" with the real fees |
+| 📄 → Digital Lab → Schedule / Quizzes | Exact class timings, quiz links |
+| 🏫 → Homepage → Parent Voices | Real quotes, with permission. Until you add some, the section invites families to share. |
 
-The CMS shows size guidance beside each image field. Leaving a field blank shows the labeled placeholder. The school phone, actual fees, unpublished results and real testimonials remain unset until approved information is available.
+## Photos
 
-## Adding homepage sections
+Starter photos are free Unsplash images loaded from Unsplash's servers, chosen to match each section (classrooms, library, science, sewing, cricket, village). Replace them with your own JPEGs in /admin as you take them. Every image sits in a fixed-ratio frame, so any upload fits without stretching:
 
-In **Site Settings & Content → Custom Page Sections**, add a Text + Image, YouTube Video Spotlight, Announcement Banner, or Photo Gallery block. Choose a position and optionally enter an anchor so you can link to the block from a menu. When replacing an existing navigation anchor, update its corresponding menu and footer links.
+- Banners: wide landscape, about 1920×800
+- Cards & split sections: 4:3, about 1200×900
+- Portraits (leaders & faculty): upright 4:5, about 800×1000
+- Blog covers: 16:10, about 1600×1000
 
-## Inquiries
+Leader and teacher portraits are deliberately **not** stock photos of strangers. They show an elegant monogram until you upload the real photo.
 
-Admissions and CSR use the same `school-inquiry` Netlify form, with a category identifying each submission. Open Manage and search for 'Forms'. Verify the form on the deployed site before sharing the inquiry link.
+## Editing in two languages
 
-## Project files
+- Each content file stores both languages: `{ "en": {...}, "hi": {...} }`. In /admin, switch between **EN** and **HI** at the top of an entry, or open the side-by-side view.
+- **Any Hindi field left empty shows the English text**, so nothing on the site is ever blank.
+- Photos, links, dates and dropdowns are shared: upload a photo once in English and it appears in Hindi too.
+- Placeholder names (`[Secretary's Name]`, `[Principal's Name]`, trustees, `[Your Name]`) have no Hindi copy on purpose. Type the real name in English and it shows on both versions; add a Hindi spelling later if you like.
+- Blog articles: titles and summaries are in Hindi. The first three article bodies are in English only (the admissions guide is fully in Hindi). Add Hindi bodies whenever you are ready.
+- **Fast translation:** Sveltia can machine-translate a whole entry with one click if you add your own translation API key (Google, OpenAI, Anthropic and others) in its settings. Always have a fluent reader check the result.
+- **Please check** the Hindi spellings of local names, especially *चनुकी–फुलवरिया रोड*.
 
-- `index.html` and `thank-you.html`: public page shell, statically registered form and confirmation page.
-- `assets/`: site styles, rendering and interactions, and vector placeholder artwork.
-- `content/site-data.json`, `gallery.json`, and `blogs.json`: content read by the public site and edited by the CMS.
-- `admin/config.yml`: CMS fields. Uploaded images and PDFs are stored under `images/uploads/`.
+## Everyday editing
 
-Use a local HTTP server to preview the site; opening `index.html` from disk cannot load the CMS content files.
+- **Colours, fonts, corners:** 🎨 Theme & Color Studio
+- **Hide a built-in section:** each page has *Hide built-in sections*
+- **Add sections anywhere:** each page has *Page Builder Blocks* (Hero banner, Text + Image, YouTube / Live, Photo gallery, Table, Embed code). Choose *Top* or *Bottom*, and drag to reorder.
+- **New page:** ➕ Custom Pages → Add → set a slug, e.g. `alumni-network` → it appears at `/p/alumni-network.html`. Switch on *Show in top menu* to add it to the menu.
+- **Razorpay / UPI / Google Form / chatbot:** add an *Embed* block and paste the code you were given.
+- **Preview before the rebuild finishes:** add `?preview=1` to any page URL to see it rendered from the latest saved content.
+
+## Working on your own computer (optional)
+
+```
+node scripts/build.js     # pre-render pages (no npm install needed)
+npx serve .               # preview at http://localhost:3000
+```
+Open the site through a local server, not by double-clicking the HTML files, because the pages load from `/css`, `/js` and `/content`.

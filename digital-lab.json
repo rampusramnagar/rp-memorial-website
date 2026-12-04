@@ -1,0 +1,255 @@
+{
+  "en": {
+    "hero": {
+      "eyebrow": "R.P. Memorial Digital Academy",
+      "title": "Frugal future-tech, rooted in native intelligence",
+      "intro": "A zero-cost bridge between Delhi-NCR and Ramnagar. Volunteer mentors teach live every weekend, free tools do the heavy lifting, and one smartphone connected to a classroom TV turns an ordinary room into a smart classroom.",
+      "image": "https://images.unsplash.com/photo-1784989966384-d802a16be6f8?auto=format&fit=crop&w=1600&q=80"
+    },
+    "bridge": [
+      {
+        "icon": "radio-tower",
+        "title": "Mentors in Delhi-NCR",
+        "text": "Family members and volunteer professionals teach live on Saturdays and Sundays, and answer questions on WhatsApp through the week."
+      },
+      {
+        "icon": "globe",
+        "title": "Free global tools",
+        "text": "YouTube, free AI assistants, Google Classroom and open courseware. Nothing the school has to buy or license."
+      },
+      {
+        "icon": "tv",
+        "title": "Phone to TV",
+        "text": "A teacher's smartphone is cast to the classroom television, with a small speaker, so forty children can see and hear at once."
+      },
+      {
+        "icon": "sprout",
+        "title": "Ramnagar students",
+        "text": "Children learn, practise, and then use what they learn on problems from their own fields, homes and markets."
+      }
+    ],
+    "classroom": {
+      "title": "The smartphone-to-TV smart classroom",
+      "text": "Smart boards cost lakhs. We found that a phone, a casting device and the classroom television do most of what we need. The mentor teaches live, children ask questions through the teacher in the room, and the recording stays on YouTube for anyone who missed it.",
+      "image": "https://images.unsplash.com/photo-1773332611514-238856b76198?auto=format&fit=crop&w=1600&q=80",
+      "points": [
+        "One smartphone with a stable data connection",
+        "A classroom TV with a low-cost casting device",
+        "A small speaker so every child can hear",
+        "A teacher in the room to keep the class together"
+      ]
+    },
+    "live": {
+      "title": "Watch live & recorded classes",
+      "text": "Live classes stream on our YouTube channel on weekends. Recordings stay online so children can watch again at home on a parent's phone.",
+      "youtube": "https://www.youtube.com/watch?v=a0_lo_GDcFw",
+      "caption": "Featured lesson: What Is Artificial Intelligence? · Crash Course AI"
+    },
+    "schedule": [
+      {
+        "day": "Saturday",
+        "time": "Afternoon session",
+        "session": "AI & Native Intelligence",
+        "audience": "Classes 6 – 10"
+      },
+      {
+        "day": "Saturday",
+        "time": "Evening session",
+        "session": "Computer & Digital Literacy (parents welcome)",
+        "audience": "Classes 3 – 10"
+      },
+      {
+        "day": "Sunday",
+        "time": "Morning session",
+        "session": "Class 9–10 STEM doubt clinic",
+        "audience": "Secondary Wing"
+      },
+      {
+        "day": "Sunday",
+        "time": "Afternoon session",
+        "session": "Spoken English circle",
+        "audience": "Classes 5 – 10"
+      }
+    ],
+    "schedule_note": "Exact timings are shared every Friday on our WhatsApp channel and the school notice board.",
+    "modules": [
+      {
+        "icon": "brain-circuit",
+        "title": "AI & Native Intelligence for Rural Problem Solving",
+        "level": "Classes 6 – 10",
+        "text": "What AI is and is not, how to ask it good questions in Hindi and English, and how to check its answers. Then children use it on real questions: why is this crop yellowing, how do I read this electricity bill, what does this government form ask for?",
+        "topics": [
+          "What AI can and cannot do",
+          "Prompting in Hindi & English",
+          "Checking facts and staying safe",
+          "Mini-projects on village problems"
+        ]
+      },
+      {
+        "icon": "monitor-smartphone",
+        "title": "Practical Computer & Digital Literacy",
+        "level": "Classes 3 – 10 · parents welcome",
+        "text": "The everyday skills every family needs: using a computer and phone properly, typing, email, safe UPI payments, and finding your way around government service portals.",
+        "topics": [
+          "Computer and smartphone basics",
+          "Typing, documents and email",
+          "Safe UPI and cyber hygiene",
+          "Using online government services"
+        ]
+      },
+      {
+        "icon": "flask-conical",
+        "title": "Class 9–10 STEM & Spoken English",
+        "level": "Secondary Wing",
+        "text": "Live doubt-clearing in mathematics and science, exam strategy before the boards, and spoken-English circles where children practise speaking without fear of mistakes.",
+        "topics": [
+          "Maths and science doubt clinics",
+          "Board exam strategy",
+          "Spoken-English practice",
+          "Career guidance talks"
+        ]
+      }
+    ],
+    "quizzes": [
+      {
+        "title": "AI Basics Quiz",
+        "text": "Ten questions on what AI is and how to use it safely. Score 8 or more to earn a certificate.",
+        "url": "",
+        "label": "Take the quiz"
+      },
+      {
+        "title": "Digital Literacy Check",
+        "text": "Typing, email, UPI safety and online forms: test what you learnt this term.",
+        "url": "",
+        "label": "Take the quiz"
+      },
+      {
+        "title": "Free courses we recommend",
+        "text": "A short list of free, trustworthy courses for students who want to learn more at home.",
+        "url": "",
+        "label": "See the list"
+      }
+    ],
+    "hidden_sections": [],
+    "blocks": []
+  },
+  "hi": {
+    "hero": {
+      "eyebrow": "आर.पी. मेमोरियल डिजिटल अकादमी",
+      "title": "कम ख़र्च में भविष्य की तकनीक, देसी समझ के साथ",
+      "intro": "दिल्ली-एनसीआर और रामनगर के बीच बिना ख़र्च का सेतु। स्वयंसेवी मार्गदर्शक हर सप्ताहांत सीधे पढ़ाते हैं, मुफ़्त साधन भारी काम करते हैं, और कक्षा के टीवी से जुड़ा एक मोबाइल साधारण कमरे को स्मार्ट क्लासरूम बना देता है।"
+    },
+    "bridge": [
+      {
+        "title": "दिल्ली-एनसीआर के मार्गदर्शक",
+        "text": "परिवार के सदस्य और स्वयंसेवी पेशेवर शनिवार-रविवार को सीधे पढ़ाते हैं, और पूरे हफ़्ते व्हाट्सऐप पर सवालों के जवाब देते हैं।"
+      },
+      {
+        "title": "मुफ़्त वैश्विक साधन",
+        "text": "YouTube, मुफ़्त AI सहायक, Google Classroom और खुले ऑनलाइन पाठ्यक्रम। विद्यालय को कुछ भी ख़रीदना नहीं पड़ता।"
+      },
+      {
+        "title": "मोबाइल से टीवी तक",
+        "text": "शिक्षिका का मोबाइल कक्षा के टीवी पर जोड़ा जाता है, साथ में एक छोटा स्पीकर, ताकि चालीस बच्चे एक साथ देख-सुन सकें।"
+      },
+      {
+        "title": "रामनगर के विद्यार्थी",
+        "text": "बच्चे सीखते हैं, अभ्यास करते हैं, और फिर उस सीख को अपने खेत, घर और बाज़ार की समस्याओं पर आज़माते हैं।"
+      }
+    ],
+    "classroom": {
+      "title": "मोबाइल-से-टीवी स्मार्ट क्लासरूम",
+      "text": "स्मार्ट बोर्ड लाखों के आते हैं। हमने पाया कि एक फ़ोन, एक कास्टिंग डिवाइस और कक्षा का टीवी हमारी ज़्यादातर ज़रूरतें पूरी कर देते हैं। मार्गदर्शक सीधे पढ़ाते हैं, बच्चे कक्षा में मौजूद शिक्षिका के ज़रिए सवाल पूछते हैं, और जो छूट गया, उसके लिए रिकॉर्डिंग YouTube पर रहती है।",
+      "points": [
+        "अच्छे डेटा कनेक्शन वाला एक स्मार्टफ़ोन",
+        "कम क़ीमत वाले कास्टिंग डिवाइस के साथ कक्षा का टीवी",
+        "एक छोटा स्पीकर, ताकि हर बच्चा सुन सके",
+        "कक्षा को सँभाले रखने के लिए कमरे में एक शिक्षक"
+      ]
+    },
+    "live": {
+      "title": "लाइव और रिकॉर्डेड कक्षाएँ देखें",
+      "text": "सप्ताहांत पर लाइव कक्षाएँ हमारे YouTube चैनल पर चलती हैं। रिकॉर्डिंग ऑनलाइन रहती है, ताकि बच्चे घर पर माता-पिता के फ़ोन पर दोबारा देख सकें।",
+      "caption": "विशेष पाठ: What Is Artificial Intelligence? · Crash Course AI (अंग्रेज़ी में)"
+    },
+    "schedule": [
+      {
+        "day": "शनिवार",
+        "time": "दोपहर की कक्षा",
+        "session": "AI और देसी समझ",
+        "audience": "कक्षा 6 – 10"
+      },
+      {
+        "day": "शनिवार",
+        "time": "शाम की कक्षा",
+        "session": "कंप्यूटर और डिजिटल साक्षरता (अभिभावक भी आएँ)",
+        "audience": "कक्षा 3 – 10"
+      },
+      {
+        "day": "रविवार",
+        "time": "सुबह की कक्षा",
+        "session": "कक्षा 9–10 विज्ञान-गणित शंका-समाधान",
+        "audience": "उच्च विभाग"
+      },
+      {
+        "day": "रविवार",
+        "time": "दोपहर की कक्षा",
+        "session": "अंग्रेज़ी बोलचाल मंडली",
+        "audience": "कक्षा 5 – 10"
+      }
+    ],
+    "schedule_note": "सटीक समय हर शुक्रवार हमारे व्हाट्सऐप चैनल और विद्यालय के सूचना पट्ट पर बताया जाता है।",
+    "modules": [
+      {
+        "title": "ग्रामीण समस्याओं के लिए AI और देसी समझ",
+        "level": "कक्षा 6 – 10",
+        "text": "AI क्या है और क्या नहीं, हिंदी और अंग्रेज़ी में उससे अच्छे सवाल कैसे पूछें, और उसके उत्तर कैसे जाँचें। फिर बच्चे इसे असली सवालों पर आज़माते हैं: यह फ़सल पीली क्यों पड़ रही है, बिजली का बिल कैसे पढ़ें, यह सरकारी फ़ॉर्म क्या पूछ रहा है?",
+        "topics": [
+          "AI क्या कर सकता है, क्या नहीं",
+          "हिंदी और अंग्रेज़ी में सवाल पूछना",
+          "तथ्य जाँचना और सुरक्षित रहना",
+          "गाँव की समस्याओं पर छोटे प्रोजेक्ट"
+        ]
+      },
+      {
+        "title": "व्यावहारिक कंप्यूटर और डिजिटल साक्षरता",
+        "level": "कक्षा 3 – 10 · अभिभावकों का भी स्वागत",
+        "text": "वे रोज़मर्रा के कौशल जिनकी हर परिवार को ज़रूरत है: कंप्यूटर और फ़ोन का सही उपयोग, टाइपिंग, ईमेल, सुरक्षित UPI भुगतान, और सरकारी सेवा पोर्टल का इस्तेमाल।",
+        "topics": [
+          "कंप्यूटर और स्मार्टफ़ोन की बुनियादी बातें",
+          "टाइपिंग, दस्तावेज़ और ईमेल",
+          "सुरक्षित UPI और साइबर सुरक्षा",
+          "ऑनलाइन सरकारी सेवाओं का उपयोग"
+        ]
+      },
+      {
+        "title": "कक्षा 9–10 विज्ञान-गणित और अंग्रेज़ी बोलचाल",
+        "level": "उच्च विभाग",
+        "text": "गणित और विज्ञान में सीधा शंका-समाधान, बोर्ड से पहले परीक्षा की रणनीति, और अंग्रेज़ी बोलचाल मंडली, जहाँ बच्चे ग़लती के डर के बिना बोलने का अभ्यास करते हैं।",
+        "topics": [
+          "गणित और विज्ञान शंका-समाधान",
+          "बोर्ड परीक्षा की रणनीति",
+          "अंग्रेज़ी बोलने का अभ्यास",
+          "करियर मार्गदर्शन"
+        ]
+      }
+    ],
+    "quizzes": [
+      {
+        "title": "AI बुनियादी क्विज़",
+        "text": "AI क्या है और इसे सुरक्षित रूप से कैसे इस्तेमाल करें, इस पर दस प्रश्न। 8 या अधिक अंक पर प्रमाण-पत्र।",
+        "label": "क्विज़ दें"
+      },
+      {
+        "title": "डिजिटल साक्षरता जाँच",
+        "text": "टाइपिंग, ईमेल, UPI सुरक्षा और ऑनलाइन फ़ॉर्म: इस सत्र में जो सीखा, उसे परखें।",
+        "label": "क्विज़ दें"
+      },
+      {
+        "title": "हमारे सुझाए मुफ़्त कोर्स",
+        "text": "उन विद्यार्थियों के लिए भरोसेमंद, मुफ़्त कोर्सों की छोटी सूची जो घर पर और सीखना चाहते हैं।",
+        "label": "सूची देखें"
+      }
+    ]
+  }
+}
