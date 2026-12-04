@@ -26,8 +26,8 @@ i18n:
   - en
   - hi
   default_locale: en
-site_url: https://rp-memorial-website.netlify.app
-display_url: https://rp-memorial-website.netlify.app
+site_url: https://rp-memorial-website-3qu.pages.dev/
+display_url: https://rp-memorial-website-3qu.pages.dev/
 logo_url: /images/logo.png
 media_folder: images/uploads
 public_folder: /images/uploads
