@@ -1,0 +1,146 @@
+{
+  "en": {
+    "hero": {
+      "eyebrow": "Janardan Sewa Samiti",
+      "title": "Service that reaches beyond the school gate",
+      "intro": "Janardan Sewa Samiti is the non-profit parent body of R.P. Memorial Public School. Alongside the school, it works with families in Ramnagar and the villages around it on livelihoods, education support and awareness.",
+      "image": "https://images.unsplash.com/photo-1628838957710-9727a25d851d?auto=format&fit=crop&w=1600&q=80"
+    },
+    "about": "The Samiti started the way most village work starts: with someone asking for help. A mother who wanted to learn tailoring. A bright child whose father's crop had failed. A family that did not know which government scheme they were eligible for. Over the years, these requests became programmes. They are still small, still personal, and run by people from the area who know every family they help.",
+    "programmes": [
+      {
+        "icon": "scissors",
+        "title": "Women's Tailoring & Computer Self-Reliance Centre",
+        "image": "https://images.unsplash.com/photo-1739109136649-8ebdddc2a6c9?auto=format&fit=crop&w=1600&q=80",
+        "text": "Women from nearby villages learn measurement, cutting and stitching on the centre's machines, and then the phone and computer skills that help a skill become an income: taking orders on WhatsApp, accepting UPI payments and keeping simple accounts.",
+        "points": [
+          "Tailoring batches in the afternoons",
+          "Basic computer and smartphone training",
+          "Safe digital payments and record keeping",
+          "Links to self-help groups and local orders"
+        ]
+      },
+      {
+        "icon": "hand-heart",
+        "title": "Merit & Underprivileged Student Scholarships",
+        "image": "https://images.unsplash.com/photo-1610093435813-526af1b3fe11?auto=format&fit=crop&w=1600&q=80",
+        "text": "Fee concessions, books and uniforms for children who do well and for families going through hard times. Decisions are made by the Samiti in confidence; no child is named publicly and no family is made to feel small for asking.",
+        "points": [
+          "Merit-based fee concessions",
+          "Books, uniforms and stationery",
+          "Sponsor-a-child support from donors",
+          "Special attention to girls continuing to Class 10"
+        ]
+      },
+      {
+        "icon": "megaphone",
+        "title": "Rural Awareness & Govt. Scheme Facilitation",
+        "image": "https://images.unsplash.com/photo-1628838957773-11d374616d16?auto=format&fit=crop&w=1600&q=80",
+        "text": "Many families miss out on government support simply because the forms are confusing. The Samiti holds awareness camps and sits with families one-to-one to help them understand and apply for central and state schemes they are eligible for.",
+        "points": [
+          "Scheme awareness camps in villages",
+          "Help with forms and documents",
+          "Health, hygiene and cyber-safety drives",
+          "Follow-up until the application is done"
+        ]
+      }
+    ],
+    "csr": {
+      "eyebrow": "Partner With Us",
+      "title": "CSR, government schemes & global grants",
+      "intro": "For CSR teams, foundations, NGO Darpan-linked government schemes and NRI families who want to give back: we offer small, clearly defined projects in Ramnagar where every rupee is visible and every result is reported back to you.",
+      "interventions": [
+        {
+          "icon": "presentation",
+          "title": "Smart Classroom Hardware",
+          "text": "A TV, casting device and speaker for one classroom, turning live and recorded lessons into a daily habit."
+        },
+        {
+          "icon": "graduation-cap",
+          "title": "Student Scholarship Sponsorship",
+          "text": "One child's full year of schooling, with term-wise progress reports shared with you."
+        },
+        {
+          "icon": "cpu",
+          "title": "Rural AI Lab Equipment",
+          "text": "Refurbished laptops, a reliable internet connection and power backup to run the Digital Academy every day."
+        },
+        {
+          "icon": "scissors",
+          "title": "Women's Centre Equipment",
+          "text": "Sewing machines and a training computer for the next batch of women at the skill centre."
+        }
+      ],
+      "compliance_note": "Registration, NGO Darpan and tax-exemption details are shared in our NGO dossier on request.",
+      "cta_label": "Request the NGO dossier",
+      "cta_url": "/admissions.html?type=csr#inquiry"
+    },
+    "hidden_sections": [],
+    "blocks": []
+  },
+  "hi": {
+    "hero": {
+      "eyebrow": "जनार्दन सेवा समिति",
+      "title": "सेवा, जो विद्यालय के दरवाज़े से आगे जाती है",
+      "intro": "जनार्दन सेवा समिति आर.पी. मेमोरियल पब्लिक स्कूल की संचालक संस्था है। विद्यालय के साथ-साथ समिति रामनगर और आसपास के गाँवों के परिवारों के साथ आजीविका, शिक्षा सहायता और जागरूकता पर काम करती है।"
+    },
+    "about": "समिति का काम वैसे ही शुरू हुआ जैसे गाँव में ज़्यादातर काम शुरू होते हैं: किसी के मदद माँगने से। एक माँ जो सिलाई सीखना चाहती थी। एक होनहार बच्चा जिसके पिता की फ़सल ख़राब हो गई थी। एक परिवार जिसे पता नहीं था कि वह किस सरकारी योजना का हक़दार है। वर्षों में ये अनुरोध कार्यक्रम बन गए। वे आज भी छोटे हैं, आज भी व्यक्तिगत हैं, और उन्हें क्षेत्र के ही वे लोग चलाते हैं जो हर उस परिवार को जानते हैं जिसकी वे मदद करते हैं।",
+    "programmes": [
+      {
+        "title": "महिला सिलाई और कंप्यूटर आत्मनिर्भरता केंद्र",
+        "text": "आसपास के गाँवों की महिलाएँ केंद्र की मशीनों पर नाप, कटाई और सिलाई सीखती हैं, और फिर फ़ोन व कंप्यूटर के वे कौशल जो हुनर को आमदनी में बदलते हैं: व्हाट्सऐप पर ऑर्डर लेना, UPI से भुगतान लेना और सरल हिसाब रखना।",
+        "points": [
+          "दोपहर में सिलाई बैच",
+          "बुनियादी कंप्यूटर और स्मार्टफ़ोन प्रशिक्षण",
+          "सुरक्षित डिजिटल भुगतान और हिसाब-किताब",
+          "स्वयं सहायता समूहों और स्थानीय ऑर्डरों से जुड़ाव"
+        ]
+      },
+      {
+        "title": "मेधावी और ज़रूरतमंद विद्यार्थियों के लिए छात्रवृत्ति",
+        "text": "अच्छा करने वाले बच्चों और कठिन समय से गुज़र रहे परिवारों के बच्चों के लिए शुल्क में छूट, किताबें और वर्दी। निर्णय समिति गोपनीय रूप से लेती है; किसी बच्चे का नाम सार्वजनिक नहीं होता, और माँगने वाले परिवार को कभी छोटा महसूस नहीं कराया जाता।",
+        "points": [
+          "मेधा के आधार पर शुल्क छूट",
+          "किताबें, वर्दी और लेखन सामग्री",
+          "दानदाताओं द्वारा 'एक बच्चे को पढ़ाएँ' सहायता",
+          "कक्षा 10 तक पढ़ाई जारी रखने वाली बेटियों पर विशेष ध्यान"
+        ]
+      },
+      {
+        "title": "ग्रामीण जागरूकता और सरकारी योजना सहायता",
+        "text": "कई परिवार सरकारी सहायता से केवल इसलिए वंचित रह जाते हैं क्योंकि फ़ॉर्म उलझाने वाले होते हैं। समिति जागरूकता शिविर लगाती है और परिवारों के साथ बैठकर उन्हें केंद्र और राज्य की उन योजनाओं को समझने व आवेदन करने में मदद करती है जिनके वे हक़दार हैं।",
+        "points": [
+          "गाँवों में योजना जागरूकता शिविर",
+          "फ़ॉर्म और दस्तावेज़ों में सहायता",
+          "स्वास्थ्य, स्वच्छता और साइबर सुरक्षा अभियान",
+          "आवेदन पूरा होने तक साथ"
+        ]
+      }
+    ],
+    "csr": {
+      "eyebrow": "हमारे साथ जुड़ें",
+      "title": "CSR, सरकारी योजनाएँ और अनुदान",
+      "intro": "CSR टीमों, फ़ाउंडेशनों, NGO दर्पण से जुड़ी सरकारी योजनाओं और लौटकर कुछ देना चाहने वाले प्रवासी भारतीय परिवारों के लिए: हम रामनगर में छोटी, साफ़-साफ़ परिभाषित परियोजनाएँ प्रस्तुत करते हैं, जहाँ हर रुपया दिखता है और हर परिणाम की रिपोर्ट आप तक पहुँचती है।",
+      "interventions": [
+        {
+          "title": "स्मार्ट क्लासरूम उपकरण",
+          "text": "एक कक्षा के लिए टीवी, कास्टिंग डिवाइस और स्पीकर, जिससे लाइव और रिकॉर्डेड पाठ रोज़ की आदत बन जाएँ।"
+        },
+        {
+          "title": "विद्यार्थी छात्रवृत्ति प्रायोजन",
+          "text": "एक बच्चे की पूरे साल की पढ़ाई, सत्रवार प्रगति रिपोर्ट के साथ।"
+        },
+        {
+          "title": "ग्रामीण AI लैब उपकरण",
+          "text": "डिजिटल अकादमी को रोज़ चलाने के लिए रिफ़र्बिश्ड लैपटॉप, भरोसेमंद इंटरनेट और बिजली बैकअप।"
+        },
+        {
+          "title": "महिला केंद्र उपकरण",
+          "text": "कौशल केंद्र की अगली बैच के लिए सिलाई मशीनें और एक प्रशिक्षण कंप्यूटर।"
+        }
+      ],
+      "compliance_note": "पंजीकरण, NGO दर्पण और कर-छूट से संबंधित विवरण अनुरोध पर हमारी NGO फ़ाइल में साझा किए जाते हैं।",
+      "cta_label": "NGO फ़ाइल मँगवाएँ"
+    }
+  }
+}

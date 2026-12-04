@@ -1,0 +1,258 @@
+{
+  "en": {
+    "pages": [
+      {
+        "title": "Mandatory Public Disclosure",
+        "slug": "mandatory-disclosure",
+        "show_in_nav": false,
+        "show_in_footer": true,
+        "description": "General information, documents and staff details of R.P. Memorial Public School, Ramnagar.",
+        "hero_image": "",
+        "blocks": [
+          {
+            "type": "text_image",
+            "eyebrow": "Disclosure",
+            "heading": "General information",
+            "body": "This page lists the information that schools are expected to make public. Where a document is not yet linked, it is available for inspection at the school office during working hours.",
+            "image": "",
+            "layout": "right",
+            "background": "light",
+            "button_label": "",
+            "button_url": ""
+          },
+          {
+            "type": "table",
+            "heading": "School details",
+            "text": "",
+            "columns": [
+              "Item",
+              "Details"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Name of the school",
+                  "R.P. Memorial Public School"
+                ]
+              },
+              {
+                "cells": [
+                  "Managing society",
+                  "Janardan Sewa Samiti"
+                ]
+              },
+              {
+                "cells": [
+                  "Address",
+                  "Chanuki-Phulwaria Road, Ramnagar, Lar, Deoria, Uttar Pradesh – 274502"
+                ]
+              },
+              {
+                "cells": [
+                  "Year of establishment",
+                  "2001"
+                ]
+              },
+              {
+                "cells": [
+                  "Classes",
+                  "Nursery to Class 10"
+                ]
+              },
+              {
+                "cells": [
+                  "Recognition / affiliation details",
+                  "Available at the school office"
+                ]
+              },
+              {
+                "cells": [
+                  "Email",
+                  "rampusramnagar@gmail.com"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Support a Child",
+        "slug": "support-a-child",
+        "show_in_nav": false,
+        "show_in_footer": true,
+        "description": "Sponsor a child's schooling, a classroom TV or a sewing machine through Janardan Sewa Samiti.",
+        "hero_image": "https://images.unsplash.com/photo-1692269725976-2bebd4622fd4?auto=format&fit=crop&w=1600&q=80",
+        "blocks": [
+          {
+            "type": "hero",
+            "heading": "Help a child in Ramnagar stay in school",
+            "subtext": "A year of schooling, a set of books, a classroom television or a sewing machine for the women's centre. Every contribution is used for exactly what you choose, and we tell you how it went.",
+            "image": "https://images.unsplash.com/photo-1692269725976-2bebd4622fd4?auto=format&fit=crop&w=1600&q=80",
+            "button1_label": "Talk to us",
+            "button1_url": "/admissions.html?type=csr#inquiry",
+            "button2_label": "See our NGO work",
+            "button2_url": "/ngo.html"
+          },
+          {
+            "type": "table",
+            "heading": "Ways to give",
+            "text": "Indicative items. The office will share current costs with you before you decide.",
+            "columns": [
+              "What you support",
+              "What it does"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "One child's school year",
+                  "Fees, books and uniform for a deserving student"
+                ]
+              },
+              {
+                "cells": [
+                  "Smart classroom kit",
+                  "TV, casting device and speaker for one classroom"
+                ]
+              },
+              {
+                "cells": [
+                  "Sewing machine",
+                  "One more seat in the women's tailoring batch"
+                ]
+              },
+              {
+                "cells": [
+                  "Refurbished laptop",
+                  "Daily practice time in the Digital Academy"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "embed",
+            "heading": "Donate online",
+            "text": "Paste your Razorpay or UPI donation button code in /admin → Custom Pages → Support a Child to show it here.",
+            "html": "",
+            "height": ""
+          }
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "pages": [
+      {
+        "title": "अनिवार्य सार्वजनिक प्रकटीकरण",
+        "description": "आर.पी. मेमोरियल पब्लिक स्कूल, रामनगर की सामान्य जानकारी, दस्तावेज़ और कर्मचारियों का विवरण।",
+        "blocks": [
+          {
+            "eyebrow": "प्रकटीकरण",
+            "heading": "सामान्य जानकारी",
+            "body": "इस पेज पर वह जानकारी है जिसे विद्यालयों से सार्वजनिक करने की अपेक्षा की जाती है। जो दस्तावेज़ अभी यहाँ लिंक नहीं है, वह कार्य-समय में विद्यालय कार्यालय में देखा जा सकता है।"
+          },
+          {
+            "heading": "विद्यालय विवरण",
+            "columns": [
+              "विवरण",
+              "जानकारी"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "विद्यालय का नाम",
+                  "आर.पी. मेमोरियल पब्लिक स्कूल"
+                ]
+              },
+              {
+                "cells": [
+                  "संचालक संस्था",
+                  "जनार्दन सेवा समिति"
+                ]
+              },
+              {
+                "cells": [
+                  "पता",
+                  "चनुकी–फुलवरिया रोड, रामनगर, लार, देवरिया, उत्तर प्रदेश – 274502"
+                ]
+              },
+              {
+                "cells": [
+                  "स्थापना वर्ष",
+                  "2001"
+                ]
+              },
+              {
+                "cells": [
+                  "कक्षाएँ",
+                  "नर्सरी से कक्षा 10"
+                ]
+              },
+              {
+                "cells": [
+                  "मान्यता / संबद्धता विवरण",
+                  "विद्यालय कार्यालय में उपलब्ध"
+                ]
+              },
+              {
+                "cells": [
+                  "ईमेल",
+                  "rampusramnagar@gmail.com"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "एक बच्चे को सहारा दें",
+        "description": "जनार्दन सेवा समिति के माध्यम से किसी बच्चे की पढ़ाई, कक्षा का टीवी या एक सिलाई मशीन प्रायोजित करें।",
+        "blocks": [
+          {
+            "heading": "रामनगर के एक बच्चे को स्कूल में बनाए रखने में मदद करें",
+            "subtext": "एक साल की पढ़ाई, किताबों का एक सेट, कक्षा का एक टीवी या महिला केंद्र के लिए एक सिलाई मशीन। हर सहयोग ठीक उसी काम में लगता है जो आप चुनते हैं, और हम आपको बताते हैं कि क्या हुआ।",
+            "button1_label": "हमसे बात करें",
+            "button2_label": "समिति का कार्य देखें"
+          },
+          {
+            "heading": "सहयोग के तरीक़े",
+            "text": "अनुमानित मदें। निर्णय से पहले कार्यालय आपको वर्तमान लागत बताएगा।",
+            "columns": [
+              "आप किसमें सहयोग करते हैं",
+              "उससे क्या होता है"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "एक बच्चे का स्कूली वर्ष",
+                  "एक योग्य विद्यार्थी का शुल्क, किताबें और वर्दी"
+                ]
+              },
+              {
+                "cells": [
+                  "स्मार्ट क्लासरूम किट",
+                  "एक कक्षा के लिए टीवी, कास्टिंग डिवाइस और स्पीकर"
+                ]
+              },
+              {
+                "cells": [
+                  "सिलाई मशीन",
+                  "महिला सिलाई बैच में एक और सीट"
+                ]
+              },
+              {
+                "cells": [
+                  "रिफ़र्बिश्ड लैपटॉप",
+                  "डिजिटल अकादमी में रोज़ का अभ्यास-समय"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "ऑनलाइन सहयोग करें",
+            "text": "यहाँ बटन दिखाने के लिए अपना Razorpay या UPI दान बटन कोड /admin → Custom Pages → Support a Child में चिपकाएँ।"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,809 +1,1049 @@
 {
-  "meta": {
-    "site_title": "R.P. Memorial Public School, Ramnagar | Janardan Sewa Samiti",
-    "site_description": "R.P. Memorial Public School, Ramnagar (Lar, Deoria, U.P.) — Nursery to Class 10 schooling since 2001, with a free Delhi-NCR to Ramnagar digital bridge for AI literacy, live classes and skill empowerment. An initiative of Janardan Sewa Samiti."
-  },
-  "branding": {
-    "school_name": "R.P. Memorial Public School",
-    "school_subtitle": "RAMNAGAR · EST. 2001",
-    "logo": "",
-    "footer_intro": "A school rooted in Ramnagar, helping children grow with confidence, character and access to the wider world. An initiative of Janardan Sewa Samiti."
-  },
-  "navigation": {
-    "utility": [
+  "en": {
+    "brand": {
+      "school_name": "R.P. Memorial Public School",
+      "monogram": "RP",
+      "place": "Ramnagar, Deoria",
+      "established": "Est. March 2001",
+      "society_name": "Janardan Sewa Samiti",
+      "tagline": "Rooted in Bharatiya values. Powered by future tech.",
+      "logo": "/images/logo.png",
+      "footer_about": "A Nursery to Class 10 school on Chanuki-Phulwaria Road, run by Janardan Sewa Samiti since 2001. We teach the children of Ramnagar and the villages around it, and we connect them, free of cost, to mentors and tools from far beyond Deoria."
+    },
+    "contact": {
+      "email": "rampusramnagar@gmail.com",
+      "phone": "",
+      "address": "Chanuki-Phulwaria Road, Ramnagar, Lar, Deoria, Uttar Pradesh – 274502",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=R.P.+Memorial+Public+School+Ramnagar+Lar+Deoria+274502",
+      "office_hours": "Monday – Saturday, 8:00 AM – 2:00 PM",
+      "youtube_url": "",
+      "facebook_url": "",
+      "instagram_url": ""
+    },
+    "announcement": {
+      "enabled": true,
+      "items": [
+        "Admissions open for Session 2026–27 · Nursery to Class 10",
+        "Free AI & digital classes every weekend, taught live from Delhi-NCR",
+        "Merit and need-based scholarships through Janardan Sewa Samiti"
+      ],
+      "link_label": "Apply now",
+      "link_url": "/admissions.html#inquiry"
+    },
+    "navigation": [
       {
-        "label": "Contact Us",
-        "url": "#contact"
+        "label": "Home",
+        "url": "/index.html",
+        "children": []
       },
       {
-        "label": "Student / Parent Results",
-        "url": "#results"
-      },
-      {
-        "label": "Blog & News",
-        "url": "#blog"
-      },
-      {
-        "label": "CSR / Join Us",
-        "url": "#csr"
-      }
-    ],
-    "groups": [
-      {
-        "title": "About & Legacy",
-        "items": [
+        "label": "Our Legacy",
+        "url": "/legacy.html",
+        "children": [
           {
-            "label": "Our Story Since 2001",
-            "url": "#legacy"
-          },
-          {
-            "label": "Founding Tribute",
-            "url": "#founders"
-          },
-          {
-            "label": "Leadership & Management",
-            "url": "#management"
-          },
-          {
-            "label": "Faculty",
-            "url": "#faculty"
-          },
-          {
-            "label": "Mandatory Info",
-            "url": "#mandatory-info"
-          }
-        ]
-      },
-      {
-        "title": "Academics",
-        "items": [
-          {
-            "label": "Learning Philosophy",
-            "url": "#purpose"
-          },
-          {
-            "label": "Junior Wing · Nursery–Class 2",
-            "url": "#wing-1"
-          },
-          {
-            "label": "Middle Wing · Classes 3–8",
-            "url": "#wing-2"
-          },
-          {
-            "label": "Secondary · Classes 9–10",
-            "url": "#wing-3"
-          },
-          {
-            "label": "Academic Calendar",
-            "url": "#calendar"
-          }
-        ]
-      },
-      {
-        "title": "Beyond Classroom",
-        "items": [
-          {
-            "label": "Sports",
-            "url": "#sports"
-          },
-          {
-            "label": "Cultural & Arts",
-            "url": "#arts"
-          },
-          {
-            "label": "Digital & AI Literacy",
-            "url": "#ai-lab"
-          },
-          {
-            "label": "Expeditions & Community",
-            "url": "#outreach"
-          }
-        ]
-      },
-      {
-        "title": "Frugal AI & Digital Lab",
-        "items": [
-          {
-            "label": "Delhi-NCR Virtual Mentorship",
-            "url": "#mentorship"
-          },
-          {
-            "label": "YouTube Live Classes",
-            "url": "#live-classes"
-          },
-          {
-            "label": "Free AI & Computer Courses",
-            "url": "#courses"
-          }
-        ]
-      },
-      {
-        "title": "NGO Works",
-        "items": [
-          {
-            "label": "Janardan Sewa Samiti",
-            "url": "#ngo"
-          },
-          {
-            "label": "Women’s Skill Empowerment",
-            "url": "#ngo-1"
-          },
-          {
-            "label": "Scholarships",
-            "url": "#ngo-2"
-          },
-          {
-            "label": "Govt. Schemes",
-            "url": "#ngo-3"
-          }
-        ]
-      },
-      {
-        "title": "Admissions",
-        "items": [
-          {
-            "label": "Fee Structure",
-            "url": "#fees"
-          },
-          {
-            "label": "Apply Online",
-            "url": "#apply"
-          },
-          {
-            "label": "Board & Term Results",
-            "url": "#results"
-          },
-          {
-            "label": "FAQs",
-            "url": "#faq"
-          }
-        ]
-      }
-    ],
-    "footer": [
-      {
-        "title": "About",
-        "items": [
-          {
-            "label": "Our Story",
-            "url": "#legacy"
+            "label": "Founding Story",
+            "url": "/legacy.html#story",
+            "description": "How a family promise became a school in 2001"
           },
           {
             "label": "Leadership",
-            "url": "#founders"
+            "url": "/legacy.html#leadership",
+            "description": "Founders, Secretary, Principal and trustees"
           },
           {
-            "label": "Contact Us",
-            "url": "#contact"
+            "label": "Faculty Directory",
+            "url": "/legacy.html#faculty",
+            "description": "Our 15 PGT, TGT and primary teachers"
+          },
+          {
+            "label": "Delhi-NCR Mentorship",
+            "url": "/legacy.html#mentorship",
+            "description": "The family's next generation, helping from afar"
           }
         ]
       },
       {
-        "title": "Core Beliefs",
+        "label": "Academics",
+        "url": "/academics.html",
+        "children": [
+          {
+            "label": "Programmes",
+            "url": "/academics.html#programmes",
+            "description": "Foundational, Middle and Secondary wings"
+          },
+          {
+            "label": "Fees & Scholarships",
+            "url": "/academics.html#fees",
+            "description": "Fee structure and financial support"
+          },
+          {
+            "label": "Academic Calendar",
+            "url": "/academics.html#calendar",
+            "description": "Exams, holidays and events"
+          },
+          {
+            "label": "Results & Circulars",
+            "url": "/academics.html#results",
+            "description": "Marksheets and school notices"
+          }
+        ]
+      },
+      {
+        "label": "Digital Lab",
+        "url": "/digital-lab.html",
+        "children": [
+          {
+            "label": "The Virtual Bridge",
+            "url": "/digital-lab.html#bridge",
+            "description": "How Delhi-NCR mentors teach in Ramnagar"
+          },
+          {
+            "label": "Weekend Live Schedule",
+            "url": "/digital-lab.html#schedule",
+            "description": "YouTube Live classes every weekend"
+          },
+          {
+            "label": "AI Modules",
+            "url": "/digital-lab.html#modules",
+            "description": "AI, computers, STEM and spoken English"
+          },
+          {
+            "label": "Quizzes & Certificates",
+            "url": "/digital-lab.html#quizzes",
+            "description": "Free practice quizzes"
+          }
+        ]
+      },
+      {
+        "label": "Sewa Samiti",
+        "url": "/ngo.html",
+        "children": [
+          {
+            "label": "Women's Skill Centre",
+            "url": "/ngo.html#programmes",
+            "description": "Tailoring and computer self-reliance"
+          },
+          {
+            "label": "Scholarships",
+            "url": "/ngo.html#programmes",
+            "description": "Support for deserving children"
+          },
+          {
+            "label": "CSR & Partnerships",
+            "url": "/ngo.html#csr",
+            "description": "Fund a classroom, lab or child"
+          }
+        ]
+      },
+      {
+        "label": "Admissions",
+        "url": "/admissions.html",
+        "children": [
+          {
+            "label": "How to Apply",
+            "url": "/admissions.html#steps",
+            "description": "Five steps from visit to first day"
+          },
+          {
+            "label": "Blog & Chronicles",
+            "url": "/admissions.html#blog",
+            "description": "News and stories from campus"
+          },
+          {
+            "label": "Send an Inquiry",
+            "url": "/admissions.html#inquiry",
+            "description": "Admission, partnership or volunteering"
+          }
+        ]
+      }
+    ],
+    "home": {
+      "hero": {
+        "eyebrow": "An initiative of Janardan Sewa Samiti · Ramnagar, Deoria · Since 2001",
+        "headline": "Rooted in Bharatiya values.",
+        "headline_accent": "Powered by future tech.",
+        "subheadline": "A Nursery to Class 10 school in the heart of Ramnagar, where children begin the day with prayer and a thought, learn from teachers who know their families, and on weekends join live AI and computer classes taught from Delhi-NCR, free of cost.",
+        "image": "https://images.unsplash.com/photo-1719159381916-062fa9f435a6?auto=format&fit=crop&w=2000&q=80",
+        "primary_label": "Apply for Admission 2026–27",
+        "primary_url": "/admissions.html#inquiry",
+        "secondary_label": "Watch a Digital Class",
+        "secondary_url": "/digital-lab.html#live"
+      },
+      "metrics": [
+        {
+          "icon": "landmark",
+          "value": "Est. 2001",
+          "label": "25+ years serving Ramnagar"
+        },
+        {
+          "icon": "graduation-cap",
+          "value": "Nursery – 10",
+          "label": "One campus, three wings"
+        },
+        {
+          "icon": "users",
+          "value": "15 Teachers",
+          "label": "Dedicated PGT, TGT & PRT faculty"
+        },
+        {
+          "icon": "cpu",
+          "value": "Zero-Cost",
+          "label": "Rural AI & Digital Lab"
+        }
+      ],
+      "purpose": {
+        "eyebrow": "Our Purpose",
+        "title": "How children learn here",
+        "intro": "Most of our children are the first in their family to study in English, to use a computer, or to sit a board exam. So we teach the way a good elder teaches at home: patiently, by example, and with an eye on the whole child.",
+        "cards": [
+          {
+            "icon": "sunrise",
+            "title": "Begin with sanskaar",
+            "text": "Every day starts in the assembly line: a prayer, a shloka, a news headline read aloud by a student, and a thought for the day. Small rituals, repeated, become character."
+          },
+          {
+            "icon": "hand",
+            "title": "Learn by doing",
+            "text": "Fractions with rotis, measurement in the school garden, map work starting from our own block. Children understand faster when the lesson begins in the life they already know."
+          },
+          {
+            "icon": "message-circle",
+            "title": "Speak without fear",
+            "text": "In every class, children are asked to explain, not just repeat. A child who can say 'I did not understand' in front of others has learnt something important."
+          },
+          {
+            "icon": "lightbulb",
+            "title": "Use technology wisely",
+            "text": "Phones and AI tools are here to stay. We teach children to ask good questions, check the answers and use these tools to solve problems in their own village."
+          }
+        ]
+      },
+      "spotlight": {
+        "eyebrow": "Leadership",
+        "title": "Three generations, one promise",
+        "intro": "The school was started in memory of one man, built by another, and is carried today by a family that still lives by their word."
+      },
+      "life": {
+        "eyebrow": "Life at R.P. Memorial",
+        "title": "There is more to school than the timetable",
+        "intro": "Between the first bell and the last, children play, perform, read, experiment and serve. These are the moments they talk about at home.",
+        "cards": [
+          {
+            "title": "Morning Assembly",
+            "text": "Prayer, the national anthem, a news reading and a thought for the day. Every child leads it at least once a year.",
+            "image": "https://images.unsplash.com/photo-1709290749293-c6152a187b14?auto=format&fit=crop&w=1600&q=80",
+            "link": "/admissions.html#blog"
+          },
+          {
+            "title": "Sports & Games",
+            "text": "Cricket on the ground after school, kabaddi and kho-kho on Saturdays, and a sports day the whole village turns up for.",
+            "image": "https://images.unsplash.com/photo-1685541000917-fbd006a013f8?auto=format&fit=crop&w=1600&q=80",
+            "link": ""
+          },
+          {
+            "title": "Culture & Festivals",
+            "text": "Republic Day, Independence Day, Saraswati Puja and Annual Day, with songs, dance and plays prepared by the children.",
+            "image": "https://images.unsplash.com/photo-1763733593030-c65e09a54d4e?auto=format&fit=crop&w=1600&q=80",
+            "link": ""
+          },
+          {
+            "title": "Reading Corner",
+            "text": "Every classroom keeps a shelf of storybooks in Hindi and English, and a reading period where children choose their own book.",
+            "image": "https://images.unsplash.com/photo-1680178776508-41a276595b0f?auto=format&fit=crop&w=1600&q=80",
+            "link": ""
+          },
+          {
+            "title": "Science & Discovery",
+            "text": "Simple experiments with everyday things, a school garden and practical work that turns chapters into something children can touch.",
+            "image": "https://images.unsplash.com/photo-1758685734030-a31d96462eec?auto=format&fit=crop&w=1600&q=80",
+            "link": "/academics.html#programmes"
+          },
+          {
+            "title": "Computer & AI Lab",
+            "text": "Weekly computer periods and weekend live classes from Delhi-NCR, on a phone connected to the classroom television.",
+            "image": "https://images.unsplash.com/photo-1722573783625-eceb04251036?auto=format&fit=crop&w=1600&q=80",
+            "link": "/digital-lab.html"
+          }
+        ]
+      },
+      "video": {
+        "eyebrow": "Video Showcase",
+        "title": "A taste of our weekend digital classes",
+        "text": "Our Digital Academy starts with the basics: what AI is, what it is not, and how to ask it good questions. This short lesson from Crash Course AI is one of the videos our students watch together before the live discussion.",
+        "youtube": "https://www.youtube.com/watch?v=a0_lo_GDcFw",
+        "caption": "Featured lesson: What Is Artificial Intelligence? · Crash Course AI"
+      },
+      "voices": {
+        "eyebrow": "Parent & Alumni Voices",
+        "title": "In the words of our families",
+        "intro": "The best judges of a school are the families who trust it with their children. We are collecting their words, unedited.",
+        "items": [],
+        "invite_text": "Are you a parent or a former student of R.P. Memorial? Send us a few lines about your experience on WhatsApp or through the inquiry form, and we will share it here with your permission."
+      },
+      "faq": {
+        "eyebrow": "Questions Parents Ask",
+        "title": "Frequently asked questions",
         "items": [
           {
-            "label": "Our Purpose",
-            "url": "#purpose"
+            "q": "Which classes does the school have?",
+            "a": "We teach from Nursery to Class 10, in three wings: Foundational (Nursery to Class 2), Preparatory & Middle (Classes 3 to 8) and Secondary (Classes 9 and 10)."
           },
           {
-            "label": "How Children Learn",
-            "url": "#pillars"
+            "q": "How do I apply for admission?",
+            "a": "Send an inquiry from the Admissions page or visit the school office on Chanuki-Phulwaria Road. The office will tell you about seats in your child's class, the documents to bring and the date for a short interaction with your child."
           },
           {
-            "label": "Community Voices",
-            "url": "#voices"
+            "q": "Are the AI and computer classes really free?",
+            "a": "Yes. The weekend Digital Academy is run by family members and volunteer professionals from Delhi-NCR using free tools, so there is no charge for students of the school."
+          },
+          {
+            "q": "Is financial help available?",
+            "a": "Janardan Sewa Samiti supports deserving children through merit scholarships and need-based fee help. Please speak to the school office in confidence; every request is considered."
+          },
+          {
+            "q": "Is school transport available?",
+            "a": "Please ask the school office about transport for your village. Arrangements depend on the route and the number of children from each area."
+          },
+          {
+            "q": "How will I know about results and notices?",
+            "a": "Notices and results are posted on the Academics page of this website and shared on our WhatsApp channel. Printed copies are always available at the school office."
+          }
+        ]
+      },
+      "hidden_sections": [],
+      "blocks": []
+    },
+    "leadership": {
+      "inspiration": {
+        "name": "Late Shri Ram Pratap Singh",
+        "title": "In Loving Memory",
+        "role": "Our Inspiration",
+        "qualification": "",
+        "photo": "",
+        "bio": "The school carries his initials and his values. He believed that a village child, given the same chance, would do as well as any child in a city. In March 2001 the family opened this school in his memory, so that his belief would be tested every day in a classroom, not just remembered at home."
+      },
+      "founder": {
+        "name": "Late Shri Digvijay Nath Singh",
+        "title": "Founding Chairman",
+        "role": "Visionary Founder Chairman, Janardan Sewa Samiti",
+        "qualification": "",
+        "photo": "",
+        "bio": "He took a family's grief and turned it into a school. Under his chairmanship, R.P. Memorial grew from a humble rural dream into a trusted place of learning, and Janardan Sewa Samiti began its work on scholarships and community upliftment. He measured success simply: were the children happy to come, and were their parents proud of what they learnt?"
+      },
+      "secretary": {
+        "name": "Shri [Secretary's Name]",
+        "title": "Secretary & Managing Head",
+        "role": "Janardan Sewa Samiti",
+        "qualification": "",
+        "photo": "",
+        "bio": "He is on campus most mornings before the first bell. He looks after admissions, staff, buildings and accounts, meets parents who need help with fees, and keeps the Samiti's work with women and families moving in the villages around Ramnagar."
+      },
+      "principal": {
+        "name": "Smt. [Principal's Name]",
+        "title": "Principal",
+        "role": "Academic Head",
+        "qualification": "M.A., B.Ed.",
+        "photo": "",
+        "bio": "She leads the teachers, the timetable and the examinations, and she still teaches a class herself every week. Discipline at R.P. Memorial means routine, punctuality and respect, and she holds everyone to it gently, beginning with herself.",
+        "message": "Dear parents, a school is judged by what children carry home: in their notebooks, and in their manners. Our teachers check homework every day, call families when a child is struggling, and celebrate small improvements as loudly as big results. I ask only one thing of you in return: send your child every day, on time, and talk to us often. Together we can give them a future without asking them to forget where they come from."
+      },
+      "governing_body": [
+        {
+          "name": "Shri [Trustee's Name]",
+          "title": "Trustee",
+          "role": "Janardan Sewa Samiti",
+          "qualification": "",
+          "photo": "",
+          "bio": "Supports the Secretary on finance and buildings, and represents the Samiti at village meetings and government offices."
+        },
+        {
+          "name": "Shri [Treasurer's Name]",
+          "title": "Treasurer",
+          "role": "Janardan Sewa Samiti",
+          "qualification": "",
+          "photo": "",
+          "bio": "Keeps the Samiti's accounts, scholarship records and audit papers in order, and reports to the governing body every quarter."
+        },
+        {
+          "name": "[Your Name]",
+          "title": "Trustee & Digital Academy Lead",
+          "role": "Delhi-NCR",
+          "qualification": "",
+          "photo": "",
+          "bio": "Son of the Founding Chairman. Works in Delhi-NCR and runs the weekend Digital Academy remotely: planning lessons, bringing in volunteer mentors and looking for partners who will fund classrooms and scholarships."
+        }
+      ]
+    },
+    "legacy": {
+      "eyebrow": "Our Story",
+      "title": "A school built from a promise",
+      "story": "In March 2001, our family opened a school on Chanuki-Phulwaria Road in memory of **Late Shri Ram Pratap Singh**. There were a few rooms, a handful of teachers and children who walked in from Ramnagar and the villages around it. What there was in plenty was intention.\n\nMy father, **Late Shri Digvijay Nath Singh**, became its Founding Chairman. He believed a school should be strict about the things that matter (attendance, homework, honesty) and generous about everything else. He knew most parents by name, and he never let a child leave because a fee could not be paid that month. That is how Janardan Sewa Samiti's scholarship work began: quietly, one child at a time.\n\nToday the school is led on campus by our **Secretary & Managing Head** and our **Principal**, with fifteen teachers across three wings. The buildings have grown, the classes go up to Class 10, and our children now sit board exams with the same confidence as children anywhere.\n\nSome of us in the family now live and work in Delhi-NCR. Distance could have made us visitors. Instead, we decided to bring what we have learnt in the city back home: technology, mentors and the habit of asking better questions. That is the story of our Digital Academy, and it is still being written.",
+      "quote": "Shiksha hi sabse bada sanskaar hai. Education is the greatest value a family can pass on.",
+      "quote_author": "The belief our school was founded on",
+      "timeline": [
+        {
+          "year": "2001",
+          "text": "School founded in March in memory of Late Shri Ram Pratap Singh"
+        },
+        {
+          "year": "The early years",
+          "text": "Founding Chairman Late Shri Digvijay Nath Singh builds the campus, faculty and Samiti"
+        },
+        {
+          "year": "Up to Class 10",
+          "text": "The school grows into a complete Nursery to Class 10 pathway with three wings"
+        },
+        {
+          "year": "Today",
+          "text": "The Delhi-NCR digital bridge brings free AI and computer classes to every child"
+        }
+      ],
+      "letter": {
+        "title": "A letter from Delhi-NCR",
+        "body": "When my father passed away, I worried that the school would slowly become something we visited on festivals. I live and work in Delhi-NCR, more than eight hundred kilometres from Ramnagar.\n\nThen one Saturday I tried an experiment. A teacher on campus connected her phone to the classroom television, and I taught a class from my desk: what is artificial intelligence, and can it understand Bhojpuri? Forty children laughed, argued and asked questions I still think about.\n\nThat class is now a weekly habit. Friends and colleagues have joined as mentors. We use only free tools, because the point is to show that good learning does not need expensive equipment, just people who care and a little ingenuity.\n\nThe school was my uncle's memory and my father's life's work. Keeping it alive, and keeping it modern, is ours.",
+        "signature": "[Your Name]",
+        "signature_role": "Son of Late Shri Digvijay Nath Singh · Trustee, Janardan Sewa Samiti"
+      },
+      "mentorship": {
+        "eyebrow": "Delhi-NCR Virtual Mentorship",
+        "title": "Our next generation, helping from afar",
+        "text": "Family members and volunteer professionals in Delhi-NCR plan the curriculum of our Digital Academy, teach live every weekend and stay in touch with teachers on campus through the week. Students who need extra help in mathematics, science or English get a mentor they can message.",
+        "points": [
+          "Live weekend classes on YouTube, shown on classroom TVs",
+          "Volunteer mentors from technology, engineering and teaching backgrounds",
+          "Doubt-clearing for Class 9–10 before board exams",
+          "Career talks so children know what jobs exist beyond Deoria"
+        ],
+        "image": "https://images.unsplash.com/photo-1722573783625-eceb04251036?auto=format&fit=crop&w=1600&q=80"
+      },
+      "faculty_intro": "Fifteen teachers who live in or near Ramnagar and know our children by name. Select a wing to see who teaches what.",
+      "hidden_sections": [],
+      "blocks": []
+    },
+    "faculty": [
+      {
+        "name": "",
+        "designation": "PGT",
+        "wing": "PGT Wing",
+        "subject": "Mathematics",
+        "qualification": "M.Sc. (Mathematics), B.Ed.",
+        "photo": "",
+        "bio": "Leads Class 9–10 mathematics: weekly tests, board practice papers and a Saturday doubt clinic for any child who needs the same chapter explained a second way."
+      },
+      {
+        "name": "",
+        "designation": "PGT",
+        "wing": "PGT Wing",
+        "subject": "Science — Physics",
+        "qualification": "M.Sc. (Physics), B.Ed.",
+        "photo": "",
+        "bio": "Teaches physics to the Secondary Wing with the simplest apparatus at hand: a bucket of water, a torch, a bicycle wheel. Children remember what they have seen work."
+      },
+      {
+        "name": "",
+        "designation": "PGT",
+        "wing": "PGT Wing",
+        "subject": "Science — Chemistry & Biology",
+        "qualification": "M.Sc. (Chemistry), B.Ed.",
+        "photo": "",
+        "bio": "Runs the science corner and practical work for Classes 9–10, and links lessons on soil, water and health to what children see in their own fields and homes."
+      },
+      {
+        "name": "",
+        "designation": "PGT",
+        "wing": "PGT Wing",
+        "subject": "English",
+        "qualification": "M.A. (English), B.Ed.",
+        "photo": "",
+        "bio": "Teaches Class 9–10 English and leads the spoken-English circles, where the rule is simple: try the sentence, mistakes are allowed, laughing at others is not."
+      },
+      {
+        "name": "",
+        "designation": "PGT",
+        "wing": "PGT Wing",
+        "subject": "Hindi & Sanskrit",
+        "qualification": "M.A. (Hindi), B.Ed.",
+        "photo": "",
+        "bio": "Teaches Hindi literature and Sanskrit to senior classes and prepares students for the morning assembly's shlokas, poems and thought-for-the-day."
+      },
+      {
+        "name": "",
+        "designation": "TGT",
+        "wing": "TGT Wing",
+        "subject": "Mathematics",
+        "qualification": "B.Sc., B.Ed.",
+        "photo": "",
+        "bio": "Teaches mathematics in Classes 6–8, building the habits of neat working and checking answers that board years later depend on."
+      },
+      {
+        "name": "",
+        "designation": "TGT",
+        "wing": "TGT Wing",
+        "subject": "Science",
+        "qualification": "B.Sc. (Biology), B.Ed.",
+        "photo": "",
+        "bio": "Teaches science in Classes 6–8 and keeps the school garden going, so plant and soil lessons happen outdoors as often as in the classroom."
+      },
+      {
+        "name": "",
+        "designation": "TGT",
+        "wing": "TGT Wing",
+        "subject": "Social Studies",
+        "qualification": "M.A. (History), B.Ed.",
+        "photo": "",
+        "bio": "Teaches history, geography and civics in the Middle Wing, often starting from Deoria's own map, rivers and markets before moving to the textbook."
+      },
+      {
+        "name": "",
+        "designation": "TGT",
+        "wing": "TGT Wing",
+        "subject": "English",
+        "qualification": "B.A. (English), B.Ed.",
+        "photo": "",
+        "bio": "Teaches English grammar and reading in Classes 3–8, and looks after the class libraries that every room keeps on a single shelf."
+      },
+      {
+        "name": "",
+        "designation": "TGT",
+        "wing": "TGT Wing",
+        "subject": "Hindi & Sanskrit",
+        "qualification": "M.A. (Sanskrit), B.Ed.",
+        "photo": "",
+        "bio": "Teaches Hindi and Sanskrit in the Middle Wing, with handwriting practice, dictation and recitation that parents notice at home within weeks."
+      },
+      {
+        "name": "",
+        "designation": "TGT",
+        "wing": "TGT Wing",
+        "subject": "Computer Science & AI",
+        "qualification": "MCA, B.Ed.",
+        "photo": "",
+        "bio": "Runs the computer periods and the weekend Digital Academy sessions on campus, setting up the phone-to-TV classroom and helping children practise between live classes."
+      },
+      {
+        "name": "",
+        "designation": "PRT",
+        "wing": "Primary & Skill Trainers",
+        "subject": "Primary Foundation (Classes 1–2)",
+        "qualification": "B.A., D.El.Ed.",
+        "photo": "",
+        "bio": "Teaches reading, writing and early numbers in Classes 1–2, mostly through stories, songs and small groups so that no child sits silently at the back."
+      },
+      {
+        "name": "",
+        "designation": "PRT",
+        "wing": "Primary & Skill Trainers",
+        "subject": "Pre-Primary (Nursery – UKG)",
+        "qualification": "B.A., NTT",
+        "photo": "",
+        "bio": "Welcomes our youngest children each morning and teaches through play, rhymes, colours and clay. Settling a crying child on the first day is part of the job she takes most seriously."
+      },
+      {
+        "name": "",
+        "designation": "PRT",
+        "wing": "Primary & Skill Trainers",
+        "subject": "Primary Mathematics & EVS",
+        "qualification": "B.Sc., D.El.Ed.",
+        "photo": "",
+        "bio": "Teaches mathematics and environmental studies in Classes 3–5 using pebbles, sticks, market prices and the weather outside the window."
+      },
+      {
+        "name": "",
+        "designation": "Skill Trainer",
+        "wing": "Primary & Skill Trainers",
+        "subject": "Tailoring & Digital Skills (Samiti Centre)",
+        "qualification": "Diploma in Cutting & Tailoring; Computer Certificate",
+        "photo": "",
+        "bio": "Teaches at the Janardan Sewa Samiti women's centre: measurement, cutting and stitching, and then the phone skills that help a skill turn into income."
+      }
+    ],
+    "notices": [
+      {
+        "title": "Admissions open for Session 2026–27, Nursery to Class 10",
+        "date": "2026-12-01",
+        "category": "Admissions",
+        "link": "/admissions.html#inquiry"
+      },
+      {
+        "title": "Winter uniform and revised school timings from 1 December",
+        "date": "2026-11-25",
+        "category": "Circular",
+        "link": ""
+      },
+      {
+        "title": "Weekend AI & Digital Literacy live batch: registration open for Classes 6–10",
+        "date": "2026-11-18",
+        "category": "Digital Academy",
+        "link": "/digital-lab.html#schedule"
+      },
+      {
+        "title": "Parent–teacher meeting after half-yearly examinations",
+        "date": "2026-11-10",
+        "category": "Exams",
+        "link": ""
+      }
+    ],
+    "results": [
+      {
+        "class_name": "Class 10",
+        "exam": "Half-Yearly Examination 2026–27",
+        "link": ""
+      },
+      {
+        "class_name": "Class 9",
+        "exam": "Half-Yearly Examination 2026–27",
+        "link": ""
+      },
+      {
+        "class_name": "Classes 6 – 8",
+        "exam": "Half-Yearly Examination 2026–27",
+        "link": ""
+      },
+      {
+        "class_name": "Classes 3 – 5",
+        "exam": "Half-Yearly Examination 2026–27",
+        "link": ""
+      },
+      {
+        "class_name": "Nursery – Class 2",
+        "exam": "Term-1 Progress Reports",
+        "link": ""
+      }
+    ]
+  },
+  "hi": {
+    "brand": {
+      "school_name": "आर.पी. मेमोरियल पब्लिक स्कूल",
+      "place": "रामनगर, देवरिया",
+      "established": "स्थापना: मार्च 2001",
+      "society_name": "जनार्दन सेवा समिति",
+      "tagline": "भारतीय संस्कारों में रचा-बसा, भविष्य की तकनीक से सशक्त।",
+      "footer_about": "चनुकी–फुलवरिया रोड पर नर्सरी से कक्षा 10 तक का विद्यालय, जिसे 2001 से जनार्दन सेवा समिति चला रही है। हम रामनगर और आसपास के गाँवों के बच्चों को पढ़ाते हैं, और उन्हें बिना किसी शुल्क के देवरिया से बहुत आगे के मार्गदर्शकों और साधनों से जोड़ते हैं।"
+    },
+    "contact": {
+      "address": "चनुकी–फुलवरिया रोड, रामनगर, लार, देवरिया, उत्तर प्रदेश – 274502",
+      "office_hours": "सोमवार – शनिवार, सुबह 8:00 – दोपहर 2:00"
+    },
+    "announcement": {
+      "items": [
+        "सत्र 2026–27 के लिए प्रवेश प्रारंभ · नर्सरी से कक्षा 10 तक",
+        "हर सप्ताहांत दिल्ली-एनसीआर से निःशुल्क AI और कंप्यूटर कक्षाएँ, सीधे प्रसारण में",
+        "जनार्दन सेवा समिति द्वारा मेधावी और ज़रूरतमंद बच्चों को छात्रवृत्ति"
+      ],
+      "link_label": "अभी आवेदन करें"
+    },
+    "navigation": [
+      {
+        "label": "मुखपृष्ठ"
+      },
+      {
+        "label": "हमारी विरासत",
+        "children": [
+          {
+            "label": "स्थापना की कहानी",
+            "description": "कैसे 2001 में एक पारिवारिक संकल्प विद्यालय बना"
+          },
+          {
+            "label": "नेतृत्व",
+            "description": "संस्थापक, सचिव, प्रधानाचार्या और न्यासी"
+          },
+          {
+            "label": "शिक्षक परिचय",
+            "description": "हमारे 15 पीजीटी, टीजीटी और प्राथमिक शिक्षक"
+          },
+          {
+            "label": "दिल्ली-एनसीआर मार्गदर्शन",
+            "description": "परिवार की नई पीढ़ी, दूर रहकर भी साथ"
           }
         ]
       },
       {
-        "title": "Programmes",
+        "label": "शिक्षा",
+        "children": [
+          {
+            "label": "कार्यक्रम",
+            "description": "प्रारंभिक, माध्यमिक और उच्च विभाग"
+          },
+          {
+            "label": "शुल्क और छात्रवृत्ति",
+            "description": "शुल्क संरचना और आर्थिक सहायता"
+          },
+          {
+            "label": "शैक्षणिक कैलेंडर",
+            "description": "परीक्षाएँ, अवकाश और आयोजन"
+          },
+          {
+            "label": "परिणाम और परिपत्र",
+            "description": "अंकपत्र और विद्यालय की सूचनाएँ"
+          }
+        ]
+      },
+      {
+        "label": "डिजिटल लैब",
+        "children": [
+          {
+            "label": "वर्चुअल सेतु",
+            "description": "दिल्ली-एनसीआर के मार्गदर्शक रामनगर में कैसे पढ़ाते हैं"
+          },
+          {
+            "label": "सप्ताहांत लाइव समय-सारणी",
+            "description": "हर सप्ताहांत YouTube लाइव कक्षाएँ"
+          },
+          {
+            "label": "AI मॉड्यूल",
+            "description": "AI, कंप्यूटर, विज्ञान-गणित और अंग्रेज़ी बोलचाल"
+          },
+          {
+            "label": "क्विज़ और प्रमाण-पत्र",
+            "description": "निःशुल्क अभ्यास क्विज़"
+          }
+        ]
+      },
+      {
+        "label": "सेवा समिति",
+        "children": [
+          {
+            "label": "महिला कौशल केंद्र",
+            "description": "सिलाई और कंप्यूटर से आत्मनिर्भरता"
+          },
+          {
+            "label": "छात्रवृत्ति",
+            "description": "योग्य बच्चों के लिए सहायता"
+          },
+          {
+            "label": "CSR और साझेदारी",
+            "description": "एक कक्षा, लैब या बच्चे की पढ़ाई में सहयोग"
+          }
+        ]
+      },
+      {
+        "label": "प्रवेश",
+        "children": [
+          {
+            "label": "आवेदन कैसे करें",
+            "description": "पहली मुलाक़ात से पहले दिन तक, पाँच कदम"
+          },
+          {
+            "label": "समाचार और लेख",
+            "description": "विद्यालय की ख़बरें और कहानियाँ"
+          },
+          {
+            "label": "पूछताछ भेजें",
+            "description": "प्रवेश, साझेदारी या स्वयंसेवा"
+          }
+        ]
+      }
+    ],
+    "home": {
+      "hero": {
+        "eyebrow": "जनार्दन सेवा समिति की पहल · रामनगर, देवरिया · 2001 से",
+        "headline": "भारतीय संस्कारों में रचा-बसा।",
+        "headline_accent": "भविष्य की तकनीक से सशक्त।",
+        "subheadline": "रामनगर के बीच नर्सरी से कक्षा 10 तक का विद्यालय, जहाँ दिन की शुरुआत प्रार्थना और सुविचार से होती है, शिक्षक हर परिवार को पहचानते हैं, और सप्ताहांत पर बच्चे दिल्ली-एनसीआर से सीधी, निःशुल्क AI और कंप्यूटर कक्षाओं से जुड़ते हैं।",
+        "primary_label": "प्रवेश 2026–27 के लिए आवेदन करें",
+        "secondary_label": "डिजिटल कक्षा देखें"
+      },
+      "metrics": [
+        {
+          "value": "स्थापना 2001",
+          "label": "25 से अधिक वर्षों से रामनगर की सेवा में"
+        },
+        {
+          "value": "नर्सरी – 10",
+          "label": "एक परिसर, तीन विभाग"
+        },
+        {
+          "value": "15 शिक्षक",
+          "label": "समर्पित पीजीटी, टीजीटी और पीआरटी शिक्षक"
+        },
+        {
+          "value": "निःशुल्क",
+          "label": "ग्रामीण AI और डिजिटल लैब"
+        }
+      ],
+      "purpose": {
+        "eyebrow": "हमारा उद्देश्य",
+        "title": "यहाँ बच्चे कैसे सीखते हैं",
+        "intro": "हमारे ज़्यादातर बच्चे अपने परिवार में पहली बार अंग्रेज़ी में पढ़ रहे हैं, पहली बार कंप्यूटर चला रहे हैं, या पहली बार बोर्ड परीक्षा देंगे। इसलिए हम वैसे पढ़ाते हैं जैसे घर का कोई समझदार बड़ा सिखाता है: धैर्य से, उदाहरण से, और पूरे बच्चे पर ध्यान रखकर।",
+        "cards": [
+          {
+            "title": "संस्कार से शुरुआत",
+            "text": "हर दिन प्रार्थना सभा से शुरू होता है: प्रार्थना, एक श्लोक, किसी छात्र द्वारा पढ़ी गई आज की ख़बर और दिन का सुविचार। रोज़ दोहराई गई छोटी बातें ही चरित्र बनाती हैं।"
+          },
+          {
+            "title": "करके सीखना",
+            "text": "रोटी से भिन्न, स्कूल की बगिया में नाप-जोख, अपने ब्लॉक के नक्शे से भूगोल। जब पाठ बच्चे की अपनी ज़िंदगी से शुरू होता है, तो बात जल्दी समझ में आती है।"
+          },
+          {
+            "title": "बिना डर के बोलना",
+            "text": "हर कक्षा में बच्चों से समझाने को कहा जाता है, सिर्फ़ रटने को नहीं। जो बच्चा सबके सामने कह सके कि 'मुझे समझ नहीं आया', उसने बहुत बड़ी बात सीख ली है।"
+          },
+          {
+            "title": "तकनीक का समझदारी से उपयोग",
+            "text": "मोबाइल और AI अब हमारे जीवन का हिस्सा हैं। हम बच्चों को अच्छे सवाल पूछना, उत्तर जाँचना और इन साधनों से अपने गाँव की समस्याएँ हल करना सिखाते हैं।"
+          }
+        ]
+      },
+      "spotlight": {
+        "eyebrow": "नेतृत्व",
+        "title": "तीन पीढ़ियाँ, एक संकल्प",
+        "intro": "यह विद्यालय एक व्यक्ति की स्मृति में शुरू हुआ, दूसरे ने इसे खड़ा किया, और आज वह परिवार इसे आगे बढ़ा रहा है जो अब भी उनकी बात पर चलता है।"
+      },
+      "life": {
+        "eyebrow": "आर.पी. मेमोरियल का जीवन",
+        "title": "विद्यालय सिर्फ़ समय-सारणी नहीं है",
+        "intro": "पहली घंटी से आख़िरी घंटी तक बच्चे खेलते हैं, मंच पर आते हैं, पढ़ते हैं, प्रयोग करते हैं और सेवा करते हैं। यही पल वे घर जाकर सुनाते हैं।",
+        "cards": [
+          {
+            "title": "प्रार्थना सभा",
+            "text": "प्रार्थना, राष्ट्रगान, समाचार वाचन और दिन का सुविचार। हर बच्चा साल में कम से कम एक बार सभा का संचालन करता है।"
+          },
+          {
+            "title": "खेल-कूद",
+            "text": "छुट्टी के बाद मैदान में क्रिकेट, शनिवार को कबड्डी और खो-खो, और एक खेल दिवस जिसमें पूरा गाँव देखने आता है।"
+          },
+          {
+            "title": "संस्कृति और त्योहार",
+            "text": "गणतंत्र दिवस, स्वतंत्रता दिवस, सरस्वती पूजा और वार्षिकोत्सव, जिनके गीत, नृत्य और नाटक बच्चे स्वयं तैयार करते हैं।"
+          },
+          {
+            "title": "पठन कोना",
+            "text": "हर कक्षा में हिंदी और अंग्रेज़ी की कहानियों की किताबों की एक अलमारी है, और एक पठन घंटा जिसमें बच्चे अपनी पसंद की किताब चुनते हैं।"
+          },
+          {
+            "title": "विज्ञान और खोज",
+            "text": "रोज़मर्रा की चीज़ों से सरल प्रयोग, स्कूल की बगिया और प्रायोगिक कार्य, जिससे पाठ ऐसी चीज़ बन जाता है जिसे बच्चे छूकर समझ सकें।"
+          },
+          {
+            "title": "कंप्यूटर और AI लैब",
+            "text": "हर सप्ताह कंप्यूटर की कक्षा, और सप्ताहांत पर दिल्ली-एनसीआर से सीधी कक्षाएँ, कक्षा के टीवी से जुड़े एक मोबाइल पर।"
+          }
+        ]
+      },
+      "video": {
+        "eyebrow": "वीडियो झलक",
+        "title": "हमारी सप्ताहांत डिजिटल कक्षाओं की एक झलक",
+        "text": "हमारी डिजिटल अकादमी बुनियादी बातों से शुरू होती है: AI क्या है, क्या नहीं है, और उससे अच्छे सवाल कैसे पूछें। Crash Course AI का यह छोटा पाठ उन वीडियो में से एक है जिसे बच्चे लाइव चर्चा से पहले साथ बैठकर देखते हैं।",
+        "caption": "विशेष पाठ: What Is Artificial Intelligence? · Crash Course AI (अंग्रेज़ी में)"
+      },
+      "voices": {
+        "eyebrow": "अभिभावकों और पूर्व छात्रों की बात",
+        "title": "हमारे परिवारों के शब्दों में",
+        "intro": "किसी विद्यालय को सबसे अच्छी तरह वही परिवार परखते हैं जो उस पर अपने बच्चे का भरोसा करते हैं। हम उनकी बातें बिना बदले इकट्ठा कर रहे हैं।",
+        "invite_text": "क्या आप आर.पी. मेमोरियल के अभिभावक या पूर्व छात्र हैं? अपने अनुभव की कुछ पंक्तियाँ व्हाट्सऐप या पूछताछ फ़ॉर्म से भेजिए। आपकी अनुमति से हम उन्हें यहाँ साझा करेंगे।"
+      },
+      "faq": {
+        "eyebrow": "अभिभावकों के प्रश्न",
+        "title": "अक्सर पूछे जाने वाले प्रश्न",
         "items": [
           {
-            "label": "Academics",
-            "url": "#academics"
+            "q": "विद्यालय में कौन-कौन सी कक्षाएँ हैं?",
+            "a": "हम नर्सरी से कक्षा 10 तक पढ़ाते हैं, तीन विभागों में: प्रारंभिक विभाग (नर्सरी से कक्षा 2), प्राथमिक एवं माध्यमिक विभाग (कक्षा 3 से 8) और उच्च विभाग (कक्षा 9 और 10)।"
           },
           {
-            "label": "Frugal AI & Digital Lab",
-            "url": "#ai-lab"
+            "q": "प्रवेश के लिए आवेदन कैसे करें?",
+            "a": "प्रवेश पेज से पूछताछ भेजें या चनुकी–फुलवरिया रोड स्थित विद्यालय कार्यालय में आएँ। कार्यालय आपको बताएगा कि आपके बच्चे की कक्षा में सीट है या नहीं, कौन-से दस्तावेज़ लाने हैं, और बच्चे से छोटी-सी बातचीत की तारीख़ क्या होगी।"
           },
           {
-            "label": "Janardan Sewa Samiti",
-            "url": "#ngo"
-          }
-        ]
-      },
-      {
-        "title": "Admissions & Fee Structure",
-        "items": [
-          {
-            "label": "Apply Online",
-            "url": "#apply"
+            "q": "क्या AI और कंप्यूटर कक्षाएँ सचमुच निःशुल्क हैं?",
+            "a": "हाँ। सप्ताहांत की डिजिटल अकादमी परिवार के सदस्य और दिल्ली-एनसीआर के स्वयंसेवी पेशेवर मुफ़्त साधनों से चलाते हैं, इसलिए विद्यालय के छात्रों से कोई शुल्क नहीं लिया जाता।"
           },
           {
-            "label": "Fee Structure",
-            "url": "#fees"
+            "q": "क्या आर्थिक सहायता मिल सकती है?",
+            "a": "जनार्दन सेवा समिति योग्य बच्चों को मेधा छात्रवृत्ति और ज़रूरत के आधार पर शुल्क में सहायता देती है। कृपया विद्यालय कार्यालय से निःसंकोच बात करें; हर अनुरोध पर विचार किया जाता है और बात गोपनीय रखी जाती है।"
           },
           {
-            "label": "Results & Notices",
-            "url": "#results"
+            "q": "क्या विद्यालय की वाहन सुविधा है?",
+            "a": "अपने गाँव के लिए वाहन सुविधा के बारे में कृपया विद्यालय कार्यालय से पूछें। व्यवस्था रास्ते और उस क्षेत्र से आने वाले बच्चों की संख्या पर निर्भर करती है।"
           },
           {
-            "label": "FAQs",
-            "url": "#faq"
+            "q": "परिणाम और सूचनाएँ कैसे पता चलेंगी?",
+            "a": "सूचनाएँ और परिणाम इस वेबसाइट के शिक्षा पेज पर लगाए जाते हैं और हमारे व्हाट्सऐप चैनल पर भेजे जाते हैं। छपी हुई प्रतियाँ हमेशा विद्यालय कार्यालय में उपलब्ध रहती हैं।"
           }
         ]
       }
-    ],
-    "inquire_label": "Inquire",
-    "announcement_label": "School Update",
-    "announcement_cta": "Admission inquiry"
-  },
-  "purpose": {
-    "eyebrow": "Our Purpose",
-    "title": "How children learn",
-    "intro": "We believe children learn best when they can try things for themselves, talk through their ideas and connect what they learn to life in Ramnagar.",
-    "pillars": [
-      {
-        "title": "Experience",
-        "icon": "compass",
-        "description": "Learn by doing: explore, make things and bring classroom ideas to life."
+    },
+    "leadership": {
+      "inspiration": {
+        "name": "स्व. श्री राम प्रताप सिंह",
+        "title": "स्नेहिल स्मृति में",
+        "role": "हमारी प्रेरणा",
+        "bio": "विद्यालय उनके नाम के अक्षर और उनके संस्कार लेकर चलता है। उनका विश्वास था कि गाँव के बच्चे को अगर वही अवसर मिले, तो वह शहर के किसी भी बच्चे जितना आगे जा सकता है। मार्च 2001 में परिवार ने उनकी स्मृति में यह विद्यालय खोला, ताकि उनका यह विश्वास घर की यादों में नहीं, हर दिन कक्षा में परखा जाए।"
       },
-      {
-        "title": "Reflect",
-        "icon": "book-open",
-        "description": "Pause to consider what worked, what didn’t and what to try next."
+      "founder": {
+        "name": "स्व. श्री दिग्विजय नाथ सिंह",
+        "title": "संस्थापक अध्यक्ष",
+        "role": "दूरदर्शी संस्थापक अध्यक्ष, जनार्दन सेवा समिति",
+        "bio": "उन्होंने परिवार के दुःख को एक विद्यालय में बदल दिया। उनकी अध्यक्षता में आर.पी. मेमोरियल एक साधारण ग्रामीण सपने से शिक्षा का भरोसेमंद केंद्र बना, और जनार्दन सेवा समिति ने छात्रवृत्ति और समाज-सेवा का काम शुरू किया। वे सफलता को सीधे ढंग से मापते थे: क्या बच्चे ख़ुशी से स्कूल आते हैं, और क्या उनके माता-पिता को उनकी सीख पर गर्व है?"
       },
-      {
-        "title": "Values & Dialogue",
-        "icon": "messages",
-        "description": "Practise listening, speaking with care and making decisions together."
+      "secretary": {
+        "title": "सचिव एवं प्रबंध प्रमुख",
+        "role": "जनार्दन सेवा समिति",
+        "bio": "वे ज़्यादातर सुबह पहली घंटी से पहले परिसर में होते हैं। प्रवेश, शिक्षक, भवन और हिसाब-किताब उनकी ज़िम्मेदारी है। शुल्क में मदद चाहने वाले अभिभावकों से वे स्वयं मिलते हैं, और रामनगर के आसपास के गाँवों में महिलाओं और परिवारों के साथ समिति का काम आगे बढ़ाते हैं।"
       },
-      {
-        "title": "Future-Ready Skills",
-        "icon": "cpu",
-        "description": "Build the confidence to use technology thoughtfully and solve unfamiliar problems."
-      }
-    ]
-  },
-  "headings": {
-    "founders": "Leadership & founding tribute",
-    "management": "Management",
-    "faculty": "Faculty & digital educators",
-    "mandatory": "Mandatory information",
-    "mandatory_pending": "Contact the school office for official documents and disclosures.",
-    "calendar": "Academic calendar",
-    "results": "Academic results",
-    "results_intro": "Find published board and term results by class.",
-    "results_pending": "PDF pending",
-    "notices": "School notice board",
-    "latest": "Latest notices",
-    "fees": "Fees & scholarships",
-    "circulars": "Holiday & exam circulars",
-    "notices_empty": "No notices have been posted here yet.",
-    "video": "Watch a digital class",
-    "mentorship": "From Delhi-NCR to Ramnagar",
-    "courses": "Free AI & computer courses",
-    "blog": "Latest from Ramnagar",
-    "faq": "Frequently asked questions"
-  },
-  "mandatory_documents": [],
-  "result_metrics": [
-    {
-      "label": "Pass Rate",
-      "value": "—"
-    },
-    {
-      "label": "Top Scorers",
-      "value": "—"
-    },
-    {
-      "label": "Scholarships Awarded",
-      "value": "—"
-    }
-  ],
-  "fees": {
-    "note": "Contact the school office for the current session’s fees and scholarship eligibility.",
-    "rows": [
-      {
-        "item": "Nursery – Class 2",
-        "amount": "Ask the school office"
+      "principal": {
+        "title": "प्रधानाचार्या",
+        "role": "शैक्षणिक प्रमुख",
+        "bio": "वे शिक्षकों, समय-सारणी और परीक्षाओं का नेतृत्व करती हैं, और आज भी हर सप्ताह स्वयं एक कक्षा पढ़ाती हैं। आर.पी. मेमोरियल में अनुशासन का अर्थ है नियमितता, समय की पाबंदी और सम्मान, और वे इसे स्नेह से निभवाती हैं, शुरुआत स्वयं से करते हुए।",
+        "message": "प्रिय अभिभावकगण, किसी विद्यालय की पहचान इससे होती है कि बच्चे घर क्या लेकर जाते हैं: अपनी कॉपियों में भी और अपने व्यवहार में भी। हमारे शिक्षक रोज़ गृहकार्य जाँचते हैं, बच्चे को कठिनाई होने पर परिवार को फ़ोन करते हैं, और छोटे-छोटे सुधार को भी उतनी ही ख़ुशी से मनाते हैं जितना बड़े परिणाम को। बदले में आपसे बस इतना निवेदन है: बच्चे को रोज़ और समय पर भेजिए, और हमसे बात करते रहिए। मिलकर हम उन्हें ऐसा भविष्य दे सकते हैं जिसमें उन्हें अपनी जड़ें भूलनी न पड़ें।"
       },
-      {
-        "item": "Classes 3–8",
-        "amount": "Ask the school office"
+      "governing_body": [
+        {
+          "title": "न्यासी",
+          "role": "जनार्दन सेवा समिति",
+          "bio": "वित्त और भवन संबंधी कार्यों में सचिव का सहयोग करते हैं, और गाँव की बैठकों व सरकारी कार्यालयों में समिति का प्रतिनिधित्व करते हैं।"
+        },
+        {
+          "title": "कोषाध्यक्ष",
+          "role": "जनार्दन सेवा समिति",
+          "bio": "समिति के खाते, छात्रवृत्ति के रिकॉर्ड और ऑडिट के कागज़ व्यवस्थित रखते हैं, और हर तिमाही प्रबंध समिति को रिपोर्ट देते हैं।"
+        },
+        {
+          "title": "न्यासी एवं डिजिटल अकादमी प्रमुख",
+          "role": "दिल्ली-एनसीआर",
+          "bio": "संस्थापक अध्यक्ष के पुत्र। दिल्ली-एनसीआर में कार्यरत हैं और सप्ताहांत की डिजिटल अकादमी दूर से चलाते हैं: पाठ योजना बनाना, स्वयंसेवी मार्गदर्शकों को जोड़ना, और कक्षाओं व छात्रवृत्तियों के लिए सहयोगी खोजना।"
+        }
+      ]
+    },
+    "legacy": {
+      "eyebrow": "हमारी कहानी",
+      "title": "एक संकल्प से बना विद्यालय",
+      "story": "मार्च 2001 में हमारे परिवार ने **स्व. श्री राम प्रताप सिंह** की स्मृति में चनुकी–फुलवरिया रोड पर एक विद्यालय खोला। कुछ कमरे थे, गिने-चुने शिक्षक थे, और रामनगर व आसपास के गाँवों से पैदल आने वाले बच्चे। जो भरपूर था, वह था इरादा।\n\nमेरे पिताजी, **स्व. श्री दिग्विजय नाथ सिंह**, इसके संस्थापक अध्यक्ष बने। उनका मानना था कि विद्यालय को ज़रूरी बातों (उपस्थिति, गृहकार्य, ईमानदारी) में सख़्त और बाक़ी सब में उदार होना चाहिए। वे ज़्यादातर अभिभावकों को नाम से जानते थे, और किसी बच्चे को इसलिए स्कूल नहीं छोड़ने देते थे कि उस महीने फ़ीस नहीं भरी जा सकी। जनार्दन सेवा समिति का छात्रवृत्ति कार्य ऐसे ही शुरू हुआ: चुपचाप, एक-एक बच्चे के साथ।\n\nआज परिसर का नेतृत्व हमारे **सचिव एवं प्रबंध प्रमुख** और **प्रधानाचार्या** करते हैं, तीन विभागों में पंद्रह शिक्षकों के साथ। भवन बढ़ गए हैं, कक्षाएँ दसवीं तक पहुँच गई हैं, और हमारे बच्चे अब किसी भी जगह के बच्चों जैसे आत्मविश्वास से बोर्ड परीक्षा देते हैं।\n\nपरिवार के हम में से कुछ लोग अब दिल्ली-एनसीआर में रहते और काम करते हैं। दूरी हमें मेहमान बना सकती थी। इसके बजाय हमने तय किया कि शहर में जो सीखा है, उसे घर लौटाएँगे: तकनीक, मार्गदर्शक और बेहतर सवाल पूछने की आदत। यही हमारी डिजिटल अकादमी की कहानी है, जो अभी लिखी जा रही है।",
+      "quote": "शिक्षा ही सबसे बड़ा संस्कार है, जो एक परिवार अगली पीढ़ी को दे सकता है।",
+      "quote_author": "वह विश्वास, जिस पर हमारा विद्यालय स्थापित हुआ",
+      "timeline": [
+        {
+          "year": "2001",
+          "text": "मार्च में स्व. श्री राम प्रताप सिंह की स्मृति में विद्यालय की स्थापना"
+        },
+        {
+          "year": "शुरुआती वर्ष",
+          "text": "संस्थापक अध्यक्ष स्व. श्री दिग्विजय नाथ सिंह ने परिसर, शिक्षक-दल और समिति खड़ी की"
+        },
+        {
+          "year": "कक्षा 10 तक",
+          "text": "विद्यालय तीन विभागों के साथ नर्सरी से कक्षा 10 तक पूरा हुआ"
+        },
+        {
+          "year": "आज",
+          "text": "दिल्ली-एनसीआर का डिजिटल सेतु हर बच्चे तक निःशुल्क AI और कंप्यूटर कक्षाएँ पहुँचा रहा है"
+        }
+      ],
+      "letter": {
+        "title": "दिल्ली-एनसीआर से एक पत्र",
+        "body": "जब पिताजी नहीं रहे, तो मुझे डर था कि विद्यालय धीरे-धीरे ऐसी जगह बन जाएगा जहाँ हम बस त्योहारों पर जाया करेंगे। मैं दिल्ली-एनसीआर में रहता और काम करता हूँ, रामनगर से आठ सौ किलोमीटर से भी ज़्यादा दूर।\n\nफिर एक शनिवार मैंने एक प्रयोग किया। परिसर में एक शिक्षिका ने अपना फ़ोन कक्षा के टीवी से जोड़ा, और मैंने अपनी मेज़ से कक्षा ली: आर्टिफ़िशियल इंटेलिजेंस क्या है, और क्या वह भोजपुरी समझ सकता है? चालीस बच्चे हँसे, बहस की, और ऐसे सवाल पूछे जिनके बारे में मैं आज भी सोचता हूँ।\n\nवह कक्षा अब हर हफ़्ते की आदत बन गई है। दोस्त और सहकर्मी मार्गदर्शक बनकर जुड़ गए हैं। हम सिर्फ़ मुफ़्त साधनों का उपयोग करते हैं, क्योंकि हमें यही दिखाना है कि अच्छी पढ़ाई के लिए महँगे उपकरण नहीं, परवाह करने वाले लोग और थोड़ी सूझ-बूझ चाहिए।\n\nयह विद्यालय चाचाजी की स्मृति था और पिताजी के जीवन का कार्य। इसे जीवित रखना, और समय के साथ आधुनिक बनाए रखना, अब हमारा दायित्व है।",
+        "signature_role": "स्व. श्री दिग्विजय नाथ सिंह के पुत्र · न्यासी, जनार्दन सेवा समिति"
       },
-      {
-        "item": "Classes 9–10",
-        "amount": "Ask the school office"
-      }
-    ]
-  },
-  "voices": {
-    "eyebrow": "Parent & Community Voices",
-    "title": "From our school community",
-    "intro": "A space for families and alumni to share their experiences of school life in Ramnagar.",
-    "cards": [
-      {
-        "name": "Village parent",
-        "role": "Parent voice",
-        "quote": "",
-        "photo": ""
-      },
-      {
-        "name": "Former student",
-        "role": "Alumni voice",
-        "quote": "",
-        "photo": ""
-      }
-    ]
-  },
-  "faqs": [
-    {
-      "question": "How do I apply for admission?",
-      "answer": "Send an admission inquiry here or visit the office on Chanuki-Phulwaria Road. The office can confirm seat availability, the documents you’ll need and the next steps for your child’s class."
-    },
-    {
-      "question": "Where can I find the current fee structure?",
-      "answer": "Check the Fees & scholarships tab on the school notice board. The school office can confirm current amounts and any payment deadlines."
-    },
-    {
-      "question": "How do I ask about financial support or scholarships?",
-      "answer": "Ask the school office about merit and need-based support through Janardan Sewa Samiti. The office can explain eligibility and how to apply."
-    },
-    {
-      "question": "Is school transport available?",
-      "answer": "Contact the school office with your village and nearest landmark to confirm whether a route is available and ask about timings and charges."
-    },
-    {
-      "question": "Are digital and AI classes free?",
-      "answer": "Yes. The R.P. Memorial Digital Academy offers free digital literacy and AI learning. Visit the Digital Lab section for class information and videos."
-    }
-  ],
-  "inquiry": {
-    "eyebrow": "Admissions & Partnerships",
-    "title": "Start a conversation with our school",
-    "intro": "Ask about a place for your child, or partner with Janardan Sewa Samiti to support learning in Ramnagar.",
-    "admission_label": "Admission inquiry",
-    "csr_label": "CSR / Partnership inquiry",
-    "form_title": "Send an inquiry",
-    "form_intro": "Tell the school office how we can help.",
-    "submit_label": "Send inquiry",
-    "success": "Thank you. Your inquiry has been sent to the school office."
-  },
-  "announcement": {
-    "enabled": true,
-    "items": [
-      "Admissions Open 2026–27 (Nursery – Class 10)",
-      "Free Rural AI & Digital Mentorship from Delhi-NCR",
-      "Merit & Need-Based Scholarships — enquire at the school office"
-    ]
-  },
-  "contact": {
-    "email": "rampusramnagar@gmail.com",
-    "phone": "",
-    "whatsapp_number": "",
-    "whatsapp_channel_url": "",
-    "address": "Chanuki-Phulwaria Road, Ramnagar, Lar, Deoria, Uttar Pradesh – 274502",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=R.P.+Memorial+Public+School+Ramnagar+Lar+Deoria+274502",
-    "office_hours": "Mon – Sat · 8:00 AM – 2:00 PM",
-    "youtube_url": "",
-    "facebook_url": "",
-    "instagram_url": "",
-    "results_drive_url": ""
-  },
-  "hero": {
-    "eyebrow": "RAMNAGAR, DEORIA · EST. 2001",
-    "headline": "Learning Beyond Textbooks —",
-    "headline_accent": "Rooted in Values, Powered by Future Tech",
-    "subheadline": "A Nursery–Class 10 school grounded in our village, with free digital learning and live mentorship connecting Ramnagar to a larger world.",
-    "image": "",
-    "image_caption": "R.P. Memorial Public School · Ramnagar Campus",
-    "cta_admission_label": "Apply for Admission",
-    "cta_live_label": "Watch Live Digital Classes"
-  },
-  "trust_strip": [
-    {
-      "icon": "users",
-      "value": "1:15",
-      "label": "Faculty–Student Attention"
-    },
-    {
-      "icon": "graduation-cap",
-      "value": "Nursery – Class 10",
-      "label": "Complete Curriculum"
-    },
-    {
-      "icon": "landmark",
-      "value": "25+ Years",
-      "label": "Legacy · Est. 2001"
-    },
-    {
-      "icon": "cpu",
-      "value": "100% Free",
-      "label": "Digital & AI Classes"
-    }
-  ],
-  "legacy": {
-    "eyebrow": "Our Family Legacy",
-    "title": "A promise made in March 2001, kept every school day since.",
-    "story": "R.P. Memorial Public School was founded in **March 2001** in loving memory of **Late Shri Ram Pratap Singh**, whose conviction was simple: a child in Ramnagar deserves the same quality of education, discipline and opportunity as any child in a city.\n\nThat conviction was given shape by our **Founding Chairman, Late Shri [Father's Full Name]**, who built the school's foundations — its classrooms, its first teachers and the values it still lives by. Today the campus is led by **Shri [Secretary Uncle's Full Name]**, Secretary & Managing Head, who oversees every day of school life in Ramnagar.\n\nA new generation of the family now supports the school virtually from **Delhi-NCR**, connecting our students with technology mentors, free global learning tools and live weekend classes — so that our roots stay in Ramnagar while our reach goes far beyond it.",
-    "quote": "Shiksha hi sabse bada sanskaar hai — education is the greatest value we can pass on.",
-    "quote_author": "The guiding belief of our founders",
-    "milestones": [
-      {
-        "year": "2001",
-        "text": "School founded in March in memory of Late Shri Ram Pratap Singh"
-      },
-      {
-        "year": "Growth",
-        "text": "Founding Chairman builds the campus, faculty and Nursery–Class 10 pathway"
-      },
-      {
-        "year": "Today",
-        "text": "Secretary & Managing Head leads the campus and Janardan Sewa Samiti's work"
-      },
-      {
-        "year": "Next",
-        "text": "Delhi-NCR digital bridge brings AI and live mentorship to every child"
-      }
-    ],
-    "next_gen_title": "Next-Generation Tech Leadership · Delhi-NCR",
-    "next_gen_text": "Family members and volunteer professionals in Delhi-NCR run the R.P. Memorial Digital Academy remotely — planning the curriculum, teaching live on weekends and bringing in mentors and partners."
-  },
-  "leaders": [
-    {
-      "name": "Late Shri Ram Pratap Singh",
-      "role": "In Loving Memory",
-      "tag": "Our Inspiration",
-      "photo": "",
-      "bio": "The school carries his name and his belief that every village child deserves a school they can be proud of. R.P. Memorial Public School was founded in March 2001 in his memory."
-    },
-    {
-      "name": "Late Shri [Father's Full Name]",
-      "role": "Founding Chairman",
-      "tag": "Founder & Builder",
-      "photo": "",
-      "bio": "He turned a family promise into a living institution, laying the foundations of the campus, the faculty and the values of discipline, service and sanskaar that guide the school today."
-    },
-    {
-      "name": "Shri [Secretary Uncle's Full Name]",
-      "role": "Secretary & Managing Head",
-      "tag": "On-Campus Leadership",
-      "photo": "",
-      "bio": "He leads day-to-day administration, academics and community relations in Ramnagar, and guides the grassroots work of Janardan Sewa Samiti across nearby villages."
-    }
-  ],
-  "team": [
-    {
-      "name": "[Principal's Name]",
-      "role": "Principal",
-      "badge": "Management",
-      "photo": ""
-    },
-    {
-      "name": "[Name]",
-      "role": "Academic Coordinator",
-      "badge": "Management",
-      "photo": ""
-    },
-    {
-      "name": "[Name]",
-      "role": "Treasurer, Janardan Sewa Samiti",
-      "badge": "Governing Committee",
-      "photo": ""
-    },
-    {
-      "name": "[Name]",
-      "role": "Member, Governing Committee",
-      "badge": "Governing Committee",
-      "photo": ""
-    },
-    {
-      "name": "[Name]",
-      "role": "Senior Teacher – Science & Mathematics",
-      "badge": "Faculty",
-      "photo": ""
-    },
-    {
-      "name": "[Name]",
-      "role": "Senior Teacher – English & Social Science",
-      "badge": "Faculty",
-      "photo": ""
-    },
-    {
-      "name": "[Name]",
-      "role": "Head Teacher – Pre-Primary Wing",
-      "badge": "Faculty",
-      "photo": ""
-    },
-    {
-      "name": "[Name]",
-      "role": "Computer & Digital Lab Instructor",
-      "badge": "Digital Academy",
-      "photo": ""
-    }
-  ],
-  "academics": {
-    "eyebrow": "Academics",
-    "title": "One campus, three wings, a complete journey from Nursery to Class 10.",
-    "intro": "Each wing is designed around what children need at that age: joyful foundations, strong concepts and confident board-year preparation, all rooted in Bharatiya values and everyday discipline.",
-    "wings": [
-      {
-        "title": "Junior Wing",
-        "classes": "Nursery – Class 2",
-        "icon": "blocks",
-        "description": "Play-based, activity-led learning that builds early literacy in Hindi and English, number sense and good habits.",
-        "highlights": [
-          "Phonics & storytelling",
-          "Activity-based numeracy",
-          "Art, rhymes & prayer assembly",
-          "Caring, small-group attention"
-        ]
-      },
-      {
-        "title": "Middle Wing",
-        "classes": "Class 3 – Class 8",
-        "icon": "book-open",
-        "description": "Concept-first teaching in languages, mathematics, science and social studies, with weekly computer and digital literacy periods.",
-        "highlights": [
-          "Concept clarity & regular tests",
-          "Computer & digital literacy",
-          "Spoken English practice",
-          "Sports, culture & values education"
-        ]
-      },
-      {
-        "title": "Secondary Wing",
-        "classes": "Class 9 – Class 10",
-        "icon": "graduation-cap",
-        "description": "Focused board-exam preparation with structured revision, practice papers and live STEM support from Delhi-NCR mentors.",
-        "highlights": [
-          "Board exam practice papers",
-          "Extra STEM doubt-clearing",
-          "Career & stream guidance",
-          "Merit scholarships for toppers"
-        ]
-      }
-    ]
-  },
-  "notices": [
-    {
-      "title": "Admissions open for Session 2026–27 (Nursery – Class 10)",
-      "date": "2026-12-01",
-      "category": "Admissions",
-      "link": "#csr",
-      "pdf": ""
-    },
-    {
-      "title": "Winter uniform and revised school timings from 1 December",
-      "date": "2026-11-25",
-      "category": "Circular",
-      "link": "",
-      "pdf": ""
-    },
-    {
-      "title": "Registration open: Weekend AI & Digital Literacy live batch",
-      "date": "2026-11-18",
-      "category": "Digital Academy",
-      "link": "#ai-lab",
-      "pdf": ""
-    }
-  ],
-  "results": [
-    {
-      "class_name": "Class 10",
-      "exam": "Half-Yearly Examination 2026–27",
-      "pdf": "",
-      "link": ""
-    },
-    {
-      "class_name": "Class 9",
-      "exam": "Half-Yearly Examination 2026–27",
-      "pdf": "",
-      "link": ""
-    },
-    {
-      "class_name": "Classes 6 – 8",
-      "exam": "Half-Yearly Examination 2026–27",
-      "pdf": "",
-      "link": ""
-    },
-    {
-      "class_name": "Classes 3 – 5",
-      "exam": "Half-Yearly Examination 2026–27",
-      "pdf": "",
-      "link": ""
-    },
-    {
-      "class_name": "Nursery – Class 2",
-      "exam": "Term-1 Progress Reports",
-      "pdf": "",
-      "link": ""
-    }
-  ],
-  "calendar": [
-    {
-      "date": "December 2026",
-      "event": "Parent–Teacher Meeting after Half-Yearly results"
-    },
-    {
-      "date": "26 January 2027",
-      "event": "Republic Day celebrations & cultural programme"
-    },
-    {
-      "date": "February 2027",
-      "event": "Pre-board practice examinations for Class 10"
-    },
-    {
-      "date": "March 2027",
-      "event": "Annual examinations (Nursery – Class 9)"
-    },
-    {
-      "date": "April 2027",
-      "event": "New academic session 2027–28 begins"
-    }
-  ],
-  "calendar_note": "Dates are indicative. Please confirm with the school office.",
-  "scholarships": [
-    {
-      "title": "Merit Scholarship",
-      "description": "Fee support for class toppers and students with outstanding results in board and annual examinations."
-    },
-    {
-      "title": "Need-Based Fee Support",
-      "description": "Supported by Janardan Sewa Samiti for families facing financial hardship, so no deserving child has to leave school."
-    },
-    {
-      "title": "Digital Champion Award",
-      "description": "Recognition for students who complete Digital Academy tracks and apply what they learn to real village problems."
-    }
-  ],
-  "academy": {
-    "eyebrow": "R.P. Memorial Digital Academy",
-    "title": "Frugal Future-Tech & Native Intelligence",
-    "intro": "A zero-cost virtual bridge from Delhi-NCR to Ramnagar. Volunteer mentors teach live every weekend, free global tools do the heavy lifting, and a smartphone cast to a classroom TV turns any room into a smart classroom.",
-    "bridge_steps": [
-      {
-        "icon": "radio-tower",
-        "title": "Delhi-NCR Mentors",
-        "text": "Tech professionals teach live on weekends through YouTube Live and video calls."
-      },
-      {
-        "icon": "globe",
-        "title": "Free Global Tools",
-        "text": "YouTube, free AI assistants, Google Classroom and open courseware cost the school nothing."
-      },
-      {
-        "icon": "tv",
-        "title": "Smartphone → TV Classroom",
-        "text": "One phone cast to a classroom TV turns an ordinary room into a smart classroom."
-      },
-      {
-        "icon": "sprout",
-        "title": "Ramnagar Students",
-        "text": "Children learn, practise and use technology to solve real problems in their own villages."
-      }
-    ],
-    "youtube_video_id": "https://www.youtube.com/watch?v=a0_lo_GDcFw",
-    "player_caption": "Educational sample: What Is Artificial Intelligence? (Crash Course AI). Replace this with a school lesson or live stream in /admin.",
-    "tracks": [
-      {
-        "icon": "brain-circuit",
-        "title": "AI & Native Intelligence for Rural Problem Solving",
-        "level": "Classes 6 – 10",
-        "description": "Students learn what AI is, how to ask it good questions and how to check its answers, then apply it to farming, health and village issues.",
-        "modules": [
-          "What AI is (and isn't)",
-          "Prompting in Hindi & English",
-          "Checking facts & staying safe online",
-          "Mini-projects on local problems"
-        ]
-      },
-      {
-        "icon": "monitor-smartphone",
-        "title": "Practical Computer & Digital Literacy",
-        "level": "Classes 3 – 10 · Parents welcome",
-        "description": "Hands-on basics that every family needs: using a computer and smartphone, typing, email, digital payments and government service portals.",
-        "modules": [
-          "Computer & smartphone basics",
-          "Typing, documents & email",
-          "Safe UPI & cyber hygiene",
-          "Using online government services"
-        ]
-      },
-      {
-        "icon": "flask-conical",
-        "title": "Class 9–10 STEM & Spoken English",
-        "level": "Secondary Wing",
-        "description": "Live doubt-clearing in mathematics and science, exam strategy sessions and confidence-building spoken English practice with mentors.",
-        "modules": [
-          "Maths & science doubt clinics",
-          "Board exam strategy",
-          "Spoken English circles",
-          "Career guidance talks"
-        ]
-      }
-    ],
-    "quiz_label": "Take Quiz & Earn Certificate",
-    "quiz_url": ""
-  },
-  "ngo": {
-    "eyebrow": "Janardan Sewa Samiti",
-    "title": "Grassroots work that reaches beyond the classroom.",
-    "intro": "Janardan Sewa Samiti is the non-profit parent body of R.P. Memorial Public School. Alongside the school, it works directly with families in Ramnagar and nearby villages on livelihoods, education support and awareness.",
-    "programs": [
-      {
-        "icon": "scissors",
-        "title": "Women's Tailoring & Digital Self-Reliance",
-        "description": "Tailoring and stitching training combined with basic smartphone, UPI and online-selling skills, so women can earn from home with confidence.",
-        "image": "",
+      "mentorship": {
+        "eyebrow": "दिल्ली-एनसीआर वर्चुअल मार्गदर्शन",
+        "title": "हमारी नई पीढ़ी, दूर रहकर भी साथ",
+        "text": "दिल्ली-एनसीआर में परिवार के सदस्य और स्वयंसेवी पेशेवर हमारी डिजिटल अकादमी का पाठ्यक्रम बनाते हैं, हर सप्ताहांत सीधे पढ़ाते हैं, और पूरे हफ़्ते परिसर के शिक्षकों से जुड़े रहते हैं। जिन बच्चों को गणित, विज्ञान या अंग्रेज़ी में अतिरिक्त मदद चाहिए, उन्हें एक मार्गदर्शक मिलता है जिसे वे संदेश भेज सकते हैं।",
         "points": [
-          "Hands-on tailoring batches",
-          "Digital payments & selling online",
-          "Linking to self-help groups"
+          "YouTube पर सप्ताहांत की सीधी कक्षाएँ, कक्षा के टीवी पर",
+          "तकनीक, इंजीनियरिंग और शिक्षण क्षेत्र के स्वयंसेवी मार्गदर्शक",
+          "बोर्ड परीक्षा से पहले कक्षा 9–10 के लिए शंका-समाधान",
+          "करियर पर बातचीत, ताकि बच्चे जानें कि देवरिया के बाहर कौन-कौन से काम हैं"
         ]
       },
+      "faculty_intro": "पंद्रह शिक्षक, जो रामनगर या उसके आसपास रहते हैं और हमारे बच्चों को नाम से जानते हैं। कौन क्या पढ़ाता है, देखने के लिए विभाग चुनें।"
+    },
+    "faculty": [
       {
-        "icon": "hand-heart",
-        "title": "Merit & Underprivileged Student Scholarships",
-        "description": "Fee support, books and uniforms for meritorious students and children from families facing hardship, so that no child drops out for want of money.",
-        "image": "",
-        "points": [
-          "Merit-based fee waivers",
-          "Books, uniforms & stationery",
-          "Sponsor-a-child programme"
-        ]
+        "subject": "गणित",
+        "bio": "कक्षा 9–10 का गणित पढ़ाते हैं: साप्ताहिक टेस्ट, बोर्ड अभ्यास प्रश्नपत्र, और शनिवार को शंका-समाधान, उस हर बच्चे के लिए जिसे वही अध्याय दूसरे तरीक़े से समझना हो।"
       },
       {
-        "icon": "megaphone",
-        "title": "Rural Awareness & Govt. Welfare Scheme Facilitation",
-        "description": "Awareness camps and one-to-one help so that families understand, apply for and benefit from central and state welfare schemes they are eligible for.",
-        "image": "",
-        "points": [
-          "Scheme awareness camps",
-          "Help with forms & documents",
-          "Health, hygiene & cyber-safety drives"
-        ]
-      }
-    ]
-  },
-  "csr": {
-    "eyebrow": "Partner With Us",
-    "title": "CSR, Government Schemes & Global Grants",
-    "intro": "For CSR teams, NGO Darpan-linked government schemes, foundations and NRI education sponsors: Janardan Sewa Samiti offers small, measurable rural education projects with direct, visible results in Ramnagar.",
-    "interventions": [
-      {
-        "icon": "presentation",
-        "title": "Smart Classroom Hardware",
-        "description": "A TV, casting device and speaker per classroom turns live and recorded lessons into a daily habit."
+        "subject": "विज्ञान — भौतिकी",
+        "bio": "उच्च विभाग को भौतिकी आसपास की सबसे सरल चीज़ों से पढ़ाते हैं: पानी की बाल्टी, टॉर्च, साइकिल का पहिया। जो बच्चे अपनी आँखों से काम करते देखते हैं, वह याद रहता है।"
       },
       {
-        "icon": "graduation-cap",
-        "title": "Student Scholarship Sponsorships",
-        "description": "Sponsor a meritorious or underprivileged child's full year of schooling, with progress reports shared with you."
+        "subject": "विज्ञान — रसायन और जीव विज्ञान",
+        "bio": "कक्षा 9–10 के विज्ञान कोने और प्रायोगिक कार्य की ज़िम्मेदारी, और मिट्टी, पानी व स्वास्थ्य के पाठों को उन चीज़ों से जोड़ना जो बच्चे अपने खेतों और घरों में देखते हैं।"
       },
       {
-        "icon": "cpu",
-        "title": "Rural AI Lab Equipment",
-        "description": "Refurbished laptops, a reliable internet connection and power backup to run the Digital Academy every day."
+        "subject": "अंग्रेज़ी",
+        "bio": "कक्षा 9–10 की अंग्रेज़ी और अंग्रेज़ी बोलचाल मंडली, जहाँ नियम सीधा है: वाक्य बोलकर देखो, ग़लती चलेगी, दूसरों पर हँसना नहीं।"
+      },
+      {
+        "subject": "हिंदी और संस्कृत",
+        "bio": "वरिष्ठ कक्षाओं को हिंदी साहित्य और संस्कृत पढ़ाते हैं, और प्रार्थना सभा के श्लोक, कविताएँ और सुविचार तैयार करवाते हैं।"
+      },
+      {
+        "subject": "गणित",
+        "bio": "कक्षा 6–8 में गणित पढ़ाते हैं, और साफ़-सुथरे हल तथा उत्तर जाँचने की वे आदतें बनाते हैं जिन पर आगे बोर्ड के साल टिके होते हैं।"
+      },
+      {
+        "subject": "विज्ञान",
+        "bio": "कक्षा 6–8 में विज्ञान पढ़ाते हैं और स्कूल की बगिया सँभालते हैं, ताकि पौधों और मिट्टी के पाठ जितना हो सके, बाहर खुले में हों।"
+      },
+      {
+        "subject": "सामाजिक विज्ञान",
+        "bio": "माध्यमिक विभाग में इतिहास, भूगोल और नागरिक शास्त्र पढ़ाते हैं, अक्सर किताब से पहले देवरिया के अपने नक्शे, नदियों और बाज़ारों से शुरुआत करते हुए।"
+      },
+      {
+        "subject": "अंग्रेज़ी",
+        "bio": "कक्षा 3–8 में अंग्रेज़ी व्याकरण और पठन पढ़ाते हैं, और हर कक्षा की एक अलमारी वाली छोटी लाइब्रेरी की देखभाल करते हैं।"
+      },
+      {
+        "subject": "हिंदी और संस्कृत",
+        "bio": "माध्यमिक विभाग में हिंदी और संस्कृत पढ़ाते हैं; सुलेख, श्रुतलेख और पाठ का ऐसा अभ्यास कि कुछ ही हफ़्तों में अभिभावक घर पर फ़र्क़ देखते हैं।"
+      },
+      {
+        "subject": "कंप्यूटर विज्ञान और AI",
+        "bio": "कंप्यूटर की कक्षाएँ और परिसर में सप्ताहांत की डिजिटल अकादमी सँभालते हैं: फ़ोन-से-टीवी कक्षा तैयार करना और लाइव कक्षाओं के बीच बच्चों को अभ्यास करवाना।"
+      },
+      {
+        "subject": "प्रारंभिक शिक्षा (कक्षा 1–2)",
+        "bio": "कक्षा 1–2 में पढ़ना, लिखना और शुरुआती गिनती, ज़्यादातर कहानियों, गीतों और छोटे समूहों से, ताकि कोई बच्चा पीछे चुपचाप न बैठा रहे।"
+      },
+      {
+        "subject": "पूर्व-प्राथमिक (नर्सरी – यू.के.जी.)",
+        "bio": "हर सुबह हमारे सबसे छोटे बच्चों का स्वागत करती हैं और खेल, कविता, रंगों और मिट्टी से पढ़ाती हैं। पहले दिन रोते बच्चे को सँभालना वे अपने काम का सबसे ज़रूरी हिस्सा मानती हैं।"
+      },
+      {
+        "subject": "प्राथमिक गणित और पर्यावरण अध्ययन",
+        "bio": "कक्षा 3–5 में गणित और पर्यावरण अध्ययन पढ़ाते हैं, कंकड़, तीलियों, बाज़ार के भाव और खिड़की के बाहर के मौसम के सहारे।"
+      },
+      {
+        "subject": "सिलाई और डिजिटल कौशल (समिति केंद्र)",
+        "bio": "जनार्दन सेवा समिति के महिला केंद्र में पढ़ाती हैं: नाप, कटाई और सिलाई, और फिर मोबाइल के वे कौशल जो हुनर को आमदनी में बदलते हैं।"
       }
     ],
-    "compliance_note": "Registration, NGO Darpan and tax-exemption details are shared in our NGO dossier on request.",
-    "dossier_label": "Request NGO Dossier & Registration Details"
-  },
-  "custom_sections": [
-    {
-      "type": "text_image",
-      "position": "before_blog",
-      "anchor_id": "why-rpmps",
-      "eyebrow": "Why Parents Choose Us",
-      "heading": "Values of a family school. Exposure of a modern one.",
-      "body": "- **Discipline and sanskaar** from morning prayer assembly to the last bell\n- **Teachers who know every child** and every family by name\n- **Free weekend digital classes** with mentors from Delhi-NCR\n- **Scholarships** so that merit, not money, decides a child's future",
-      "image": "",
-      "image_position": "right",
-      "background": "ivory",
-      "button_label": "Visit the Campus",
-      "button_link": "#csr"
-    }
-  ]
+    "notices": [
+      {
+        "title": "सत्र 2026–27 के लिए प्रवेश प्रारंभ, नर्सरी से कक्षा 10"
+      },
+      {
+        "title": "1 दिसंबर से शीतकालीन वर्दी और विद्यालय का संशोधित समय"
+      },
+      {
+        "title": "सप्ताहांत AI और डिजिटल साक्षरता लाइव बैच: कक्षा 6–10 के लिए पंजीकरण प्रारंभ"
+      },
+      {
+        "title": "अर्धवार्षिक परीक्षा के बाद अभिभावक–शिक्षक बैठक"
+      }
+    ],
+    "results": [
+      {
+        "class_name": "कक्षा 10",
+        "exam": "अर्धवार्षिक परीक्षा 2026–27"
+      },
+      {
+        "class_name": "कक्षा 9",
+        "exam": "अर्धवार्षिक परीक्षा 2026–27"
+      },
+      {
+        "class_name": "कक्षा 6 – 8",
+        "exam": "अर्धवार्षिक परीक्षा 2026–27"
+      },
+      {
+        "class_name": "कक्षा 3 – 5",
+        "exam": "अर्धवार्षिक परीक्षा 2026–27"
+      },
+      {
+        "class_name": "नर्सरी – कक्षा 2",
+        "exam": "प्रथम सत्र प्रगति-पत्र"
+      }
+    ]
+  }
 }
